@@ -6,6 +6,18 @@
 
 理念全文：《[命名即种子：从道统长出的软件生长范式](https://www.huodouai.com/whitepaper/naming-as-seed-article-20261128.html)》
 
+## 身份对照 Identity Map
+
+三个名字，同一套体系：
+
+| 署名 | 出现位置 | 入口 |
+|---|---|---|
+| **tanbopiao** | GitHub · PyPI（本页） | [github.com/tanbopiao](https://github.com/tanbopiao) |
+| **元极恒一** | 中文内容署名 · 小红书 | 文章署名「元极恒一 · ZONGYUAN-ROOT」 |
+| **zongyuangen** | GitCode 镜像仓 | [gitcode.com/zongyuangen](https://gitcode.com/zongyuangen) |
+
+工具货架：PyPI [tanze](https://pypi.org/project/tanze/) · [pialuo](https://pypi.org/project/pialuo/)。
+
 ## 我们在做什么
 
 - **可验证评测** —— 确定性判分、哈希链审计，别人交分数，我们交可验证的过程（`agent-eval-engine` 明镜）
@@ -29,4 +41,4 @@
 
 ---
 
-*官网：[huodouai.com](https://www.huodouai.com) · 仓库全景：[开源窗户](https://www.huodouai.com/whitepaper/opensource-window-20261128.html) · License: Apache-2.0 / MIT（各仓为准）*
+*元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 官网：[huodouai.com](https://www.huodouai.com) · 仓库全景：[开源窗户](https://www.huodouai.com/whitepaper/opensource-window-20261128.html) · License: Apache-2.0 / MIT（各仓为准）*
