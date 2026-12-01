@@ -18,6 +18,8 @@
 
 工具货架：PyPI [tanze](https://pypi.org/project/tanze/) · [pialuo](https://pypi.org/project/pialuo/)。
 
+总仓阵地：**鲸智璇玑总仓**（紫薇天心正源）[aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)。
+
 ## 我们在做什么
 
 - **可验证评测** —— 确定性判分、哈希链审计，别人交分数，我们交可验证的过程（`agent-eval-engine` 明镜）
