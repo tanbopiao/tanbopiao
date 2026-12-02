@@ -16,7 +16,10 @@
 | **元极恒一** | 中文内容署名 · 小红书 | 文章署名「元极恒一 · ZONGYUAN-ROOT」 |
 | **zongyuangen** | GitCode 镜像仓 | [gitcode.com/zongyuangen](https://gitcode.com/zongyuangen) |
 
-工具货架：PyPI [tanze](https://pypi.org/project/tanze/) · [pialuo](https://pypi.org/project/pialuo/)。
+工具货架（公开可装）：
+
+- **PyPI**：[tanze](https://pypi.org/project/tanze/) · [pialuo](https://pypi.org/project/pialuo/) · [sop-retrieval-mcp](https://pypi.org/project/sop-retrieval-mcp/) · [experience-retrieval-mcp](https://pypi.org/project/experience-retrieval-mcp/) · [taixuan-semantic-base](https://pypi.org/project/taixuan-semantic-base/) · [constraint-runtime](https://pypi.org/project/constraint-runtime/) · [agent-eval-engine](https://pypi.org/project/agent-eval-engine/) · [uid-generator-mcp](https://pypi.org/project/uid-generator-mcp/)
+- **npm**：[jinnang](https://www.npmjs.com/package/jinnang)（锦囊）
 
 总仓阵地：**鲸智璇玑总仓**（紫薇天心正源）[aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)。
 
