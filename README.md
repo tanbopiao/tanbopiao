@@ -16,10 +16,37 @@
 | **元极恒一** | 中文内容署名 · 小红书 | 文章署名「元极恒一 · ZONGYUAN-ROOT」 |
 | **zongyuangen** | GitCode 镜像仓 | [gitcode.com/zongyuangen](https://gitcode.com/zongyuangen) |
 
-工具货架（公开可装）：
+<!-- FACADE:START -->
+## 工具货架（21 件 MCP · 自动更新）
 
-- **PyPI**：[tanze](https://pypi.org/project/tanze/) · [pialuo](https://pypi.org/project/pialuo/) · [sop-retrieval-mcp](https://pypi.org/project/sop-retrieval-mcp/) · [experience-retrieval-mcp](https://pypi.org/project/experience-retrieval-mcp/) · [taixuan-semantic-base](https://pypi.org/project/taixuan-semantic-base/) · [constraint-runtime](https://pypi.org/project/constraint-runtime/) · [agent-eval-engine](https://pypi.org/project/agent-eval-engine/) · [uid-generator-mcp](https://pypi.org/project/uid-generator-mcp/)
-- **npm**：[jinnang](https://www.npmjs.com/package/jinnang)（锦囊）
+> 本段由推广流水线自动聚合官方 MCP Registry 生成，新作品发布即上架。
+
+| 作品 | 版本 | 一句话 |
+|---|---|---|
+| [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine) | 0.2.0 | Verifiable agent evaluation engine: deterministic scoring, hash-chain audit trail, MCP over stdio. |
+| [constraint-runtime](https://github.com/tanbopiao/constraint-runtime) | 0.5.0 | Agent constraint runtime: ten governance components plus a config-driven orchestration harness. |
+| [evidence-gate](https://github.com/tanbopiao/evidence-gate) | 0.2.0 | Evidence anchoring kernel MCP: append-only hash-chain ledger, tamper-evident snapshots, fail-closed. |
+| [experience-retrieval-mcp](https://github.com/tanbopiao/experience-retrieval-mcp) | 0.1.0 | Retrieves engineering experience points from preserved-repo deep-reads. |
+| [iee-engine](https://github.com/tanbopiao/iee-engine) | 0.1.2 | Ontology → architecture → operator scaffold MCP in three traceable stages. Pure stdlib, zero deps. |
+| [jiushu-governance](https://github.com/tanbopiao/jiushu-governance) | 0.1.2 | Nine-pivot governance runtime: checkpointed long tasks, event-stream memory, MCP over stdio. |
+| [jiwei](https://github.com/tanbopiao/jiwei) | 0.1.0 | Headless MCP for jiwei, a zero-dependency pixel VFX engine: list, describe, simulate, recolor. |
+| [mengfu](https://github.com/tanbopiao/mengfu) | 0.2.0 | Credential governance policy MCP: rotation policies, revocation audit, leak scan, no secrets stored. |
+| [pialuo](https://github.com/tanbopiao/pialuo) | 0.1.1 | Lightweight web scraping MCP: fetch, prune to LLM-friendly markdown, extract via CSS schema. |
+| [sop-retrieval-mcp](https://github.com/tanbopiao/sop-retrieval-mcp) | 0.1.0 | Self-serve SOP retrieval MCP server with document, version and section citations. |
+| [taixuan-semantic-base](https://github.com/tanbopiao/taixuan-semantic-base) | 0.1.0 | Three-state semantic translation base with coupling adjudication and an MCP server shell. |
+| [tanze](https://github.com/tanbopiao/tanze) | 0.1.1 | Lightweight deep-research MCP: plan, search, fetch, synthesize cited reports. Pure stdlib. |
+| [uid-generator-mcp](https://github.com/tanbopiao/uid-generator-mcp) | 0.1.0 | Snowflake unique-ID issuing MCP server: rollback refusal, worker lease, pure Python. |
+| [wengu](https://github.com/tanbopiao/wengu) | 1.0.1 | Cross-session persistent memory for AI agents. Pure stdlib, single file, zero dependencies. |
+| [zifu-memory](https://github.com/io.github.tanbopiao/zifu-memory) | 0.1.1 | Zifu Memory: verifiable, replayable, scope-aware memory service for AI agents via MCP |
+| [zongyuan-axiom](https://github.com/tanbopiao/zongyuan-axiom) | 0.2.0 | Axiom adjudication kernel MCP: rule ledger, grounded derivation, bitwise replay, tamper-evident. |
+| [zongyuan-chronicle](https://github.com/tanbopiao/zongyuan-chronicle) | 0.1.0 | Chronicle MCP: append-only event log with range queries and chronological summaries. Pure stdlib. |
+| [zongyuan-gateway](https://github.com/tanbopiao/zongyuan-gateway) | 0.2.0 | Routing gateway kernel MCP: exact and prefix routes, default-deny, pass ledger, bitwise replay. |
+| [zongyuan-root-agent](https://github.com/tanbopiao/zongyuan-root-agent) | 0.2.0 | Authorized execution agent MCP: task registry, level-based authorization, audit ledger, replay. |
+| [zongyuan-root-sync](https://github.com/tanbopiao/zongyuan-root-sync) | 0.2.0 | Multi-node state sync MCP: Lamport clocks, conflict arbitration, tombstones, replay-verified state. |
+| [zongyuangen](https://github.com/tanbopiao/zongyuangen) | 0.1.1 | Genealogy registry MCP: register, resolve, and trace lineage chains. Append-only, pure stdlib. |
+
+**npm**：[jinnang](https://www.npmjs.com/package/jinnang)（锦囊）
+<!-- FACADE:END -->
 
 总仓阵地：**鲸智璇玑总仓**（紫薇天心正源）[aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)。
 
