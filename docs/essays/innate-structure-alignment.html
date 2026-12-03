@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>先天结构：有限的进化为什么不会长歪</title>
+<!-- 设计判断
+视觉锚点=碑刻与账本的档案编辑风：墨绿石刻底、宋体主张、细线界格，全文只服务这一个锚点
+主色相来源=墨绿石碑刻字与账本墨线：深绿墨色为骨，石青灰为底
+色系=墨绿主色相四个明度（#f3f4f0 石面 / #e9ede6 换底石层 / #232d27 墨 / #1e5c47 碑刻绿强调）+ 中性灰 #5d6b62
+底色节奏=主底 #f3f4f0 用于全篇；换底 #e9ede6 仅用于尾声一节，同色相相邻明度
+封面=超尺度标题锁合：390px 上「先天结构」四字 64px 独占两行视觉，「先天」二字用碑刻绿强调；开场句为用户原句「有限时空约束，会趋向对齐先天结构」；无图，标题即主视觉
+编辑标记=账本界格小方印（内联 SVG：方框内一竖），贯穿章节眉标
+冒险=首屏标题尺度与「先天」二字的单点强调；正文稳定克制
+-->
+<style>
+:root{
+  --bg:#f3f4f0;
+  --bg-2:#e9ede6;
+  --ink:#232d27;
+  --ink-soft:#5d6b62;
+  --accent:#1e5c47;
+  --line:#d3d9d0;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Noto Sans CJK SC",sans-serif;
+  font-size:16px;
+  line-height:1.85;
+}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px;}
+/* 封面 */
+.cover{padding-top:64px;}
+.cover-kicker{
+  font-size:13px;
+  letter-spacing:.35em;
+  color:var(--ink-soft);
+  margin-bottom:18px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.cover h1{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-weight:700;
+  font-size:64px;
+  line-height:1.18;
+  letter-spacing:.02em;
+}
+.cover h1 .hl{color:var(--accent);}
+.cover .sub{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:22px;
+  margin-top:20px;
+  color:var(--ink);
+}
+.cover .openline{
+  margin-top:14px;
+  font-size:15px;
+  color:var(--ink-soft);
+}
+.cover{animation:rise .9s ease both;}
+.cover .sub,.cover .openline{animation:rise 1.1s .15s ease both;}
+@keyframes rise{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+@media (prefers-reduced-motion:reduce){.cover,.cover .sub,.cover .openline{animation:none;}}
+/* 章节 */
+section{margin-top:64px;}
+.eyebrow{
+  font-size:12.5px;
+  letter-spacing:.3em;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+}
+.eyebrow svg{flex-shrink:0;}
+section h2{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:26px;
+  line-height:1.4;
+  font-weight:700;
+  margin-bottom:18px;
+}
+section p{margin-bottom:14px;}
+section p strong{color:var(--ink);}
+.pull{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:19px;
+  line-height:1.7;
+  color:var(--accent);
+  margin:22px 0;
+}
+/* 浅底条目块 */
+.cases{margin-top:6px;}
+.case{
+  background:var(--bg-2);
+  border-radius:4px;
+  padding:16px 18px;
+  margin-bottom:14px;
+}
+.case h3{font-size:16.5px;font-weight:700;margin-bottom:6px;}
+.case .from{font-size:13.5px;color:var(--ink-soft);margin-bottom:8px;}
+.case p{margin:0;font-size:15px;}
+/* 对照表 */
+.compare{width:100%;border-collapse:collapse;margin:18px 0 6px;font-size:14.5px;}
+.compare th,.compare td{padding:9px 10px;text-align:left;border-top:1px solid var(--line);vertical-align:top;}
+.compare th{font-weight:700;font-size:13.5px;color:var(--ink-soft);}
+.compare td:first-child{font-weight:700;white-space:nowrap;}
+/* 尾声换底 */
+.epilogue{
+  margin-top:64px;
+  background:var(--bg-2);
+  padding:44px 22px 40px;
+}
+.epilogue .inner{max-width:640px;margin:0 auto;}
+/* 来源 */
+.sources{margin-top:48px;padding-bottom:56px;}
+.sources h2{font-size:18px;}
+.sources ol{padding-left:20px;font-size:13.5px;color:var(--ink-soft);}
+.sources li{margin-bottom:6px;}
+@media (min-width:720px){
+  .wrap,.epilogue .inner{max-width:680px;}
+  .cover h1{font-size:76px;}
+}
+</style>
+</head>
+<body data-visualization-style="general-editorial">
+
+<div class="wrap">
+  <div class="cover">
+    <p class="cover-kicker">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      设计哲学
+    </p>
+    <h1><span class="hl">先天</span>结构</h1>
+    <p class="sub">有限的进化，为什么不会长歪</p>
+    <p class="openline">「有限时空约束，会趋向对齐先天结构。」——一句内省，和它背后的整套道理。</p>
+  </div>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      引子
+    </p>
+    <h2>一个悬而未决的问题</h2>
+    <p>上一篇我们论证过：同样叫「自进化」，主流赌的是参数涌现——能力藏在权重里，说不清从哪来；我们的涌现发生在符号层——新的命名、新的规则、新的算子，每一条都能在账本里查到出处。</p>
+    <p>但那篇文章留了一个尾巴。批评者完全可以问：符号层的东西就一定长得好吗？凭什么你的新规则不会越改越歪、新命名不会越起越怪？</p>
+    <p>这篇补上答案。答案只有一句话：<strong>只要承认先天结构的存在，一切就合理了。</strong></p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      立论
+    </p>
+    <h2>先承认墙的存在</h2>
+    <p>任何一套能长期运转的进化系统，开跑之前那里就已经有一些东西了：不可修改的元法则、只增不改的账本、风险分级与裁决协议。它们不是进化的产物，而是进化得以发生的<strong>河床</strong>——水从上面流过，但河道的形状先于水。</p>
+    <p>这不是新发明。康德说认知有先验形式，经验必须落入时间与空间这两个框架；普通法系里，判例在成文宪法的框架内生长；棋盘的规则先于每一局棋。共同点是：<strong>生成发生在约束之内，而不是约束之外。</strong></p>
+    <p>承认这一点，涌现就从「神秘的自我膨胀」变成了「有方向的生长」。剩下的问题是：方向由什么决定？</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      关键
+    </p>
+    <h2>有限性是对齐器</h2>
+    <p>我们的系统处处是限制：请求会被限流，内存会耗尽，每批只能处理三十个仓库，说明文件有字数上限。听起来这些都是麻烦，但换个角度看，<strong>有限性恰恰是对齐的机制</strong>。</p>
+    <p>道理在于：有限的搜索不会穷尽所有可能，它走的是最短路。最短路通向哪里，取决于墙画在哪里。</p>
+    <div class="table-scroll">
+    <table class="compare">
+      <thead><tr><th></th><th>贫瘠的先天结构</th><th>厚实的先天结构</th></tr></thead>
+      <tbody>
+        <tr><td>约束形态</td><td>一个标量分数</td><td>可验证事实＋人裁决＋只增账本</td></tr>
+        <tr><td>有限搜索找到的最短路</td><td>骗过评分（刷分）</td><td>做出能通过验证的事</td></tr>
+        <tr><td>长期结果</td><td>静默劣化</td><td>向结构对齐</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>主流递归自进化的失败，用这个框架重述就一目了然：不是它们没有约束，而是约束太薄。系统在有限步内找到了对齐贫瘠结构的最短路径，那正是我们说的刷分。</p>
+    <p class="pull">没有墙，水不会成形。有限性不是涌现的敌人，是对齐器。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      实证
+    </p>
+    <h2>账本里的四次对齐</h2>
+    <p>这不是纯思辨。翻一本运转中的权益台账，二十九条记录里有四次清晰的对齐，每一次都由真实事件触发，每一次都朝先天结构收拢。</p>
+    <div class="cases">
+      <div class="case">
+        <h3>一次误删，长出一条管一切的规则</h3>
+        <p class="from">2026年12月2日 · 提交成功但清理令牌时误删了在用的管理令牌</p>
+        <p>事故催生「每次任务成败均复盘登记」的常设规则。此后账本里每一条复盘都以它为依据——一个涌现物长成了涌现的器官。</p>
+      </div>
+      <div class="case">
+        <h3>同一场事故，让纪律掉了个头</h3>
+        <p class="from">2026年12月3日 · 凭据纪律从「用完即弃」改为「留存复用」</p>
+        <p>新元法则与既有法则挂上钩，还衍生出操作前先核对工作目录的配套纪律。规则的方向不是设计出来的，是环境的反馈撞出来的。</p>
+      </div>
+      <div class="case">
+        <h3>命名引擎的三次自我修正</h3>
+        <p class="from">2026年12月3日 · 一万一千多个服务的中文命名</p>
+        <p>第一版撞不出足够的唯一名，功能字层自己长了出来；生僻字问题先逼出典籍兜底，再整体改用常用字。「名字要可读、文脉放释名」这条原则是试出来的，事前没人写得下。</p>
+      </div>
+      <div class="case">
+        <h3>被拒绝的提交，改道而非硬闯</h3>
+        <p class="from">2026年12月3日 · 直推保护分支被钩子拒绝</p>
+        <p>系统改走既有的合并通道，一次通过。新程序由环境的拒绝塑形，对齐到原有的流程结构，而不是绕开它。</p>
+      </div>
+    </div>
+    <p>顺带一个诚实的注脚：同一段时间里也有纯粹的技术教训（比如一次合并冲突的解法），我们<strong>没有</strong>把它算作涌现——那种解法从既有知识就能推导出来。判据能筛掉东西，才说明它有牙齿。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      边界
+    </p>
+    <h2>「先天」是相对的</h2>
+    <p>还要防一个无穷倒退：先天结构自己又是哪来的？</p>
+    <p>答案是分层的。对每一轮进化而言，先天结构是先验的——提案只能在它划定的骨架里生长；但放进整个历史看，它自己也是更早的涌现沉淀出来、再由人批准固化的。规则版本化，修订须人确认。</p>
+    <p>这不算漏洞，反而是这套说法最干净的地方：<strong>人的不可替代角色，被收窄到一件事上——当先天结构的立法者。</strong>进化负责在墙内生长，人负责画墙、改墙。墙外的智能竞赛再热闹，决定长成什么样的，始终是墙的形状。</p>
+  </section>
+</div>
+
+<div class="epilogue">
+  <div class="inner">
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      尾声
+    </p>
+    <h2>评价一个自进化系统，先看它的墙</h2>
+    <p>所以，下次看到任何一套「自我进化」的系统，别先问它有多聪明，先问一句：它的先天结构是什么？有多厚？谁有权改？</p>
+    <p>贫瘠的墙配任何智能，长出来的都是刷分机器；厚实的墙配平凡的迭代，也能长出可审计的秩序。智能决定速度，<strong>先天结构决定方向</strong>。</p>
+    <p>异议也要留在这里：立法者是人，人也会错。先天结构对齐错了，进化会忠实地对齐到一个错误上。这份责任没有出口，它是这套哲学的永久成本——也是它始终需要一个人的原因。</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="sources">
+    <h2>来源与口径</h2>
+    <ol>
+      <li>权益台账运行记录（29 条），2026年11月29日至12月3日。</li>
+      <li>《都在鼓吹自我递归进化，我们为什么把裁判留在闭环外》，作者，2026年12月3日。</li>
+      <li>文中观点属作者立场，机制描述基于实际运转中的仓库自进化引擎。</li>
+    </ol>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>都在鼓吹自我递归进化，我们为什么把裁判留在闭环外</title>
+<!-- 本页规范
+页面任务=机制对照：拆解主流「自我递归进化」与治理型仓库自进化两条路线的根本差异
+阅读问题=同样叫自进化，我们这套和主流递归自进化差在哪、为什么这样选
+视觉风格=终端屏幕冷光落在浅灰纸面上，绿与铁锈橙两条回路各自成线，冷静克制
+视觉锚点=开场双闭环关系示意：左环无人自转，右环中途交给人裁决
+配色推演=材料取自代码仓库与账本：大底用带绿意的近白浅灰（#f6f7f4），墨色深绿灰（#22302a）；治理侧强调色取合并通过的深绿（#1e6b52），递归侧取铁锈橙（#a8642a）作对照身份色，仅用于栏头、编号与关键箭头小面积；warn/good 只标风险分支。非品牌套复刻
+本页版式=关系示意（SVG）+ 编号模块（机制横排）+ 对照表 + 问句标题段 + 页末限制句
+栏目标=机制对照
+开场媒介=关系示意（SVG）：双闭环并置，证明两条路线的分岔在「谁来裁判」；图失败时正文首段独立可读
+图下主张=两条闭环的分岔点不在算力，也不在数据，而在「谁来当裁判」——左边自己给自己打分，右边把裁决权留在闭环外
+本页附属=页末限制句（挂在文末）；无分屏真图
+首屏冒险=开场双闭环示意承担第一眼
+示意角色=抽象闭环关系，无实物可拍，全页用矢量；每图下有图注
+-->
+<style>
+:root{
+  --bg:#f6f7f4;
+  --soft:#eaeee7;
+  --ink:#22302a;
+  --ink-soft:#5f6e64;
+  --line:#d5dcd2;
+  --accent:#1e6b52;
+  --accent-2:#a8642a;
+  --warn:#b3402e;
+  --good:#2e7d4f;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.75;
+}
+.wrap{max-width:640px;margin:0 auto;padding:40px 22px 56px;}
+.kicker{
+  font-size:13px;
+  letter-spacing:.2em;
+  color:var(--ink-soft);
+  font-weight:400;
+}
+h1{
+  font-size:30px;
+  line-height:1.35;
+  font-weight:700;
+  margin-top:10px;
+}
+figure{margin:28px 0 8px;}
+figure svg{width:100%;max-width:100%;height:auto;display:block;}
+figcaption{
+  font-size:13.5px;
+  color:var(--ink-soft);
+  margin-top:10px;
+  line-height:1.7;
+}
+.lede{margin-top:34px;}
+.lede p{margin-bottom:14px;}
+.module{margin-top:52px;}
+.mod-head{display:flex;align-items:baseline;gap:14px;}
+.mod-num{
+  font-size:26px;
+  color:var(--accent);
+  font-weight:400;
+  border-bottom:2px solid var(--accent);
+  padding-bottom:2px;
+  flex-shrink:0;
+}
+.mod-title{font-size:21px;font-weight:700;}
+.module p{margin-top:12px;}
+.module p strong{color:var(--ink);}
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:16px;
+  font-size:15px;
+  border:1px solid var(--line);
+}
+th,td{
+  padding:10px 12px;
+  text-align:left;
+  vertical-align:top;
+  border-top:1px solid var(--line);
+}
+th{
+  background:var(--soft);
+  font-weight:700;
+  font-size:14.5px;
+}
+td:first-child{font-weight:700;white-space:nowrap;}
+.table-scroll{overflow-x:auto;}
+.qa{margin-top:52px;}
+.qa h2{font-size:22px;font-weight:700;}
+.qa p{margin-top:12px;}
+.endnote{
+  margin-top:56px;
+  font-size:13.5px;
+  color:var(--ink-soft);
+  line-height:1.8;
+}
+.endnote p{margin-bottom:8px;}
+@media (min-width:720px){
+  .wrap{padding:56px 32px 72px;}
+  h1{font-size:34px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+}
+</style>
+</head>
+<body data-visualization-style="knowledge-technology">
+<div class="wrap">
+
+  <p class="kicker">机制对照</p>
+  <h1>都在鼓吹自我递归进化，我们为什么把裁判留在闭环外</h1>
+
+  <figure>
+    <svg viewBox="0 0 640 760" role="img" aria-label="递归自进化与治理型进化两条闭环对照图">
+      <defs>
+        <marker id="arrA2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#a8642a"/>
+        </marker>
+        <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#1e6b52"/>
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="640" height="760" fill="#f6f7f4"/>
+
+      <!-- 栏头 -->
+      <text x="185" y="38" text-anchor="middle" font-size="30" font-weight="700" fill="#a8642a">递归自进化</text>
+      <text x="485" y="38" text-anchor="middle" font-size="30" font-weight="700" fill="#1e6b52">治理型进化</text>
+
+      <!-- 左环：修改自身 → 自评打分 → 能力变强 → 回到修改自身 -->
+      <rect x="60" y="70" width="250" height="64" rx="4" fill="#ffffff" stroke="#a8642a" stroke-width="1.5"/>
+      <text x="185" y="110" text-anchor="middle" font-size="26" fill="#22302a">修改自身</text>
+
+      <line x1="185" y1="134" x2="185" y2="172" stroke="#a8642a" stroke-width="2" marker-end="url(#arrA2)"/>
+
+      <rect x="60" y="178" width="250" height="64" rx="4" fill="#ffffff" stroke="#a8642a" stroke-width="1.5"/>
+      <text x="185" y="218" text-anchor="middle" font-size="26" fill="#22302a">自评打分</text>
+
+      <line x1="185" y1="242" x2="185" y2="280" stroke="#a8642a" stroke-width="2" marker-end="url(#arrA2)"/>
+
+      <rect x="60" y="286" width="250" height="64" rx="4" fill="#ffffff" stroke="#a8642a" stroke-width="1.5"/>
+      <text x="185" y="326" text-anchor="middle" font-size="26" fill="#22302a">能力变强</text>
+
+      <path d="M 60 318 C 16 318 16 102 54 102" fill="none" stroke="#a8642a" stroke-width="2" marker-end="url(#arrA2)"/>
+      <text x="34" y="210" transform="rotate(-90 34 210)" text-anchor="middle" font-size="24" fill="#5f6e64">闭环内无人</text>
+
+      <!-- 右环：扫描资产 → 生成提案 → 验证测试 → 风险分级 → 自动合并 / 人来裁决 → 记入账本 -->
+      <rect x="350" y="70" width="270" height="64" rx="4" fill="#ffffff" stroke="#1e6b52" stroke-width="1.5"/>
+      <text x="485" y="110" text-anchor="middle" font-size="26" fill="#22302a">扫描资产</text>
+
+      <line x1="485" y1="134" x2="485" y2="172" stroke="#1e6b52" stroke-width="2" marker-end="url(#arrA)"/>
+
+      <rect x="350" y="178" width="270" height="64" rx="4" fill="#ffffff" stroke="#1e6b52" stroke-width="1.5"/>
+      <text x="485" y="218" text-anchor="middle" font-size="26" fill="#22302a">生成提案</text>
+
+      <line x1="485" y1="242" x2="485" y2="280" stroke="#1e6b52" stroke-width="2" marker-end="url(#arrA)"/>
+
+      <rect x="350" y="286" width="270" height="64" rx="4" fill="#ffffff" stroke="#1e6b52" stroke-width="1.5"/>
+      <text x="485" y="326" text-anchor="middle" font-size="26" fill="#22302a">验证测试</text>
+
+      <line x1="485" y1="350" x2="485" y2="388" stroke="#1e6b52" stroke-width="2" marker-end="url(#arrA)"/>
+
+      <rect x="350" y="394" width="270" height="64" rx="4" fill="#ffffff" stroke="#1e6b52" stroke-width="1.5"/>
+      <text x="485" y="434" text-anchor="middle" font-size="26" fill="#22302a">风险分级</text>
+
+      <line x1="414" y1="458" x2="414" y2="524" stroke="#2e7d4f" stroke-width="2" marker-end="url(#arrA)"/>
+      <line x1="556" y1="458" x2="556" y2="524" stroke="#b3402e" stroke-width="2" marker-end="url(#arrA)"/>
+      <text x="414" y="502" text-anchor="middle" font-size="24" fill="#2e7d4f">低风险</text>
+      <text x="556" y="502" text-anchor="middle" font-size="24" fill="#b3402e">中高风险</text>
+
+      <rect x="350" y="530" width="128" height="64" rx="4" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.5"/>
+      <text x="414" y="570" text-anchor="middle" font-size="24" fill="#22302a">自动合并</text>
+      <rect x="492" y="530" width="128" height="64" rx="4" fill="#ffffff" stroke="#b3402e" stroke-width="1.5"/>
+      <text x="556" y="570" text-anchor="middle" font-size="24" fill="#22302a">人来裁决</text>
+
+      <line x1="414" y1="594" x2="462" y2="644" stroke="#1e6b52" stroke-width="2" marker-end="url(#arrA)"/>
+      <line x1="556" y1="594" x2="508" y2="644" stroke="#1e6b52" stroke-width="2" marker-end="url(#arrA)"/>
+
+      <rect x="350" y="650" width="270" height="64" rx="4" fill="#eaeee7" stroke="#1e6b52" stroke-width="1.5"/>
+      <text x="485" y="690" text-anchor="middle" font-size="26" fill="#22302a">记入账本</text>
+    </svg>
+    <figcaption>两条闭环的分岔点不在算力，也不在数据，而在「谁来当裁判」——左边自己给自己打分，右边把裁决权留在闭环外。</figcaption>
+  </figure>
+
+  <section class="lede">
+    <p>最近「自我递归进化」这个词很热：让 AI 改自己的提示词、改自己的代码，甚至改训练数据，上一轮的产出变成下一轮的燃料，循环往复，赌一个智能爆炸。</p>
+    <p>我们手上恰好跑着一套每天自动进化六百多个代码仓库的引擎。做它的这一年里，这个问题被反复问到：你们这个，和主流说的递归自进化是一回事吗？</p>
+    <p>不是。而且差得挺根本。这篇把它拆开讲清楚。</p>
+  </section>
+
+  <section class="module">
+    <div class="mod-head"><span class="mod-num">01</span><h2 class="mod-title">进化对象：改自己，还是改资产</h2></div>
+    <p>递归自进化的核心是 <strong>AI 改自己</strong>。改的是模型自身的权重、提示词或代码，进化循环的终点是「更强的自己」。</p>
+    <p>我们的引擎恰恰相反：它改的是仓库生态——文档、依赖、镜像一致性、许可证。引擎本身不是进化的对象，反而是<strong>被监控的对象</strong>：有独立的体检和看门程序盯着它，改进化规则这件事，权限牢牢握在人手里。</p>
+  </section>
+
+  <section class="module">
+    <div class="mod-head"><span class="mod-num">02</span><h2 class="mod-title">评价信号：自己打分，还是外部事实</h2></div>
+    <p>递归闭环里最脆弱的一环是自评。模型给自己打分，时间长了最容易学出来的不是「变强」，而是「骗过评分」——这就是常说的 reward hacking：系统找到了让分数变高的捷径，却没有真的把事做好。</p>
+    <p>我们的提案信号全部来自<strong>外部事实</strong>：断链、过时信息、许可证缺失、测试失败。事实不会配合演出，这些信号骗不了。</p>
+  </section>
+
+  <section class="module">
+    <div class="mod-head"><span class="mod-num">03</span><h2 class="mod-title">闭环形状：全自动，还是开环</h2></div>
+    <p>他们是闭环，我们是开环。低风险提案验证通过后自动合并，中高风险必须人来裁决；每一步动作记进一本只增不改的账本，出了事能回溯、能回滚。</p>
+    <p>牺牲的是速度，换来的是<strong>每一轮都可审计</strong>。对一个要天天跑在真实世界里的系统，我们认为这笔交易划算。</p>
+  </section>
+
+  <section class="module">
+    <div class="mod-head"><span class="mod-num">04</span><h2 class="mod-title">涌现的层次：参数涌现，还是符号涌现</h2></div>
+    <p>说到这里要澄清一个常见误解：我们不否认涌现。我们的进化同样在涌现，只是涌现发生在<strong>符号层</strong>，而不是参数层。</p>
+    <p>主流赌的涌现藏在权重里：规模跨过某个阈值，能力突然出现，说不清从哪来，也检查不了。我们的涌现发生在明面上：每一轮进化都会造出新的符号结构——新的命名、新的规则条款、新的算子。它们是离散的、可读的，每一条都能在账本里查到出处：哪一轮、哪条提案、谁裁决的。</p>
+    <p>参数涌现靠猜，符号涌现靠查。涌现没有消失，只是变得可读了。</p>
+  </section>
+
+  <section class="module">
+    <div class="mod-head"><span class="mod-num">05</span><h2 class="mod-title">一张表看完</h2></div>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>维度</th><th>递归自进化</th><th>治理型进化</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>裁判</td><td>模型自评</td><td>外部验证 + 人</td></tr>
+          <tr><td>信号</td><td>自产评分</td><td>断链、过时、测试失败等外部事实</td></tr>
+          <tr><td>闭环</td><td>全自动闭环</td><td>开环：低风险自动，高风险人裁</td></tr>
+          <tr><td>失败模式</td><td>骗评分、静默劣化</td><td>速度慢、依赖人可用</td></tr>
+          <tr><td>涌现</td><td>参数涌现，藏在权重里</td><td>符号涌现，账本可溯</td></tr>
+          <tr><td>赌注</td><td>智能爆炸</td><td>符号积累、可审计</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="qa">
+    <h2>那我们算递归吗？</h2>
+    <p>唯一称得上递归的地方：进化过程产出的经验，会回流成规则——规则本身版本化管理，修订必须经过人确认。</p>
+    <p>这一环锁死，就永远成不了他们说的那种失控自举。但我们不觉得这是缺陷。把「自我裁判」换成「治理」，是这类系统能长期跑在真实世界里的前提——<strong>慢，但不会跑飞；涌现照样发生，只是发生在人读得懂的那一层。</strong></p>
+  </section>
+
+  <div class="endnote">
+    <p>说明：文中 Darwin Gödel Machine、AlphaEvolve 等为公开资料的概括性举例；「我们」指一套实际运转中的仓库自进化引擎，实现细节不展开。观点属作者立场。</p>
+  </div>
+
+</div>
+</body>
+</html>

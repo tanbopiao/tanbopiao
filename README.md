@@ -54,6 +54,12 @@
 
 提交入口：[Issue 模板「提交接入」](https://github.com/tanbopiao/tanbopiao/issues/new?template=submit-mcp.yml) ｜ 审核规则：[接入指南](接入指南.md)（能装、能跑、说明清楚即过，不设星标门槛）
 
+## 文章 · Essays
+
+体系的生长哲学，两篇连读：
+
+- **《都在鼓吹自我递归进化，我们为什么把裁判留在闭环外》** —— 参数涌现 vs 符号涌现：进化对象、评价信号、闭环形状、涌现层次的四维对照。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/evolution-two-routes.html)
+- **《先天结构：有限的进化为什么不会长歪》** —— 承认先天结构的存在，有限时空约束趋向对齐：符号涌现的哲学地基，附权益台账中的四次对齐实证。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/innate-structure-alignment.html)
 
 总仓阵地：**鲸智璇玑总仓**（紫薇天心正源）[aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)。
 
