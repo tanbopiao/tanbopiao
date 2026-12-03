@@ -1,0 +1,81 @@
+name: 提交接入 · Submit your MCP / Skill
+description: 把你的 MCP 服务器或 Agent 技能接入「中文 MCP 工具目录」，触达中文用户 / Submit your MCP server or agent skill to the Chinese MCP Directory
+title: "[接入] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎接入！通过核验后，你的工具将获得：**道统中文名、中文简介、场景分类、周报推荐位**，并进入门面货架与生态互流。
+        Welcome! Once verified, your tool gets a Chinese name (with classical citation), a Chinese description, scene categories, weekly report placement, and profile cross-links.
+
+  - type: input
+    id: name
+    attributes:
+      label: 工具名称 Tool name
+      description: MCP 服务器或 Agent 技能的名称
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址 Repository URL
+      description: 公开仓库链接（GitHub / GitLab 等）Public repository link
+    validations:
+      required: true
+
+  - type: textarea
+    id: intro
+    attributes:
+      label: 一句话简介 One-line description
+      description: 它是做什么的（100 字以内 / within 100 characters）
+    validations:
+      required: true
+
+  - type: textarea
+    id: install
+    attributes:
+      label: 安装与运行方式 Install & run
+      description: 例如 `pip install xxx` / `npx xxx`，最好附 MCP 配置片段（MCP config snippet if available）
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 场景分类建议 Suggested category
+      options:
+        - 开发与代码 dev
+        - 数据与检索 data
+        - AI 与智能体 agent
+        - 浏览器与网页 browser
+        - 办公与文档 office
+        - 金融与行情 finance
+        - 记忆与知识 memory
+        - 图像与媒体 media
+        - 通信与社交 comms
+        - 地图与出行 map
+        - 其他领域 other
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: 署名或联系方式（可选）Credit / contact (optional)
+      description: 收录时希望展示的作者署名或主页链接
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 确认清单 Checklist
+      options:
+        - label: 仓库公开且可访问 Repo is public and accessible
+          required: true
+        - label: 工具可安装、可运行（README 有说明）Tool is installable and runnable, with README instructions
+          required: true
+        - label: 仓库不含密钥、凭据或隐私数据 Repo contains no secrets, credentials or private data
+          required: true
+        - label: 同意以「道统中文名 + 原名」形式收录，保留原仓库链接 Agree to be listed with a Chinese name plus the original repo link
+          required: true

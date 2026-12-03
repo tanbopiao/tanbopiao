@@ -48,6 +48,13 @@
 **npm**：[jinnang](https://www.npmjs.com/package/jinnang)（锦囊）
 <!-- FACADE:END -->
 
+## 接入你的 MCP · Get Listed
+
+全球开发者均可提交：MCP 服务器或 Agent 技能通过核验后，获得**道统中文名、中文简介、场景分类、周报推荐位**，进入[中文 MCP 工具目录](https://tanbopiao.github.io/tanbopiao/)与门面货架。
+
+提交入口：[Issue 模板「提交接入」](https://github.com/tanbopiao/tanbopiao/issues/new?template=submit-mcp.yml) ｜ 审核规则：[接入指南](接入指南.md)（能装、能跑、说明清楚即过，不设星标门槛）
+
+
 总仓阵地：**鲸智璇玑总仓**（紫薇天心正源）[aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)。
 
 ## 我们在做什么
