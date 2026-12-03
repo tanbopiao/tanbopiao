@@ -144,7 +144,8 @@ function renderMore(){
   const slice = filtered.slice(shown, shown+PAGE);
   list.insertAdjacentHTML("beforeend", slice.map(r=>{
     const orig = r[8] ? `<a href="${esc(r[8])}" target="_blank" rel="noopener">${esc(r[0])} ↗</a>` : `<span class="orig">${esc(r[0])}</span>`;
-    return `<div class="it"><div class="nm"><span class="cn">${esc(r[1])}</span> ${orig}</div><div class="ds">${esc(r[7] || (r[3]+"｜"+r[2]))}</div><div class="ex">${esc(r[4])}</div></div>`;
+    function entryFile(n){return "entry/"+n.replace(/[^A-Za-z0-9._-]/g,m=>m==="/"?"--":"-")+".html"}
+return `<div class="it"><div class="nm"><span class="cn">${esc(r[1])}</span> ${orig} <a href="${entryFile(r[0])}">详情</a></div><div class="ds">${esc(r[7] || (r[3]+"｜"+r[2]))}</div><div class="ex">${esc(r[4])}</div></div>`;
   }).join(""));
   shown += slice.length;
   document.getElementById("more").style.display = shown < filtered.length ? "block" : "none";
