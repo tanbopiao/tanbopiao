@@ -6,6 +6,20 @@
 
 理念全文：《[命名即种子：从道统长出的软件生长范式](https://www.huodouai.com/whitepaper/naming-as-seed-article-20261128.html)》
 
+## 从这里开始 · Start Here
+
+第一次来的朋友，看这五个门面就够了：
+
+| 门面 | 一句话 |
+|---|---|
+| [agent-community-gateway](https://github.com/tanbopiao/agent-community-gateway) | 生产级 ATH 可信握手网关——智能体互认的信任入口 |
+| [ath-conformance-suite](https://github.com/tanbopiao/ath-conformance-suite) | ATH 1.0 一致性测试套件，13/13 全绿、公开可查 |
+| [constraint-runtime](https://github.com/tanbopiao/constraint-runtime) | 规矩 · 约束运行时：围栏规则引擎、影子运行、熔断停机 |
+| [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine) | 明镜 · 可验证评测：确定性判分＋哈希链审计，交过程不交分数 |
+| [wengu](https://github.com/tanbopiao/wengu) | 温故 · 跨会话持久记忆，单文件零依赖，装上就能用 |
+
+偏好轻量工具的，从[只读诊断包系列](https://github.com/tanbopiao?tab=repositories&q=diagnostic)开始：answer-trust / cost-runaway / latency-stability / prompt-injection 四件套，零安装、纯体检。
+
 ## 身份对照 Identity Map
 
 三个名字，同一套体系：
