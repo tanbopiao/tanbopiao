@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="28" role="img" aria-label="中文MCP工具目录: 已收录">
+  <linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+  <clipPath id="r"><rect width="176" height="28" rx="6" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="120" height="28" fill="#4a5568"/>
+    <rect x="120" width="56" height="28" fill="#2e7d32"/>
+    <rect width="176" height="28" fill="url(#s)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,'DejaVu Sans','PingFang SC','Microsoft YaHei',sans-serif" font-size="12">
+    <text x="60" y="18.5">中文MCP工具目录</text>
+    <text x="148" y="18.5">已收录</text>
+  </g>
+</svg>
