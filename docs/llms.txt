@@ -1,6 +1,6 @@
 # 中文 MCP 工具目录（命名即种子）
 
-> 82266 个 MCP 服务器与工具的中文命名目录：每个工具以典籍字根命名，望文生义。数据更新 2026-12-04。
+> 82265 个 MCP 服务器与工具的中文命名目录：每个工具以典籍字根命名，望文生义。数据更新 2026-12-04。
 
 每个条目有独立详情页（含命名典故、字源、功能简介与原站链接），首页支持搜索与类目筛选。
 
@@ -32,7 +32,6 @@
 - [杂书庄（Hackerdomarketing/skill-readme-de-github）](entry/Hackerdomarketing--skill-readme-de-github.html)：Claude Code skill that writes GitHub READMEs that make people install: real proof, copyable install, EN + PT-BR, built from 30 viral repos
 - [匠考观（HashNuke/mcp_house）](entry/HashNuke--mcp_house.html)：MCP Server and Client library for Elixir
 - [杂匠斋（Ilexpwh/istack）](entry/Ilexpwh--istack.html)：Delegate outcomes to coding agents. Trust the ledger. Done means seen working. Skills, playbooks, a ledger engine and hooks for Claude Code and Codex.
-- [绳匠笔处（JackyST0/awesome-agent-skills）](entry/JackyST0--awesome-agent-skills.html)：精选AI编程助手技能清单，按工具分类，找技能不用翻
 - [杂索窝（Jakeschincariol/card-skill）](entry/Jakeschincariol--card-skill.html)：11 Claude skills that find the rarest Pokémon card drops, track where they're in stock, line up your order the second they release, and resell at the peak. Nothing is bought or sold without your yes.
 - [园察窖（Jzrmanzano/panelready）](entry/Jzrmanzano--panelready.html)：Practice your thesis or capstone defense with a mock panel that checks your answers against your own thesis and tracks your readiness. Skills and slash commands
 - [货匠台轩（KerryHuang/plugharbor）](entry/KerryHuang--plugharbor.html)：AI agent 工作模式的 plugin marketplace：Claude Code、Codex、pi、agy 共用
