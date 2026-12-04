@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天道契约：我们凭什么用别人的资产</title>
+<!-- 设计判断
+视觉锚点=与前两篇同族的碑刻档案编辑风：墨绿石刻底、宋体主张、细线界格，全文只服务这一个锚点
+主色相来源=墨绿石碑刻字与账本墨线：深绿墨色为骨，石青灰为底
+色系=墨绿主色相四个明度（#f3f4f0 石面 / #e9ede6 换底石层 / #232d27 墨 / #1e5c47 碑刻绿强调）+ 中性灰 #5d6b62
+底色节奏=主底 #f3f4f0 用于全篇；换底 #e9ede6 仅用于尾声一节，同色相相邻明度
+封面=超尺度标题锁合：390px 上「天道契约」四字 64px 独占两行视觉，「天道」二字用碑刻绿强调；开场句为用户原句「把天道契约与原创者绑定」；无图，标题即主视觉
+编辑标记=契约小方印（内联 SVG：方框内一横），贯穿章节眉标，与系列前两篇的账本印同族
+冒险=首屏标题尺度与「天道」二字的单点强调；正文稳定克制
+-->
+<style>
+:root{
+  --bg:#f3f4f0;
+  --bg-2:#e9ede6;
+  --ink:#232d27;
+  --ink-soft:#5d6b62;
+  --accent:#1e5c47;
+  --line:#d3d9d0;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Noto Sans CJK SC",sans-serif;
+  font-size:16px;
+  line-height:1.85;
+}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px;}
+/* 封面 */
+.cover{padding-top:64px;}
+.cover-kicker{
+  font-size:13px;
+  letter-spacing:.35em;
+  color:var(--ink-soft);
+  margin-bottom:18px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.cover h1{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-weight:700;
+  font-size:64px;
+  line-height:1.18;
+  letter-spacing:.02em;
+}
+.cover h1 .hl{color:var(--accent);}
+.cover .sub{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:22px;
+  margin-top:20px;
+  color:var(--ink);
+}
+.cover .openline{
+  margin-top:14px;
+  font-size:15px;
+  color:var(--ink-soft);
+}
+.cover{animation:rise .9s ease both;}
+.cover .sub,.cover .openline{animation:rise 1.1s .15s ease both;}
+@keyframes rise{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+@media (prefers-reduced-motion:reduce){.cover,.cover .sub,.cover .openline{animation:none;}}
+/* 章节 */
+section{margin-top:64px;}
+.eyebrow{
+  font-size:12.5px;
+  letter-spacing:.3em;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+}
+.eyebrow svg{flex-shrink:0;}
+section h2{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:26px;
+  line-height:1.4;
+  font-weight:700;
+  margin-bottom:18px;
+}
+section p{margin-bottom:14px;}
+section p strong{color:var(--ink);}
+.pull{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:19px;
+  line-height:1.7;
+  color:var(--accent);
+  margin:22px 0;
+}
+/* 浅底条目块 */
+.cases{margin-top:6px;}
+.case{
+  background:var(--bg-2);
+  border-radius:4px;
+  padding:16px 18px;
+  margin-bottom:14px;
+}
+.case h3{font-size:16.5px;font-weight:700;margin-bottom:6px;}
+.case .from{font-size:13.5px;color:var(--ink-soft);margin-bottom:8px;}
+.case p{margin:0;font-size:15px;}
+/* 对照表 */
+.compare{width:100%;border-collapse:collapse;margin:18px 0 6px;font-size:14.5px;}
+.compare th,.compare td{padding:9px 10px;text-align:left;border-top:1px solid var(--line);vertical-align:top;}
+.compare th{font-weight:700;font-size:13.5px;color:var(--ink-soft);}
+.compare td:first-child{font-weight:700;white-space:nowrap;}
+.table-scroll{overflow-x:auto;}
+/* 尾声换底 */
+.epilogue{
+  margin-top:64px;
+  background:var(--bg-2);
+  padding:44px 22px 40px;
+}
+.epilogue .inner{max-width:640px;margin:0 auto;}
+/* 来源 */
+.sources{margin-top:48px;padding-bottom:56px;}
+.sources h2{font-size:18px;}
+.sources ol{padding-left:20px;font-size:13.5px;color:var(--ink-soft);}
+.sources li{margin-bottom:6px;}
+@media (min-width:720px){
+  .wrap,.epilogue .inner{max-width:680px;}
+  .cover h1{font-size:76px;}
+}
+</style>
+</head>
+<body data-visualization-style="general-editorial">
+
+<div class="wrap">
+  <div class="cover">
+    <p class="cover-kicker">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="3.5" y1="7" x2="10.5" y2="7" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      设计哲学 · 三
+    </p>
+    <h1><span class="hl">天道</span>契约</h1>
+    <p class="sub">我们凭什么用别人的资产</p>
+    <p class="openline">「把天道契约与原创者绑定。」——一句定调，和它背后的一整套取用之道。</p>
+  </div>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="3.5" y1="7" x2="10.5" y2="7" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      引子
+    </p>
+    <h2>前两篇没回答的问题</h2>
+    <p>这个系列的第一篇说，我们把裁判留在闭环外，让涌现发生在可查的符号层；第二篇说，有限的进化之所以不会长歪，是因为有厚实的先天结构当河床。方向问题解决了，但还有一个更朴素的问题一直没正面回答——</p>
+    <p><strong>进化的粮食从哪来？</strong></p>
+    <p>答案不体面地摆在明处：大量来自别人的作品。我们运营着一个八万多条目的中文工具目录，从弃养池里验尸淘选候选，把别人的成果提炼成自己的算子。这些动作每一个都在「用别人的资产」。批评者只需要问一句：凭什么？</p>
+    <p>这篇就是答案。答案也只有一句话：<strong>每一份作品，都是一份天道契约的显化——而我们选择遵守契约，而不是撕毁它。</strong></p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="3.5" y1="7" x2="10.5" y2="7" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      立论
+    </p>
+    <h2>作品是契约的显化</h2>
+    <p>先说我们对作品的理解。一个人凭自己对天道的理解与感悟，把无形的认知显化落地成一件可用的东西——一段代码、一份文档、一个工具。这件东西一旦落地，就不只是「一个物件」：它是那份理解通过某个人的手，在世界上的一次显化。</p>
+    <p>换句话说，<strong>作品是契约的载体</strong>。契约的甲方是那个最初感悟到什么值得做、怎么做的人；契约的内容，是「这份理解以这种形式存在于世」。你拿到手的从来不只是能跑的代码，还有一份无形的署名——它记得自己从谁的感悟里来。</p>
+    <p>这不是玄学，是最古老的常识。学术传统里叫引用，法律传统里叫著作权，开源社区里叫 LICENSE 和致谢。所有体面的文明都在用各自的方式说同一句话：<strong>显化可以流转，但契约必须随行。</strong></p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="3.5" y1="7" x2="10.5" y2="7" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      关键
+    </p>
+    <h2>契约与原创者绑定</h2>
+    <p>于是采集转化只有两种做法，分野一目了然：</p>
+    <div class="table-scroll">
+    <table class="compare">
+      <thead><tr><th></th><th>占用式采集</th><th>契约式采集</th></tr></thead>
+      <tbody>
+        <tr><td>对作品的理解</td><td>一个可搬走的东西</td><td>一份有署名的契约显化</td></tr>
+        <tr><td>拿走什么</td><td>连代码带署名一起抹掉</td><td>只提炼功能逻辑，代码独立重写</td></tr>
+        <tr><td>留下什么</td><td>出处消失，契约被撕毁</td><td>出处、致谢、许可证、来龙去脉四件套随行</td></tr>
+        <tr><td>长期结果</td><td>生态视其为贼</td><td>生态视其为节点</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>关键在「绑定」两个字的工程含义：契约不是挂在嘴上的敬意，而是<strong>跟着资产走的元数据</strong>。我们把它落成四件套——原创来源、规则协议、来龙去脉、如实边界——写进每一件复刻物的说明文档和只增账本。资产流转到哪里，契约就跟到哪里，拆不开。</p>
+    <p class="pull">我们引用资产，提炼的是自己的原能力；原创永远是原创者的。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="3.5" y1="7" x2="10.5" y2="7" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      实证
+    </p>
+    <h2>规矩长在流程里</h2>
+    <p>这套契约不是贴在墙上的标语，它长在流水线的每一步里。以我们运转中的收养加工线为证：</p>
+    <div class="cases">
+      <div class="case">
+        <h3>许可证是第一关，不是最后一关</h3>
+        <p class="from">深扫准入 · 不扫不收</p>
+        <p>宽松协议才动手，带传染性条款的一律绕开——哪怕那个工具再有价值。按对方的协议办事，是契约的字面义。</p>
+      </div>
+      <div class="case">
+        <h3>代码无血缘，致谢不缺席</h3>
+        <p class="from">轻量复刻 · 独立重写</p>
+        <p>功能可以复刻，逻辑自己写，代码与上游零血缘；但每一件复刻物的文档第一屏就写明：启发自谁、上游在哪、我们改了什么取舍。文远复刻上线时，上游项目连改名带迁移的来龙去脉都如实记录在案。</p>
+      </div>
+      <div class="case">
+        <h3>目录只索引，不占有</h3>
+        <p class="from">八万条目 · 每条都指回原仓库</p>
+        <p>收录别人的工具时，条目链接一律跳回原作者的仓库，不搬代码、不设门槛，收录徽章贴不贴全凭自愿。目录的价值在编排，不在圈地。</p>
+      </div>
+      <div class="case">
+        <h3>来龙去脉写不全，宁可晚发</h3>
+        <p class="from">装修标准 · 烂尾楼不出门</p>
+        <p>每件作品转公开前逐项核对：名字出处、用法、与上游的取舍对比、如实的能力边界。缺一样，补齐才发。契约的完整性优先于发布的速度。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="3.5" y1="7" x2="10.5" y2="7" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      边界
+    </p>
+    <h2>对称性：对自己同样苛刻</h2>
+    <p>这套契约有一个绕不开的检验：我们自己也是显化方。探赜、温故、文远——每一件也是某次感悟的落地，我们也希望别人尊重我们的署名和出处。</p>
+    <p>那么唯一的自洽做法就是：<strong>要求别人怎么对待我们，就先怎么对待别人。</strong>元法则对内对外一个标准，这是它作为「法」的资格。契约若只约束对方，那不叫契约，叫勒索。</p>
+    <p>还要防一种伪善：把契约当装饰，贴在 README 里好看，实际执行时能省则省。所以我们让契约长在流程里而不是口号里——许可证不核过不了深扫，来龙去脉不全过不了装修验收。流程不讲情面，契约才不是空话。</p>
+  </section>
+</div>
+
+<div class="epilogue">
+  <div class="inner">
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="3.5" y1="7" x2="10.5" y2="7" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      尾声
+    </p>
+    <h2>评价一个采集者，先看它怎么对待出处</h2>
+    <p>所以，下次看到任何一套大规模采集、复刻、转化数字资产的体系，别先问它规模多大、效率多高，先问一句：它怎么对待原创者？契约跟不跟着资产走？</p>
+    <p>占用式的采集做得再大，也只是生态里的过客；契约式的采集哪怕从小做起，长出来的是信任——而信任，是生态网络里唯一可复利的资产。</p>
+    <p>异议也留在这里：契约约束的是我们自己，成本真实存在——核查出处、写明来龙去脉、放弃有传染性条款的好东西，每一样都是实打实的慢。这份慢没有出口，它是这套哲学的永久成本，也是它值得的原因。</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="sources">
+    <h2>来源与口径</h2>
+    <ol>
+      <li>收养加工线运行记录，2026年12月4日：弃用池全量核验 809 项，真弃养 53 项入池，首批复刻物含完整致谢与来龙去脉文档。</li>
+      <li>《都在鼓吹自我递归进化，我们为什么把裁判留在闭环外》《先天结构：有限的进化为什么不会长歪》，本系列前两篇，2026年12月。</li>
+      <li>文中观点属作者立场；流程描述基于实际运转中的目录与复刻流水线。</li>
+    </ol>
+  </div>
+</div>
+
+</body>
+</html>
