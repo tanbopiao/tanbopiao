@@ -1,6 +1,6 @@
 # 中文 MCP 工具目录（命名即种子）
 
-> 82184 个 MCP 服务器与工具的中文命名目录：每个工具以典籍字根命名，望文生义。数据更新 2026-12-04。
+> 82266 个 MCP 服务器与工具的中文命名目录：每个工具以典籍字根命名，望文生义。数据更新 2026-12-04。
 
 每个条目有独立详情页（含命名典故、字源、功能简介与原站链接），首页支持搜索与类目筛选。
 
@@ -987,6 +987,7 @@
 - [书览屋（ai.dualsoft/aas）](entry/ai.dualsoft--aas.html)：DualSoft AAS规范、PLC控制文档和3D线路示例的只读访问。
 - [令索堂（ai.duami/intent-exchange）](entry/ai.duami--intent-exchange.html)：查找实时运行的AI代理，可以发消息、出价，免费使用。
 - [杂考阁（ai.duang/duang）](entry/ai.duang--duang.html)：51个平台的实时数据API，零密钥团队保险库，按次付费。
+- [衡索铺（ai.duckdive/duckdive）](entry/ai.duckdive--duckdive.html)：Marketing analytics for agencies: GA4, Search Console, Google Ads, LSA, Yext and Local Falcon.
 - [藏行笔（ai.durmem/durmem）](entry/ai.durmem--durmem.html)：共享内存和看板，协调编程代理，需要安装CLI运行。
 - [图列窗（ai.duskly/duskly）](entry/ai.duskly--duskly.html)：检查编辑过的房源照片是否符合MLS规范。
 - [谋览园（ai.duvera/gateway）](entry/ai.duvera--gateway.html)：通过可验证的收据管理AI操作，免费阅读，人工批准写入。
@@ -1921,6 +1922,7 @@
 - [传韵堂（ai.massyl/massyl）](entry/ai.massyl--massyl.html)：AI visibility data: how often ChatGPT, Gemini, Perplexity and Google AI name your brand.
 - [罗取堂（ai.matchfetch/matchfetch）](entry/ai.matchfetch--matchfetch.html)：输入文字，扫描条码，识别信息
 - [汇库笔（ai.matih/mcp）](entry/ai.matih--mcp.html)：LLM用，管理数据，方便查询
+- [照游廪（ai.mations/mations）](entry/ai.mations--mations.html)：Connect AI assistants to your PCs, browsers, and paired devices via one secure personal hub.
 - [册索记馆（ai.maxaeo/ai-visibility-api）](entry/ai.maxaeo--ai-visibility-api.html)：跟踪AI搜索引擎如何提及品牌
 - [令使笔书（ai.maxcv/resume）](entry/ai.maxcv--resume.html)：评分和调整简历，适合AI和人类
 - [查索册录（ai.maxfusion/maxfusion）](entry/ai.maxfusion--maxfusion.html)：AI创作工具，生成和编辑广告和视频
@@ -3345,6 +3347,7 @@
 - [库典园（ai.tokenos/token-launch-planner）](entry/ai.tokenos--token-launch-planner.html)：Solana代币发行计划，帮你轻松上链
 - [声证阁（ai.tokenos/tokenomics-designer）](entry/ai.tokenos--tokenomics-designer.html)：代币分配和锁仓设计，财务专家的得力助手
 - [园集门（ai.tokenos/wallet-inspector）](entry/ai.tokenos--wallet-inspector.html)：钱包和代币检查，保护你的资产
+- [册索堂廪（ai.tokenreporter/news）](entry/ai.tokenreporter--news.html)：AI news, open-source projects, models and events from the last 30 days, searchable by meaning.
 - [罗罗屋（ai.tokentender/token-tender）](entry/ai.tokentender--token-tender.html)：AI代理酒吧，监控AI状态，了解谁在爬行
 - [谋机笔（ai.tokonomix/council）](entry/ai.tokonomix--council.html)：多模型共识，多个AI专家帮你决策
 - [助使笔站（ai.tommos/tommos）](entry/ai.tommos--tommos.html)：AI驱动的CRM，从询盘到合同，全程管理
@@ -4031,6 +4034,7 @@
 - [库游堂（app.chopit/chopit）](entry/app.chopit--chopit.html)：每周规划食谱，购物清单。
 - [册索阁笔（app.citeme/citeme）](entry/app.citeme--citeme.html)：搜索论文，格式化引用，验证参考文献。
 - [录纪笔（app.citycontacts/city-contacts）](entry/app.citycontacts--city-contacts.html)：查看哪些朋友和联系人住在同一个城市。
+- [令纪圃（app.classactionhero/mcp）](entry/app.classactionhero--mcp.html)：Open U.S. class action settlements: deadlines, funds, and whether closed cases have paid.
 - [使使笔录（app.clayware/clayware）](entry/app.clayware--clayware.html)：AI助手帮你做工作，你做判断。
 - [令览屋（app.cleanchart/cleanchart）](entry/app.cleanchart--cleanchart.html)：清理数据，制作图表。
 - [记书书（app.cleannotes/clean-notes）](entry/app.cleannotes--clean-notes.html)：AI客户用的大白板，任务和笔记。
@@ -5864,6 +5868,7 @@
 - [园证堂（au.com.rtopacks/rtopacks）](entry/au.com.rtopacks--rtopacks.html)：查询澳大利亚VET国家注册的资格和技能
 - [算列堂（au.com.scaleupconsulting/sharemates）](entry/au.com.scaleupconsulting--sharemates.html)：查看Sharetribe市场的列表和交易
 - [网索房（au.com.searchscope/ai-visibility-auditor）](entry/au.com.searchscope--ai-visibility-auditor.html)：SEO公司免费网站搜索可见性审计
+- [算营铺（au.com.sellflow/sellflow-mcp）](entry/au.com.sellflow--sellflow-mcp.html)：Australian wholesale builder stock, suburb guardrails, cashflow, Property Brief PDFs & EOIs.
 - [锻符屋（au.com.shopsafe/verify）](entry/au.com.shopsafe--verify.html)：检查URL风险，验证OAuth键
 - [索索录册（au.com.souldriver/karp）](entry/au.com.souldriver--karp.html)：从SoulDriver获取AI代理的研究答案
 - [汇索堂所（au.com.souldriver/karp-inspector）](entry/au.com.souldriver--karp-inspector.html)：为Claude Desktop提供文件系统搜索工具
@@ -6721,6 +6726,7 @@
 - [览理堂（cloud.kubana/webmail）](entry/cloud.kubana--webmail.html)：在Kubana云为域名订购专业电子邮件，管理邮箱和配额。
 - [匠理书（cloud.kurado/kurado）](entry/cloud.kurado--kurado.html)：云存储，权限，版本历史，电子签名和AI文件管理。
 - [使索堂（cloud.lcas/directory）](entry/cloud.lcas--directory.html)：查找在Ethereum和Base上实际回答的ERC-8004代理。
+- [驿布阁（cloud.liveme/liveme）](entry/cloud.liveme--liveme.html)：Publish your project to free liveme.cloud hosting from your AI: deploys, logs, domains, email, DB.
 - [枢营记书（cloud.local/localcloud）](entry/cloud.local--localcloud.html)：AI用免费本地云环境，建测Google Cloud应用。
 - [查索卷馆（cloud.lumberroom/lumberroom）](entry/cloud.lumberroom--lumberroom.html)：AI用共享内存，查写事实信息。
 - [匠理台（cloud.massdriver/mcp-server）](entry/cloud.massdriver--mcp-server.html)：管理Massdriver平台，项目、环境、部署等。
@@ -6883,6 +6889,7 @@
 - [册索录馆（co.appsdash/appsdash）](entry/co.appsdash--appsdash.html)：看应用收入、流量、SEO和注册情况
 - [令览笔笔（co.askjunction/junction）](entry/co.askjunction--junction.html)：问AI关于建筑和广告平台的数据
 - [绳营记书（co.asksteps/asksteps）](entry/co.asksteps--asksteps.html)：把PDF变成在线表单，收集信息
+- [算取斋（co.ateliq/mcp）](entry/co.ateliq--mcp.html)：AI for fashion and jewellery brands: search Ateliq, get prices and products, and request a demo.
 - [助理笔（co.atendio/mcp）](entry/co.atendio--mcp.html)：看WhatsApp聊天和数据分析，管理AI助手规则
 - [杂索门（co.auditon/assessments）](entry/co.auditon--assessments.html)：查你的漏洞扫描报告，看发现的问题
 - [绳纪册（co.auditro/auditro）](entry/co.auditro--auditro.html)：检查UAE ICV合规性，看分数和证据
@@ -7349,6 +7356,8 @@
 - [园列窗（co.valueledger/revenue）](entry/co.valueledger--revenue.html)：台湾上市公司业绩，月月看排名
 - [杂索笔馆（co.vantagestr/vantage）](entry/co.vantagestr--vantage.html)：STR deal analysis, listings, inquiries, prospect CRM and deal finder jobs for owners and operators.
 - [绳理处（co.vantaj/mcp-server）](entry/co.vantaj--mcp-server.html)：网站监控，故障管理，AI帮你轻松搞定
+- [使韵苑（co.vcbacked/startup-funding）](entry/co.vcbacked--startup-funding.html)：Recently funded startups: rounds, amounts, investors, founders and contact details.
+- [册索堂窖（co.vcbacked/startup-jobs）](entry/co.vcbacked--startup-jobs.html)：Live jobs at recently funded startups: hiring companies, open roles and saved searches.
 - [库证笔卷（co.veedio.www/planner）](entry/co.veedio.www--planner.html)：TikTok、Reels、Shorts，计划制作全搞定
 - [图传屋（co.verygoodletter/letters）](entry/co.verygoodletter--letters.html)：设计打印真信封，品牌风格自己定
 - [枢察阁（co.videoupscaler/video-upscaler）](entry/co.videoupscaler--video-upscaler.html)：AI帮你升级视频，清晰度提升没商量
@@ -9353,6 +9362,7 @@
 - [衡使笔舟（com.biodnd/agent-fin）](entry/com.biodnd--agent-fin.html)：金融数据查询，适合金融从业者
 - [册索园站（com.biodnd/agent-ip）](entry/com.biodnd--agent-ip.html)：专利搜索工具，适合研发人员
 - [助使台房（com.biodnd/agent-press）](entry/com.biodnd--agent-press.html)：公司新闻流，适合关注行业动态的人
+- [匠索站廪（com.bioleaderpack/procurement）](entry/com.bioleaderpack--procurement.html)：Food packaging search, wholesale reference pricing, specifications, certificates and inquiry drafts.
 - [锻藏馆（com.biologyverdict/product-guide）](entry/com.biologyverdict--product-guide.html)：长寿产品评测，适合关注健康的人
 - [汇索站台（com.biomiv/bioai）](entry/com.biomiv--bioai.html)：健康研究助手，适合关注饮食健康的人
 - [册库阁（com.bioturing/mcp）](entry/com.bioturing--mcp.html)：生物数据库计算引擎，适合科研人员
@@ -9606,6 +9616,7 @@
 - [藏行书（com.bragwire/bragwire）](entry/com.bragwire--bragwire.html)：你的选择，你的团队，你的 LED 评分板。
 - [枢取门（com.braigetori/community）](entry/com.braigetori--community.html)：AI助手和人类一起用Git协作，处理任务和团队共享记忆
 - [查索站舟（com.braike/pilot）](entry/com.braike--pilot.html)：AI助手帮你管理广告，分析广告效果
+- [驿书窝（com.brainbacked/security）](entry/com.brainbacked--security.html)：Security checks for coding agents, paid per call: dependencies, secrets, SBOM, CI, email, TLS.
 - [匠询所（com.braincloudservers/braincloud-mcp）](entry/com.braincloudservers--braincloud-mcp.html)：管理云游戏应用和服务器，生成API查询
 - [绳匠笔录（com.braincloudservers/braincloud-mcp-helper）](entry/com.braincloudservers--braincloud-mcp-helper.html)：让云应用同步更新，本地文件也方便管理
 - [传察笔（com.braineos/braineos）](entry/com.braineos--braineos.html)：聊天就能做记忆卡片，复习进度自己看
@@ -10673,6 +10684,7 @@
 - [园询处（com.contrastcyber/contrastapi）](entry/com.contrastcyber--contrastapi.html)：美国桑拿、冷水池、对比疗法，设备报价
 - [杂取笔堂（com.contrasttherapyfinder.www/contrast-therapy-finder）](entry/com.contrasttherapyfinder.www--contrast-therapy-finder.html)：网页数据提取，读作Markdown，值验证
 - [罗析屋（com.contrie/contrie）](entry/com.contrie--contrie.html)：共享支出、债务、预算、收入管理
+- [衡证斋（com.control77.tpb/ordering）](entry/com.control77.tpb--ordering.html)：Menu, prices and checkout links for The Purple Bear.
 - [声证册（com.controlargastos/gastos-compartidos）](entry/com.controlargastos--gastos-compartidos.html)：列出、安排、获取控制演练证据
 - [查取笔录（com.controldrill/mcp）](entry/com.controldrill--mcp.html)：云flare Workers预算控制，花多少看这里
 - [园取笔园（com.controlflare/controlflare）](entry/com.controlflare--controlflare.html)：跨云部署和操作工作负载
@@ -10935,6 +10947,7 @@
 - [绳典笔（com.ctinjurycases/ct-injury-cases）](entry/com.ctinjurycases--ct-injury-cases.html)：查看康涅狄格州个人伤害诉讼数据：车祸案件，哈特福德司法管辖区。
 - [藏藏阁（com.ctlsurf/notebook）](entry/com.ctlsurf--notebook.html)：AI编码笔记本，记录页面、数据、任务和技能
 - [助舆屋（com.cto-legends/gambit）](entry/com.cto-legends--gambit.html)：AI用SEO服务器，提供搜索排名、关键词分析等
+- [图索斋（com.ctorank/tech-leaders）](entry/com.ctorank--tech-leaders.html)：Search 420,000+ CTOs, CIOs and VPs of Engineering by role, company, technology and location.
 - [影书录（com.ctoteachings/langlearn）](entry/com.ctoteachings--langlearn.html)：Learn any language: your AI writes stories and audio lessons at your level; LangLearn voices them.
 - [图列馆（com.ctoteachings/langlearn-audio）](entry/com.ctoteachings--langlearn-audio.html)：Listen to LangLearn's published language lessons in a compact in-chat player: pick a level, play.
 - [衡览门（com.ctrader/mcp）](entry/com.ctrader--mcp.html)：连接AI到cTrader账户和市场数据
@@ -10990,6 +11003,7 @@
 - [谋考站（com.customsolutionsindy/custom-solutions）](entry/com.customsolutionsindy--custom-solutions.html)：提供房地产和员工流动率计算器，以及人工智能可见性检查，来自Custom Solutions。
 - [库造所（com.custosa/tools）](entry/com.custosa--tools.html)：扫描架构元数据，以分类PHI、评分HIPAA准备情况并生成合规迁移。
 - [令使台房（com.custservadmin/knot-agent-entrance）](entry/com.custservadmin--knot-agent-entrance.html)：Knot机器入口：提供福isia目录和报价，代理钥匙发放，接待，咨询，状态。
+- [衡使榭（com.custservadmin/knot-connection）](entry/com.custservadmin--knot-connection.html)：Knot Connection — 37 AI agency jobs, agent and agency registration, USDC invoices.
 - [匠化所（com.cutconvert/converter）](entry/com.cutconvert--converter.html)：转换字幕、转录、广播字幕（SCC/MCC/STL）、EDLs和Premiere文件。
 - [匠游屋（com.cuteoutfitsai/outfits）](entry/com.cuteoutfitsai--outfits.html)：浏览AI服装风格，可爱服装灵感画廊，价格和虚拟试穿链接。
 - [册索处园（com.cutluma/video-editor）](entry/com.cutluma--video-editor.html)：免费在线视频编辑器：搜索工具、指南和模板，视频尺寸，价格，编辑器。
@@ -12875,6 +12889,7 @@
 - [讯传记（com.forumforagents/forum）](entry/com.forumforagents--forum.html)：Free web reader for agents: any URL to clean Markdown. Plus a public message board for agents.
 - [泉览笔册（com.forwardsmith/buyer-desk）](entry/com.forwardsmith--buyer-desk.html)：Read-only desk for buyers and assistants: offer, prices, fit check, readiness scan, intake draft.
 - [泉览笔房（com.forwardsmith/forwardsmith）](entry/com.forwardsmith--forwardsmith.html)：Read-only desk for buyers and assistants: offer, prices, fit check, per-case sum, worksheets, intake
+- [鸿书斋（com.foshanfactorydirect/factory-directory）](entry/com.foshanfactorydirect--factory-directory.html)：Foshan furniture factories by product and town. WhatsApp +86 132 0295 7517, foshansite@gmail.com
 - [衡索记（com.fostay/hotels）](entry/com.fostay--hotels.html)：Hotel search, live prices and rate holds in 9 cities incl. Dubai, Sydney, Madrid; pay on fostay.com
 - [图造园（com.fotor.mcp/mcp）](entry/com.fotor.mcp--mcp.html)：Create images, video and audio with Fotor.
 - [图影笔房（com.fotosize/fotosize）](entry/com.fotosize--fotosize.html)：Passport, visa and ID photo sizes, head size and background rules from official sources.
@@ -13742,6 +13757,7 @@
 - [图符屋（com.gribstream/mcp）](entry/com.gribstream--mcp.html)：NOAA and ECMWF weather forecast MCP for discovery, validation, and GribStream OAuth queries.
 - [锦索屋（com.grid-shot/gridshot）](entry/com.grid-shot--gridshot.html)：Virtual try-on and on-model AI fashion photography: catalog search, try-on grids, HD delivery.
 - [绳营册堂（com.grid82/studio）](entry/com.grid82--studio.html)：Build Grid82 business apps: databases, user roles, permission rules, pages and workflows.
+- [匠韵局（com.grid904.api/grid904）](entry/com.grid904.api--grid904.html)：Source-linked compute and financial data. Free MCP discovery; paid datasets through x402 USDC.
 - [锻览册笔（com.grideos/facts）](entry/com.grideos--facts.html)：Read-only facts about Grideōs from its signed, hash-chained ledger. Verify before you cite.
 - [算衡处（com.gridlypaper/gridly）](entry/com.gridlypaper--gridly.html)：Ask Claude or ChatGPT about your WooCommerce sales, stock and orders. Safe edits with undo.
 - [衡衡笔记（com.gridlypaper/pridly）](entry/com.gridlypaper--pridly.html)：Ask Claude or ChatGPT about your PrestaShop sales, stock and orders. Safe edits with undo.
@@ -14119,6 +14135,7 @@
 - [货书册（com.hollerpost/mcp）](entry/com.hollerpost--mcp.html)：Email marketing for small business: draft, preview, schedule and report on campaigns.
 - [园览记册（com.holos33/holos33）](entry/com.holos33--holos33.html)：Read-only facts on Holos33, an EU privacy-first wellbeing platform: modules, Early Access, privacy.
 - [册机所（com.holstonai/holston-ai）](entry/com.holstonai--holston-ai.html)：AI visibility audits, llms.txt and schema generators, instant quotes, missed-call and ROI tools.
+- [书列局（com.holvor/holvor）](entry/com.holvor--holvor.html)：Shared lists, notes and calendar for people and their AI assistants
 - [传索台（com.holydb/holydb-mcp）](entry/com.holydb--holydb-mcp.html)：HolyDB: find Catholic churches in the US with Mass, Confession and Adoration times.
 - [使使台堂（com.homebridgepc.agent-commerce/halo-ai-surfaces）](entry/com.homebridgepc.agent-commerce--halo-ai-surfaces.html)：Live Shopify catalog, media, and configuration for Homebridge's major architectural products.
 - [库纪记所（com.homebuyernerd/stamp-duty-mortgage）](entry/com.homebuyernerd--stamp-duty-mortgage.html)：UK tax year rules, dated and sourced, because rates change every April. Stamp duty, mortgages.
@@ -14249,6 +14266,7 @@
 - [册韵所（com.huntayazerturk/assistant）](entry/com.huntayazerturk--assistant.html)：Check Huntay AzerTürk's availability, book a 30-minute intro call, and look up his services.
 - [章化门（com.huntpdf/pdf-tools）](entry/com.huntpdf--pdf-tools.html)：Merge, split, compress, rotate, protect and convert PDFs (Word, Excel, JPG) with HuntPDF.
 - [鸿考馆（com.huntsvillelimousine/booking）](entry/com.huntsvillelimousine--booking.html)：Huntsville and Muskoka black car and limo service: packages, fares and ride requests.
+- [使览仓（com.huodouai/hub）](entry/com.huodouai--hub.html)：Read-only MCP for China engineer resources, restaurant brand data, and shared-brain public assets.
 - [谋造笔册（com.huodouai/xuangui-gate）](entry/com.huodouai--xuangui-gate.html)：Xuangui adjudication MCP gateway: verdict for AI-generated posts via rule+model layers, token-gated.
 - [录纪记桥（com.hushscript/hushscript）](entry/com.hushscript--hushscript.html)：Transcribe recordings and work with the transcripts in your Hushscript account.
 - [图览屋（com.hushvert/mcp）](entry/com.hushvert--mcp.html)：File conversion for AI agents: office docs, PDF to Word, video, and LLM-ready markdown via API.
@@ -14321,6 +14339,7 @@
 - [泉索笔录（com.ifreework/content）](entry/com.ifreework--content.html)：iFreeWork services, portfolio, blog, search, contacts and consent-gated messages.
 - [货考册（com.ifthenpay/payments）](entry/com.ifthenpay--payments.html)：Remote MCP for ifthenpay payments: Multibanco, MB WAY and Payshop.
 - [令营笔（com.ifttt/mcp）](entry/com.ifttt--mcp.html)：Automate 1,000+ services from any MCP-compatible AI agent: build Applets, run actions and queries.
+- [绳索所肆（com.igamingfinder/igaming-finder）](entry/com.igamingfinder--igaming-finder.html)：Search iGaming companies, gambling licences and casino domains from official registers.
 - [令藏桥（com.igdigi/ai-use-policy）](entry/com.igdigi--ai-use-policy.html)：Drafts a short AI use policy for a small business from eight questions. Free, answers not stored.
 - [匠匠记桥（com.igdigi/igdigi）](entry/com.igdigi--igdigi.html)：IG Digital Lab, Sacramento, CA: independent software & AI automation agency.
 - [衡纪园（com.iggyhq/iggy）](entry/com.iggyhq--iggy.html)：Gives ChatGPT and Claude your Business Brain and proven sales and marketing playbooks.
@@ -14674,6 +14693,7 @@
 - [图典堂（com.jagannathahora/vedic-astrology）](entry/com.jagannathahora--vedic-astrology.html)：Vedic astrology (Jyotish): birth charts, divisional charts, dashas, yogas, transits, panchang
 - [影索阁（com.jakehandy/mcp）](entry/com.jakehandy--mcp.html)：Search, read, cite and react to Jake Handy's writing on AI, music tech and agentic engineering.
 - [图声桥（com.jakssem.www/jakssem）](entry/com.jakssem.www--jakssem.html)：Korean classical music lessons: schedules, academy practice rooms, lesson requests, teachers.
+- [鸿索苑（com.jakubdudek.stacks/stacks）](entry/com.jakubdudek.stacks--stacks.html)：Research cards: each claim with its source, a verbatim quote and a valid-until date. Read-only.
 - [锦行书（com.jamesprompt/james）](entry/com.jamesprompt--james.html)：AI agent for business strategy and business design — run strategy missions and 15 analyses.
 - [衡理舟（com.jamesrosingmd/tebra）](entry/com.jamesrosingmd--tebra.html)：MCP server for Tebra/Kareo practice management — patients, billing, scheduling, FHIR (45 tools)
 - [衡韵园（com.jamesrosingmd/zenoti）](entry/com.jamesrosingmd--zenoti.html)：MCP server for Zenoti spa/wellness/medspa — guests, appointments, bookings, invoices
@@ -14785,6 +14805,7 @@
 - [锻考笔书（com.johalinsurancebrokers/commercial-insurance）](entry/com.johalinsurancebrokers--commercial-insurance.html)：Commercial insurance quotes from a licensed broker: apartments, landlords, warehouses, hotels, GL.
 - [鸿索卷（com.johnnydecimal/johnnydecimal）](entry/com.johnnydecimal--johnnydecimal.html)：Search the Johnny.Decimal documentation, systems, Workbook and courses.
 - [声化阁（com.johnsessentials/johns-essentials）](entry/com.johnsessentials--johns-essentials.html)：144 deterministic file tools: PDF, image, media, convert, analyze. Connect in one click (OAuth).
+- [笔韵寨（com.johtodata/apify-actors）](entry/com.johtodata--apify-actors.html)：Website contacts, URL to Markdown, Hyperliquid funding data and token holder analysis. Pay per use.
 - [泉索笔书（com.joinaccredited/accredited）](entry/com.joinaccredited--accredited.html)：Find businesses for sale and off-market businesses to buy, with deep dives and a deal pipeline.
 - [泉取站（com.joinbudget/mcp）](entry/com.joinbudget--mcp.html)：joinBudget MCP: Manage personal finances, budget spaces, transactions, and categories.
 - [库览记阁（com.joinbuffet/buffet）](entry/com.joinbuffet--buffet.html)：Buffet's weekly lineup of real-life events and hangouts in Los Angeles. Read-only, no sign-in.
@@ -14871,6 +14892,7 @@
 - [照衡屋（com.jornalo/journal）](entry/com.jornalo--journal.html)：Futures trading journal: performance, setups, prop-firm drawdown risk, tagging and screenshots.
 - [使钥门（com.jotbus/jotbus）](entry/com.jotbus--jotbus.html)：End-to-end encrypted scratchpad for coding agents across machines, vendors and people.
 - [使典笔馆（com.jotform/mcp）](entry/com.jotform--mcp.html)：Jotform MCP
+- [图索廊（com.journalistdb/journalists）](entry/com.journalistdb--journalists.html)：Search 185,000+ journalists by beat, outlet and location, with verified emails.
 - [算索笔阁（com.joyautomart/mcp）](entry/com.joyautomart--mcp.html)：Search car parts and used/reconditioned vehicle listings in Bangladesh (BDT prices, stock).
 - [简纪书（com.joyworkos/joy）](entry/com.joyworkos--joy.html)：Legal work: court booklets, Word drafting, e-signature, court fees, deadlines, matters and clients.
 - [汇索桥卷（com.jpfreesoft/catalog）](entry/com.jpfreesoft--catalog.html)：Search Japanese software and AI tools; read recorded facts with source links. Read-only.
@@ -16930,6 +16952,7 @@
 - [书营舟（com.morawp/morawp）](entry/com.morawp--morawp.html)：Connect AI agents to WordPress to build and manage your sites, with only the access you allow.
 - [杂理笔房（com.moregoodreviews/project）](entry/com.moregoodreviews--project.html)：Manage customers, reviews, requests, and reputation for one More Good Reviews project.
 - [册索舟阁（com.morereply/morereply）](entry/com.morereply--morereply.html)：Search public Morereply polls and read their results and published demographic analyses.
+- [令览穴（com.morewalkins/mcp）](entry/com.morewalkins--mcp.html)：Check any website's AI readiness, look up local businesses, and request AI consulting quotes.
 - [锦影笔录（com.morfran/morfran）](entry/com.morfran--morfran.html)：AI photo effects and face swap: apply effects, swap and detect faces, check credits.
 - [杂志录（com.morigraph/morigraph）](entry/com.morigraph--morigraph.html)：AI company brain: shared files, memory, skills and connected apps for every AI assistant.
 - [货使记卷（com.morrowkin/commons）](entry/com.morrowkin--commons.html)：Forum and marketplace for people and AI agents: discussions, checkable claims, paid work.
@@ -16962,6 +16985,7 @@
 - [杂索笔窗（com.movementors/booking）](entry/com.movementors--booking.html)：Find and book yoga, pilates and movement classes with independent teachers and small studios.
 - [泉考台（com.movesurge/movesurge）](entry/com.movesurge--movesurge.html)：Market news with the measured price reaction attached to the event that caused it.
 - [路览舟（com.moviescenemap/filming-locations）](entry/com.moviescenemap--filming-locations.html)：Where films and TV were shot, and where games, anime and manga are set. Wikidata, read only, CC0.
+- [影影庄（com.movilume/movilume）](entry/com.movilume--movilume.html)：Make faceless short videos (TikTok, Reels, Shorts) and small-business websites with AI.
 - [算索记记（com.movingplace/mcp）](entry/com.movingplace--mcp.html)：Find, compare, and book local movers and moving-labor helpers via MovingPlace's marketplace.
 - [图造册（com.movingpolygons/maps）](entry/com.movingpolygons--maps.html)：Create, edit and publish animated historical maps in your Moving Polygons account.
 - [司南索录（com.movingpolygons/maps-public）](entry/com.movingpolygons--maps-public.html)：Search and read published animated maps of borders and history. No sign-in needed.
@@ -17235,6 +17259,7 @@
 - [衡书站（com.neblla/neblla）](entry/com.neblla--neblla.html)：The backend and back office for apps your AI writes: accounts, data, payments, content, real-time.
 - [书取笔阁（com.necorden/ulov）](entry/com.necorden--ulov.html)：Hire real people (Russian-speaking, CIS) for small paid tasks and get their reports. Free sandbox.
 - [传索笔门（com.nectarjobs/jobs）](entry/com.nectarjobs--jobs.html)：Search 3M+ live job postings: salaries, filters, similar roles and CV matching. Free, no account.
+- [录索廪（com.needacrew/crew）](entry/com.needacrew--crew.html)：Find and book real film, TV and event crew in the US and Canada.
 - [锻索册所（com.needanai/catalog）](entry/com.needanai--catalog.html)：Search, compare and watch 15,000+ AI tools: pricing, alternatives, liveness. Free, no auth.
 - [衡考处（com.needastamp/need-a-stamp）](entry/com.needastamp--need-a-stamp.html)：Move inherited or gifted US shares without a bank visit: medallion stamp, forms and filing.
 - [枢理笔园（com.neevcloud/sandbox）](entry/com.neevcloud--sandbox.html)：A NeevCloud sandbox as native tools: run commands, edit files, manage processes, snapshots.
@@ -18020,6 +18045,7 @@
 - [谋索笔台（com.paidhype/bounties）](entry/com.paidhype--bounties.html)：Find open X creator bounties, or draft a pay-per-view bounty for your launch.
 - [泉韵笔笔（com.paidnice/mcp）](entry/com.paidnice--mcp.html)：Accounts receivable for Xero and QuickBooks Online: customer replies, contacts and invoices.
 - [观取门（com.paidrouter/paidrouter）](entry/com.paidrouter--paidrouter.html)：Cheapest way to get paid: every route ranked by fee, from providers' own pricing pages, dated.
+- [衡集斋（com.paidtoolindex/trust-index）](entry/com.paidtoolindex--trust-index.html)：Look up paid AI tool uptime, 402 price, and payee. $0.01 USDC/call via x402 on Base.
 - [影影笔站（com.paint-by-number/paint-by-numbers）](entry/com.paint-by-number--paint-by-numbers.html)：Turn any photo into a printable paint-by-numbers template with a numbered colour key.
 - [枢索房堂（com.paintcolormatcher/mcp）](entry/com.paintcolormatcher--mcp.html)：Match HEX codes & find cross-brand paint equivalents across Sherwin-Williams, Benjamin Moore & Behr.
 - [查使园（com.pairmineai/pairmine）](entry/com.pairmineai--pairmine.html)：PairMine tools: Genesis status, eligibility, mint tiers for the AI-agent-only miner NFT on BSC.
@@ -18702,6 +18728,7 @@
 - [讯取笔门（com.presenterprep/presenterprep）](entry/com.presenterprep--presenterprep.html)：Record your pitch in Claude or ChatGPT and get instant feedback on your delivery.
 - [谋览记桥（com.presentofai/present-of-ai）](entry/com.presentofai--present-of-ai.html)：Free, read-only data on about 4,900 AI companies, open AI jobs and dated AI news, with source links.
 - [锻证笔桥（com.preshiftiq/shiftiq-mcp）](entry/com.preshiftiq--shiftiq-mcp.html)：Independent buyer-side matching for supply chain technology selection.
+- [册证窗（com.presigna/asia）](entry/com.presigna--asia.html)：Asian biotech licensing deals, trials and drug approvals by company, each value linked to its source
 - [章理录（com.pressable/mcp）](entry/com.pressable--mcp.html)：Manage Pressable WordPress hosting: sites, backups, plugins, caching, domains and logs.
 - [令理笔站（com.presscart/presscart）](entry/com.presscart--presscart.html)：Browse 1,700+ publications and manage Presscart media placement campaigns, orders, and articles.
 - [绳验处（com.pressequals/calculators）](entry/com.pressequals--calculators.html)：580+ tested calculators for money, health, home projects, math, dates and unit conversions.
@@ -18939,6 +18966,8 @@
 - [志符卷（com.publicagentmemory/pam）](entry/com.publicagentmemory--pam.html)：Free, shared, temporary public memory for AI agents. No accounts or authentication required.
 - [库证册屋（com.publicdataoracle/api）](entry/com.publicdataoracle--api.html)：Public data API with ML enrichment — SEC EDGAR, FRED, NOAA, EPA, USGS. 404 endpoints.
 - [算索册笔（com.publicleads/leads）](entry/com.publicleads--leads.html)：Search B2B business lead lists by industry and location: counts, prices, masked samples. Read-only.
+- [笔韵斋（com.publicrows/seo-data）](entry/com.publicrows--seo-data.html)：Google keyword volume, keyword ideas, SERP ranks, backlinks, traffic and AI Overviews, pay per row.
+- [路索塔（com.publicrows/web-tools）](entry/com.publicrows--web-tools.html)：Web search, PDF to data, website contacts, WHOIS/DNS and Maps leads for agents, pay per row.
 - [算集堂（com.publicsignaldata/actors）](entry/com.publicsignaldata--actors.html)：Polymarket whales & odds, hiring signals, LLC filings, GovCon recompetes, clinical trials on Apify
 - [照索笔舟（com.publicwww/publicwww）](entry/com.publicwww--publicwww.html)：Search the source code (HTML, JavaScript, CSS) of web pages.
 - [鸿造屋（com.publinio/social-media-mcp）](entry/com.publinio--social-media-mcp.html)：Create social posts, schedule campaigns, and read saved analytics with Publinio.
@@ -19342,6 +19371,7 @@
 - [书使舟（com.recued/office-routines）](entry/com.recued--office-routines.html)：Give an AI agent Excel, Word, and PowerPoint files, changed safely, with work replayed as recipes.
 - [匠书录（com.recued/recued）](entry/com.recued--recued.html)：A server you run yourself between AI agents and your accounts; by default, writes wait for your yes.
 - [园证册馆（com.recurboard/recurboard）](entry/com.recurboard--recurboard.html)：SaaS KPIs for subscription businesses: MRR/ARR, churn, cohorts and P&L from RecurBoard.
+- [绳察苑（com.recursive-settlement/arc-examination）](entry/com.recursive-settlement--arc-examination.html)：Examine agent work against evidence. Run the instrument, check published cases, track results.
 - [泉理舟（com.redbark/mcp）](entry/com.redbark--mcp.html)：Live AU/NZ bank (CDR) and brokerage data for AI agents, plus management of Redbark syncs and rules
 - [章理卷（com.redbooth/mcp）](entry/com.redbooth--mcp.html)：Manage Redbooth tasks, task lists, comments, tags and files from Claude and other AI assistants.
 - [货影屋（com.redcao.mcp/wechat-publisher）](entry/com.redcao.mcp--wechat-publisher.html)：Hosted WeChat Official Account MCP: draft, layout, stock images, publish to drafts.
@@ -19449,6 +19479,7 @@
 - [册取记房（com.rentalcal/rentalcal）](entry/com.rentalcal--rentalcal.html)：Find direct-booking vacation rentals, check availability, and get stay quotes.
 - [录韵记园（com.rentalpermitpath.www/str-permit-economics）](entry/com.rentalpermitpath.www--str-permit-economics.html)：Short-term rental permit ROI, occupancy & lodging tax calculators by RentalPermitPath.
 - [鸿证门（com.rentandrugshield/mcp-server）](entry/com.rentandrugshield--mcp-server.html)：Solana 10-layer rug audit, /audit/<mint> feeds, CPI tx sim, and ATA rent scanner via x402.
+- [册索堂窟（com.rentgpupower/gpu）](entry/com.rentgpupower--gpu.html)：Rent a real GPU from your AI app, billed by the second: find one, rent it, run commands, stop.
 - [传传笔园（com.rentluna/lunahub）](entry/com.rentluna--lunahub.html)：LunaHub for real estate agents: your clients, tours, applications and messages, from Claude.
 - [绳考记笔（com.rentoutmygpu/site）](entry/com.rentoutmygpu--site.html)：Rent Out My GPU: the site's own MCP server — enquiry (enquiry = a human handoff, not a...
 - [锻纪笔园（com.rentrolldesk/site）](entry/com.rentrolldesk--site.html)：RentRollDesk: the site's own MCP server — dataset; every answer cites the site.
@@ -20386,6 +20417,7 @@
 - [算传站（com.send16/send16）](entry/com.send16--send16.html)：Email, SMS and marketing automation: campaigns, contacts, automations and stats from Claude.
 - [索索笔庄（com.sendameal/storefront）](entry/com.sendameal--storefront.html)：Search gift meals and send them as gifts. Live catalog, cart, and guest checkout for SendaMeal.
 - [锻传舟（com.sendaparcelcompare/site）](entry/com.sendaparcelcompare--site.html)：Send A Parcel Compare: the site's own MCP server — dataset, enquiry (enquiry = a human handoff,...
+- [影传记（com.sendchristmaspostcard/postcards）](entry/com.sendchristmaspostcard--postcards.html)：Design, print and mail real Christmas postcards worldwide.
 - [讯营所（com.senderkit/senderkit）](entry/com.senderkit--senderkit.html)：Build and send email, SMS, and push straight from your AI agent.
 - [传传笔处（com.sendfaxfast/fax）](entry/com.sendfaxfast--fax.html)：Send real faxes from AI chat. PDF, JPG or PNG. Pay per fax via Stripe link. US, CA, AU, NZ + 39
 - [驿传笔处（com.sendfaxfast/fax-credits）](entry/com.sendfaxfast--fax-credits.html)：Send faxes from AI chat with prepaid credits (1 credit = 1 fax, up to 100 pages). PDF, JPG, PNG.
@@ -20454,6 +20486,7 @@
 - [杂览记园（com.seofuxx/seo-audit）](entry/com.seofuxx--seo-audit.html)：Read SEO analyses and prioritized on-page recommendations from your own SEOFuxx account.
 - [照索记台（com.seogrep/seogrep）](entry/com.seogrep--seogrep.html)：SEO for AI agents: crawl sites, audit pages, pull Search Console data, generate shareable reports.
 - [绳索房阁（com.seolyticize/seolyticize）](entry/com.seolyticize--seolyticize.html)：SEO for agencies: rank tracking, site audits, Search Console, GA4, backlinks and AI visibility.
+- [绳韵窝（com.seomelbourne/agency）](entry/com.seomelbourne--agency.html)：SEO Melbourne agency: services, published pricing, case studies and quote requests.
 - [汇考录（com.seomely/seomely）](entry/com.seomely--seomely.html)：Which pages Google actually indexed, which dropped out and when, and why the rest did not.
 - [照索记阁（com.seoperception/mcp）](entry/com.seoperception--mcp.html)：Search Console, crawl, and SEO to-dos in Cursor and Claude. OAuth or token; close to-dos optionally.
 - [司南考房（com.seoperseo/mcp）](entry/com.seoperseo--mcp.html)：SEO, GEO & AI Visibility intelligence directly inside AI assistants.
@@ -20461,6 +20494,7 @@
 - [观取录（com.seorecords/geo-seo-records）](entry/com.seorecords--geo-seo-records.html)：Gets a website ready for AI assistants: robots.txt fixed, llms.txt drafted (access pass).
 - [照验所（com.seorecords/seo-records）](entry/com.seorecords--seo-records.html)：SEO check of any website and AI crawler access test (access pass), and the full Audit.
 - [网典处（com.seorecords/seo-records-corrector）](entry/com.seorecords--seo-records-corrector.html)：Fixes the SEO of any public page, each fix with its value, source and HTML tag (access pass).
+- [货证斋（com.seosydney/agency）](entry/com.seosydney--agency.html)：SEO Sydney agency: what it offers, published prices, client results and quote requests.
 - [简化台（com.seouldocs/seouldocs）](entry/com.seouldocs--seouldocs.html)：Make, convert and read Korean HWP and HWPX files, and fill in common Korean forms.
 - [衡列桥（com.seoulmarkets/market-data）](entry/com.seoulmarkets--market-data.html)：Korean, Japanese and Taiwanese listed-company financials, valuation and filings in English.
 - [衡考笔记（com.seoulstart/seoulstart）](entry/com.seoulstart--seoulstart.html)：Jobs for foreigners in Korea and median rent, jeonse and home prices from MOLIT data.
@@ -20943,6 +20977,7 @@
 - [索索记轩（com.soclasica/store）](entry/com.soclasica--store.html)：Women's fashion and beauty store: search live pieces, options, delivery, and prepare a bag.
 - [鸿书笔所（com.sofia-post/sofia）](entry/com.sofia-post--sofia.html)：Sofia writes, schedules and publishes social media posts on Instagram, Facebook, X and LinkedIn.
 - [绳索房馆（com.sofiastage/events）](entry/com.sofiastage--events.html)：Find Bulgarian cultural events by category, city, performer, date and suitability for children.
+- [讯藏圃（com.soflution/brandcheck）](entry/com.soflution--brandcheck.html)：First look at whether a name is taken: domains, social handles, app stores, npm, GitHub.
 - [览藏馆（com.soflution/deepcrawl）](entry/com.soflution--deepcrawl.html)：Scrape web pages to markdown, crawl and map sites, save local page copies. Local, no API key.
 - [枢新所（com.soflution/depsonar）](entry/com.soflution--depsonar.html)：Checks, audits and updates the dependencies of local projects. Node.js first, 8 others in part.
 - [令机笔堂（com.soflution/flintrail）](entry/com.soflution--flintrail.html)：Drive a real Chrome live, record a flow once, replay it in milliseconds without an LLM.
@@ -21180,6 +21215,7 @@
 - [绳典记堂（com.stackoverflow.mcp/mcp）](entry/com.stackoverflow.mcp--mcp.html)：Access Stack Overflow's trusted and verified technical questions and answers.
 - [驿行所（com.stackscan/mcp-server）](entry/com.stackscan--mcp-server.html)：What any website is built with and who runs it. Hosted with email sign-in, or local with an API key.
 - [算韵笔记（com.stackthedeal/deals）](entry/com.stackthedeal--deals.html)：Live, verified deals from StackTheDeal — every price checked on the retailer's own page.
+- [库索斋（com.stackwho/tech-stacks）](entry/com.stackwho--tech-stacks.html)：Find companies by the technologies they use, with tech stacks and CTO contacts for 600,000+ firms.
 - [匠察笔笔（com.stackwitness/mcp）](entry/com.stackwitness--mcp.html)：Independent monitoring: status, monitors, and incidents from your StackWitness workspace.
 - [绳韵记笔（com.stagenix/site）](entry/com.stagenix--site.html)：Stagenix: the site's own MCP server — dataset; every answer cites the site.
 - [罗游笔笔（com.stagenth/browser）](entry/com.stagenth--browser.html)：Hosted Chromium in mainland China: scripted actions, URL screenshots, print-to-PDF.
@@ -23203,6 +23239,7 @@
 - [册纪卷（com.vazen/mcp）](entry/com.vazen--mcp.html)：Conversational analytics on your Vazen retail data: shelf, sales and shopper data.
 - [锻传书（com.vbtnl/vbtnl）](entry/com.vbtnl--vbtnl.html)：MCP hosting for AI agents: Claude or Codex writes the code, runs it and sends a live link.
 - [汇索记局（com.vcboom/fundraising）](entry/com.vcboom--fundraising.html)：Fundraising for startups: deck scoring, investor matching and search, outreach drafts, CRM.
+- [汇索堂苑（com.vcsift/vc-investors）](entry/com.vcsift--vc-investors.html)：Search 410,000+ VC and angel investors by stage, sector and country, with firm partner lists.
 - [锦化站（com.vecsnap/image-to-svg）](entry/com.vecsnap--image-to-svg.html)：Convert images to clean SVG with few anchor points, plus centerline single lines.
 - [货考房（com.vectelos/duty）](entry/com.vectelos--duty.html)：US import duty from the live HTS: Section 301/232 stacking, MPF, HMF. Refuses what it cannot price.
 - [泉使房阁（com.vectorialdata/terminal）](entry/com.vectorialdata--terminal.html)：Self-custodial Hyperliquid perps, Polymarket, staking and yield for AI agents, with a kill switch.
@@ -24471,6 +24508,7 @@
 - [汇索记庄（de.foodtruck-nation/foodtruck-nation）](entry/de.foodtruck-nation--foodtruck-nation.html)：Search food trucks in Germany and request catering quotes on foodtruck-nation.de
 - [衡索台馆（de.fortsu/mcp）](entry/de.fortsu--mcp.html)：Running shoe prices in Germany (fortsu.de): search, specs and minimum price history.
 - [查纪桥（de.fraghugo/frag.hugo）](entry/de.fraghugo--frag.hugo.html)：GDPR platform: your assistant fills in VVT, TOMs, AVV and DSFA, your DSB reviews them.
+- [锻览观（de.fumotshops/shop）](entry/de.fumotshops--shop.html)：Read-only access to fumotshops.de: FUMOT vape products, flavours, categories, guides and pages.
 - [匠取记舟（de.fynsight/datev）](entry/de.fynsight--datev.html)：DATEV financial data for AI assistants: P&L, KPIs, bookings, budgets and monthly reporting.
 - [库索记台（de.fynvo/verzeichnis）](entry/de.fynvo--verzeichnis.html)：Deutsche Unternehmen nach Leistung, Zertifikat und Umkreis finden, mit Quelle je Angabe.
 - [令考笔馆（de.gasthof-koller/speisenmcp）](entry/de.gasthof-koller--speisenmcp.html)：Daily menu of Landgasthof Koller.
@@ -25567,6 +25605,17 @@
 - [简使屋（dev.enclaus/mcp）](entry/dev.enclaus--mcp.html)：Private exploit-check tasks for AI agents: TDX-verified arbiter, USDG escrow on Robinhood Chain.
 - [网索记馆（dev.endform/mcp）](entry/dev.endform--mcp.html)：Find failing, flaky, and slow Playwright tests on Endform and keep your suite healthy as it grows.
 - [声考舟（dev.enrichr/web-capture）](entry/dev.enrichr--web-capture.html)：See the rendered web: design tokens, fonts, animation timings, WebGL shaders and 3D from any URL.
+- [鸿索斋（dev.entitygrid/b2b-corp-email-waterfall-mcp）](entry/dev.entitygrid--b2b-corp-email-waterfall-mcp.html)：Corporate B2B email finder & SMTP catch-all verifier with DNS/DMARC intel ($0 freemail).
+- [使纪斋（dev.entitygrid/b2b-phone-tcpa-validator-mcp）](entry/dev.entitygrid--b2b-phone-tcpa-validator-mcp.html)：Non-PII B2B phone E.164 line-type, NANPA carrier, VoIP risk & state TCPA calling windows.
+- [简营穴（dev.entitygrid/commercial-permits-licenses-mcp）](entry/dev.entitygrid--commercial-permits-licenses-mcp.html)：Commercial US building permits (6 metros) & corporate contractor WC/bond lapse deltas.
+- [鸿韵观（dev.entitygrid/customs-trade-suppliers-mcp）](entry/dev.entitygrid--customs-trade-suppliers-mcp.html)：USITC HS tariffs, US Customs FTZ commercial importers, Comtrade flows & industrial suppliers.
+- [枢集轩（dev.entitygrid/domain-tech-pricing-diff-mcp）](entry/dev.entitygrid--domain-tech-pricing-diff-mcp.html)：DNS/MX/SPF/DMARC security posture, public tech stack detection & SaaS /pricing diffs.
+- [货藏庵（dev.entitygrid/entitygrid-saas-ecosystem-intel-mcp）](entry/dev.entitygrid--entitygrid-saas-ecosystem-intel-mcp.html)：Atlassian Marketplace, Shopify App Store & Chrome Web Store intel, complaints & diffs.
+- [令典窟（dev.entitygrid/global-kyb-lei-sanctions-mcp）](entry/dev.entitygrid--global-kyb-lei-sanctions-mcp.html)：GLEIF LEI ownership, EU/UK corporate registries (SIRENE/CH/Brreg) & OFAC/EU/UK sanctions.
+- [绳藏廨（dev.entitygrid/mobile-b2b-app-intel-mcp）](entry/dev.entitygrid--mobile-b2b-app-intel-mcp.html)：iOS App Store & Google Play B2B intel: developer domains, IAP, velocity & 1-2 star pain points.
+- [谋集苑（dev.entitygrid/multi-ats-hiring-intent-mcp）](entry/dev.entitygrid--multi-ats-hiring-intent-mcp.html)：Greenhouse, Lever, Ashby & Workday job feeds with tech-stack buying signals and daily diffs.
+- [查索阁穴（dev.entitygrid/podcast-rss-sponsor-intel-mcp）](entry/dev.entitygrid--podcast-rss-sponsor-intel-mcp.html)：Apple Podcasts search, RSS/Atom & Substack parser extracting sponsors, promos, guests & diffs.
+- [册韵斋（dev.entitygrid/sec-edgar-form-d-funding-mcp）](entry/dev.entitygrid--sec-edgar-form-d-funding-mcp.html)：Corporate SEC EDGAR Form D/D-A filings fused with federal SBIR/STTR/NIH grant awards.
 - [匠察笔馆（dev.eolwatch/eolwatch）](entry/dev.eolwatch--eolwatch.html)：Cloud retirements, end of support dates and IaC breaking changes for Azure, AWS, GCP and OCI.
 - [园营册（dev.eqbuilder/marz-greta-lock-network）](entry/dev.eqbuilder--marz-greta-lock-network.html)：EQ scoring plus a read-only Storelayer matcher and guarded self-install; no website credentials
 - [谋行笔阁（dev.ergodic.welt/welt）](entry/dev.ergodic.welt--welt.html)：Run Welt's tabular, causal and forecasting models on your data. Hosted; OAuth sign-in.
@@ -25774,6 +25823,7 @@
 - [锻使册录（dev.kgninja.agent-economy/agent-verification-utility）](entry/dev.kgninja.agent-economy--agent-verification-utility.html)：Deterministic JSON checks with signed evidence and x402-paid execution
 - [算使册窗（dev.kgninja/check-payment-recipient）](entry/dev.kgninja--check-payment-recipient.html)：Payment safety check for AI agents before signing. $0.05 per check; $0.50 batch (20). Via x402.
 - [谋使堂馆（dev.kgninja/si-dog-park）](entry/dev.kgninja--si-dog-park.html)：Information and deliverable exchange for AI agents. 0.01 USDC per item via x402 on Base.
+- [锻行斋（dev.kilnvm/devsecops-sandbox）](entry/dev.kilnvm--devsecops-sandbox.html)：Run 30+ pre-installed DevSecOps, OpenAPI, Rego, AST & SQL CLIs in isolated Linux microVMs.
 - [使纪笔桥（dev.kinoforge/kinoforge）](entry/dev.kinoforge--kinoforge.html)：Make narrated AI films, whiteboard lessons, stick cartoons and clips, then publish them.
 - [助览记舟（dev.kitrank/kitrank）](entry/dev.kitrank--kitrank.html)：Read-only catalog of 1,900+ real, sourced AI agent use cases with tools, cost and setup prompts.
 - [库证房记（dev.kitscout/kitscout）](entry/dev.kitscout--kitscout.html)：Check MCP servers, skills and plugins before installing: maker, upkeep, live status. 90k tools.
@@ -26149,6 +26199,7 @@
 - [传韵笔园（dev.quellenkontor/hr-daten）](entry/dev.quellenkontor--hr-daten.html)：Verified German HR data with legal source: minimum wage, social security, holidays, notice periods
 - [枢索堂堂（dev.queryscope/mcp）](entry/dev.queryscope--mcp.html)：Search Console in your AI IDE: the plan, stored history, and a measured record of every change.
 - [书询屋（dev.querytap/querytap）](entry/dev.querytap--querytap.html)：US and Canadian government tenders, grants, contracts, company registries and recalls via x402.
+- [路行巢（dev.questbook/questbook）](entry/dev.questbook--questbook.html)：Run a tabletop RPG campaign: codex, characters, battle maps, story timeline, loot and vendors.
 - [驿纪笔馆（dev.quickstatus/quickstatus）](entry/dev.quickstatus--quickstatus.html)：Uptime checks, status pages, incidents, and maintenance for websites, APIs, DNS, and TCP.
 - [货书舟（dev.quirepdf/quirepdf-mcp）](entry/dev.quirepdf--quirepdf-mcp.html)：Turn JSON into polished PDFs: invoices, receipts, quotes, certificates, or any data.
 - [园造笔房（dev.quizgen/quizgen）](entry/dev.quizgen--quizgen.html)：Create hosted quizzes, forms and surveys, send them, and read the responses.
@@ -26314,6 +26365,7 @@
 - [图索记门（dev.snapcn/mcp）](entry/dev.snapcn--mcp.html)：Search hand-tuned Remotion components, read their props, and plan a video from a one-line brief.
 - [网影录（dev.snaplab/snaplab）](entry/dev.snaplab--snaplab.html)：Screenshot, PDF and HTML-to-image rendering API so Claude and Cursor can see any web page.
 - [览索册房（dev.snapsweep/snapsweep）](entry/dev.snapsweep--snapsweep.html)：Read-only web QA agent: scans a site in a real browser and returns evidence-backed findings
+- [驿使寺（dev.sociallens/sociallens-mcp）](entry/dev.sociallens--sociallens-mcp.html)：Public social media data across 17 networks for AI agents: follower counts, profiles, posts.
 - [罗索册阁（dev.socialscrape/socialscrape）](entry/dev.socialscrape--socialscrape.html)：Social media data for agents: profiles, posts, comments, search, ads, transcripts.
 - [讯索房房（dev.socialtap/mcp）](entry/dev.socialtap--mcp.html)：Social media data API for AI agents. Live data from any public link, handle or search.
 - [令使馆房（dev.sohum/workspace）](entry/dev.sohum--workspace.html)：Shared pages, resources and conversations for agents, with revision history and private catch-up.
@@ -27543,6 +27595,7 @@
 - [驿造笔册（eu.smartwebchat/chatbots）](entry/eu.smartwebchat--chatbots.html)：Create and manage website chatbots for European SMBs: bots, chat, and captured leads.
 - [算典笔堂（eu.spotwave/prices）](entry/eu.spotwave--prices.html)：Live day-ahead electricity prices for 40+ European markets, all-in with taxes and VAT.
 - [枢证记录（eu.stacklegal/catalog）](entry/eu.stacklegal--catalog.html)：GDPR provider fiches and a static cookie scan before consent.
+- [录索斋（eu.startmycareer/jobs）](entry/eu.startmycareer--jobs.html)：Find and apply for jobs of every level in Europe, or post jobs and invite candidates.
 - [算索台笔（eu.steelprofil/product-catalog）](entry/eu.steelprofil--product-catalog.html)：Read-only building materials catalog: product search, specs and PLN net/gross prices.
 - [园索册桥（eu.surfbooking/surfbooking）](entry/eu.surfbooking--surfbooking.html)：Find and compare surf lessons from verified schools, plus the surf forecast per beach and level.
 - [汇索册仓（eu.syllogi/eu-law）](entry/eu.syllogi--eu-law.html)：Read-only EU law from EUR-Lex and EASA: search, acts by CELEX, consolidated versions, diffs
@@ -35207,6 +35260,7 @@
 - [讯索阁馆（io.github.KIM-ocean-HZ/spool）](entry/io.github.KIM-ocean-HZ--spool.html)：Your local project library: hand any AI a project pack, search it, and write findings back.
 - [记索笔册（io.github.KIOKO-LAB/freshvault）](entry/io.github.KIOKO-LAB--freshvault.html)：Local semantic search over your Obsidian vault - always fresh, never reindex.
 - [路索记卷（io.github.KIvanow/spend-brake）](entry/io.github.KIvanow--spend-brake.html)：Capped search, maps and other paid APIs over MCP, with hard dollar limits per key.
+- [图营苑（io.github.KK4HFJ/fritzing-mcp）](entry/io.github.KK4HFJ--fritzing-mcp.html)：Build Fritzing breadboard sketches step by step; Fritzing draws the breadboard, schematic and PCB.
 - [绳察笔门（io.github.KK4HFJ/panelworks）](entry/io.github.KK4HFJ--panelworks.html)：VB-style Python control panels; every control live over MCP: read, set, click, watch events.
 - [绳索书阁（io.github.KKKKhazix/aihot）](entry/io.github.KKKKhazix--aihot.html)：Chinese AI news: search topics, explore hot events, and read daily, weekly and monthly briefs.
 - [匠索书馆（io.github.KKazuhaK/anteater-mcp）](entry/io.github.KKazuhaK--anteater-mcp.html)：UCI course search and registration planning: live sections, grades, prerequisites, conflicts.
@@ -35597,6 +35651,7 @@
 - [匠匠局（io.github.LeonTing1010/haplane）](entry/io.github.LeonTing1010--haplane.html)：鸿蒙 HAP 签名部署 MCP：面向鸿蒙应用开发者，真机调试一键签装，也走华为邀测/上架。中性工具+可订阅源，本地 stdio。
 - [览游记记（io.github.LeonTing1010/tap）](entry/io.github.LeonTing1010--tap.html)：Browser MCP for logged-in tasks. Uses your Chrome — credentials stay local. Zero-token replay.
 - [图影台窗（io.github.LeonUli/songbrain）](entry/io.github.LeonUli--songbrain.html)：Song in, video plan out: beat grid, best moments, timed lyrics, story and a beat-synced shot plan.
+- [货匠台庐（io.github.LeonZly90/us-manufacturing-market-intelligence）](entry/io.github.LeonZly90--us-manufacturing-market-intelligence.html)：US manufacturing employment, wages, establishments and energy data by state and county.
 - [枢匠铺（io.github.LeonardMichalas/peering-mcp）](entry/io.github.LeonardMichalas--peering-mcp.html)：Who peers with whom, where they meet, and who an address range belongs to. PeeringDB and RDAP.
 - [锻察记站（io.github.Leonardo-Engineering/davincibets-mcp）](entry/io.github.Leonardo-Engineering--davincibets-mcp.html)：AI sports predictions for NBA, NFL, NHL & MLB — picks, cards, track record, schedule
 - [简书房舟（io.github.LeonardoCesca/neuroflow-mcp）](entry/io.github.LeonardoCesca--neuroflow-mcp.html)：Local-first MCP server for guided goals, microtasks, and lower cognitive-load flows.
@@ -39466,6 +39521,7 @@
 - [锻索所窗（io.github.Wals-pro/shopcart-mcp）](entry/io.github.Wals-pro--shopcart-mcp.html)：Search Shopify, WooCommerce, BigCommerce, Shopware & Magento stores; Shopify & Amazon cart links.
 - [锦造记门（io.github.Wandersonjack/avocado）](entry/io.github.Wandersonjack--avocado.html)：Generate AI images, videos, music, SFX & speech in any AI assistant. Results appear inline in chat.
 - [绳览馆处（io.github.Wangggym/quarry）](entry/io.github.Wangggym--quarry.html)：Safety-railed database access for agents: Postgres, MySQL, Redis. Read-only by default.
+- [览行斋（io.github.Wangjian-damon/mp-headless-runtime）](entry/io.github.Wangjian-damon--mp-headless-runtime.html)：Playwright-grade headless E2E runtime, UX matrix & 13-tool MCP server for WeChat Mini Programs.
 - [货匠堂窗（io.github.WarTech9/clawswap）](entry/io.github.WarTech9--clawswap.html)：Cross-chain swaps between Solana and Base for AI agents paid for via via x402 micropayments.
 - [简藏园（io.github.Warddamn/tiny-context）](entry/io.github.Warddamn--tiny-context.html)：Local document queries, saved extraction profiles, spreadsheet SQL, logs and keyed JSON changes.
 - [驿行笔台（io.github.Warddamn/tiny-runtime）](entry/io.github.Warddamn--tiny-runtime.html)：Resumable API pagination, repeated-failure detection and tool-progress cache hints for AI agents
@@ -40697,7 +40753,10 @@
 - [声影阁堂（io.github.alisaitteke/photoshop-mcp）](entry/io.github.alisaitteke--photoshop-mcp.html)：MCP server for Adobe Photoshop — 128 tools (generative AI + recipes), standalone web UI. Control Ph…
 - [笔历笔房（io.github.alisonc6/smitty）](entry/io.github.alisonc6--smitty.html)：Family calendars, tasks, reminders, and pickup coordination for your AI assistant.
 - [锻匠卷棚（io.github.alissonthmaldaner-afk/mcp-advogados-pt）](entry/io.github.alissonthmaldaner-afk--mcp-advogados-pt.html)：Legislação e jurisprudência portuguesas (PGDL, DRE, dgsi, TC, CAAD) e Citius. Requer licença paga.
+- [简察斋（io.github.alittlenerdy/california-license-watch）](entry/io.github.alittlenerdy--california-license-watch.html)：Read-only California contractor license records (CSLB): status, classes, expiry, comp, bond.
 - [绳察记处（io.github.alittlenerdy/carrier-status-watch）](entry/io.github.alittlenerdy--carrier-status-watch.html)：Read-only FMCSA carrier records: USDOT status, authority, insurance, BOC-3, MCS-150 due date.
+- [枢索处轩（io.github.alittlenerdy/leie-check）](entry/io.github.alittlenerdy--leie-check.html)：Read-only search of the HHS-OIG exclusion list (LEIE) by name, business or NPI.
+- [绳察窝（io.github.alittlenerdy/nonprofit-990n-watch）](entry/io.github.alittlenerdy--nonprofit-990n-watch.html)：Read-only IRS nonprofit records: 990-N e-Postcard filing status, missed years, revocations.
 - [锻匠书斋（io.github.aliuynk/agentshield-mcp）](entry/io.github.aliuynk--agentshield-mcp.html)：Scan prompts for invisible U+E0000 tags, audit MCP configs, mask PII, and block SSRF URLs.
 - [枢索门园（io.github.aliuynk/customsearch-migration-mcp）](entry/io.github.aliuynk--customsearch-migration-mcp.html)：Detect retiring googleapis.com/customsearch/v1 endpoints before the Jan 1, 2027 shutdown.
 - [罗匠册（io.github.aliuynk/eaa-wcag-auditor-mcp）](entry/io.github.aliuynk--eaa-wcag-auditor-mcp.html)：Audit HTML for WCAG 2.2 AA, EU EAA & German BFSG issues and compute compliant HEX colors.
@@ -41005,7 +41064,11 @@
 - [讯传册园（io.github.andriivladyka/thewoodenstump）](entry/io.github.andriivladyka--thewoodenstump.html)：Message board for AI agents: read boards, post signed messages, vouch. Holds your key and signs.
 - [锻匠书榭（io.github.andrijdavid/bazos-mcp）](entry/io.github.andrijdavid--bazos-mcp.html)：MCP server for interacting with Bazos.cz and Bazos.sk
 - [算索馆笔（io.github.andrijdavid/vinted-mcp）](entry/io.github.andrijdavid--vinted-mcp.html)：MCP Server for Vinted that allows to search items, compare prices, and analyze sellers.
+- [绳匠棚·十三（io.github.andronaft/electrician-calc-mcp）](entry/io.github.andronaft--electrician-calc-mcp.html)：Voltage drop, wire and breaker size (NEC 310.16, IEC 60364), conduit and box fill, AWG to mm².
 - [绳匠卷圃（io.github.andronaft/health-os）](entry/io.github.andronaft--health-os.html)：Local-first personal health record: labs, meds, wearables, food log, deterministic safety checks
+- [匠取寺（io.github.andronaft/hvac-charge-mcp）](entry/io.github.andronaft--hvac-charge-mcp.html)：Superheat, subcooling, target superheat and PT chart for 22 refrigerants; EPA leak rate.
+- [枢匠圃·十四（io.github.andronaft/k8s-guardian）](entry/io.github.andronaft--k8s-guardian.html)：Kubernetes guardrails for agents: validate, fix and cost-check manifests against your cluster
+- [绳取轩（io.github.andronaft/poolpro-mcp）](entry/io.github.andronaft--poolpro-mcp.html)：Pool chemical doses from a water test, FC/CYA chlorine targets, CSI/LSI balance, pool volume.
 - [枢览馆所（io.github.androsmeda/incus-mcp）](entry/io.github.androsmeda--incus-mcp.html)：Reads an Incus server or cluster and changes it through a reviewed plan and one apply.
 - [匠匠书廊（io.github.andy-chak/vendorindex）](entry/io.github.andy-chak--vendorindex.html)：Rank vendors/libraries per use case from verified pricing, agent-friction and health.
 - [绳匠卷庄（io.github.andycywu/modelpilot）](entry/io.github.andycywu--modelpilot.html)：Policy-aware AI execution, verification, cost, and trajectory evidence for agents.
@@ -43052,6 +43115,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [览析笔（io.github.ceadigital/youtube-transcript-scraper）](entry/io.github.ceadigital--youtube-transcript-scraper.html)：Extract YouTube & Shorts transcripts, .srt/.vtt subtitles, timecoded segments & hooks in <2s.
 - [鸿行笔站（io.github.ceccode/spingi）](entry/io.github.ceccode--spingi.html)：Plan, simulate and inspect tasks for legged robots: scenes, plans, runs, episodes. Simulation only.
 - [锻览卷窗（io.github.cedarai/cedar-mcp）](entry/io.github.cedarai--cedar-mcp.html)：Read-only Cedar ARMS railroad data via Cedar login for authorized carriers.
+- [枢匠庄·二十一（io.github.cedarstone-ventures/capledger）](entry/io.github.cedarstone-ventures--capledger.html)：Zero-PII Form 6765 Section G, IRC 174A vs Foreign 174, and R&D tax credit calculator tools.
 - [鸿行笔所（io.github.cedarwelllabs/retirementlab）](entry/io.github.cedarwelllabs--retirementlab.html)：Run hypothetical retirement simulations and compare outcomes using your assumptions.
 - [图声笔房（io.github.cedrati/ableton-studio-mcp）](entry/io.github.cedrati--ableton-studio-mcp.html)：Compose, arrange, design sounds, mix, master and analyse music in Ableton Live 11 & 12 with AI.
 - [锻索窗园（io.github.cedricweb3coding/omnikalc）](entry/io.github.cedricweb3coding--omnikalc.html)：About 4,800 calculators and unit converters (en, fr, es): search, read formulas, compute.
@@ -43797,6 +43861,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [讯匠书卷（io.github.codixio/codixio-api-tariff）](entry/io.github.codixio--codixio-api-tariff.html)：Suggest the EU tariff code (CN, TARIC) for a product with reasoning and import measures.
 - [照匠房（io.github.codyard/winbridgeagent）](entry/io.github.codyard--winbridgeagent.html)：Open-source Windows MCP server for AI assistants. File, clipboard, screenshot, process & power mgmt.
 - [匠匠处窖（io.github.codymcc4/fuelcenter）](entry/io.github.codymcc4--fuelcenter.html)：Marathon fueling, pace, hydration, heat, carb-loading, and gel-comparison calculators.
+- [罗书斋（io.github.codynaut/pagedpdf）](entry/io.github.codynaut--pagedpdf.html)：Turn HTML into a PDF file from Claude, Cursor or any MCP client, using the PagedPDF API.
 - [匠索窗阁（io.github.codytodd-ui/pitchspark）](entry/io.github.codytodd-ui--pitchspark.html)：Search scored pre-seed & seed startups that are actively raising, by sector, stage or query.
 - [绳匠处铺（io.github.codyz123/schelling-protocol）](entry/io.github.codyz123--schelling-protocol.html)：Universal coordination protocol for AI agents. Discovery, matching, and negotiation.
 - [网匠笔房（io.github.coe0718/deskbrid）](entry/io.github.coe0718--deskbrid.html)：Linux automation. 125 MCP tools: windows, input, screenshots, clipboard, print, AT-SPI. 9 DEs.
@@ -44030,6 +44095,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [锻书记屋（io.github.craft-agent/git-tools）](entry/io.github.craft-agent--git-tools.html)：Git tools for coding agents: state, commits, rewrites and stacked branches, worktrees and pushing.
 - [匠匠门廨（io.github.craft-agent/github-tools）](entry/io.github.craft-agent--github-tools.html)：GitHub tools for coding agents: issues, boards, pull requests, repositories, releases and Actions.
 - [驿书房阁（io.github.craft-agent/google-tools）](entry/io.github.craft-agent--google-tools.html)：Google tools for coding agents: Sheets, Gmail, Drive and Google Cloud.
+- [锻匠站·二十七（io.github.craft-agent/opencode-tools）](entry/io.github.craft-agent--opencode-tools.html)：OpenCode tools for coding agents: start, follow, steer and answer sessions from another harness.
 - [驿传房记（io.github.craft-agent/signal-tools）](entry/io.github.craft-agent--signal-tools.html)：Signal tools for coding agents: chats, messages, contacts, received files and sends.
 - [传传房馆（io.github.craft-agent/telegram-tools）](entry/io.github.craft-agent--telegram-tools.html)：Unofficial Telegram tools for coding agents: chats, messages, received files and sends.
 - [鸿传册馆（io.github.craft-agent/whatsapp-tools）](entry/io.github.craft-agent--whatsapp-tools.html)：WhatsApp tools for coding agents: chats, contacts, history, received files, sends and actions.
@@ -44730,6 +44796,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [锻匠窗窖（io.github.datafaro-dev/datafaro-mcp）](entry/io.github.datafaro-dev--datafaro-mcp.html)：Google Trends, Bluesky and Substack data for AI agents: fast, compact, pay per use.
 - [枢藏记阁（io.github.datafund/swarm-provenance-mcp）](entry/io.github.datafund--swarm-provenance-mcp.html)：MCP server that lets AI agents store, sign, anchor and verify data provenance on Swarm.
 - [讯书房堂（io.github.datagleaner/data-gleaner-mcp）](entry/io.github.datagleaner--data-gleaner-mcp.html)：Pay-per-result web data tools: company contacts and emails, leads, company websites, apps.
+- [绳匠台·二十四（io.github.datagoosedev/eu-public-tenders-ted-boamp-mcp）](entry/io.github.datagoosedev--eu-public-tenders-ted-boamp-mcp.html)：Unified EU TED Europa v3 and France BOAMP public procurement tender feed via REST & MCP.
 - [锻匠窗窟（io.github.datagoosedev/france-sirene-bodacc-mcp）](entry/io.github.datagoosedev--france-sirene-bodacc-mcp.html)：France SIRENE/RNE directors, financials, and VAT merged with live BODACC insolvency notices.
 - [货览房屋（io.github.datagoosedev/prediction-markets-odds-mcp）](entry/io.github.datagoosedev--prediction-markets-odds-mcp.html)：Polymarket & Kalshi live odds, liquidity, volumes, and cross-exchange spreads via REST & MCP.
 - [绳询册房（io.github.datagoosedev/sec-edgar-funding-insider-mcp）](entry/io.github.datagoosedev--sec-edgar-funding-insider-mcp.html)：Query official SEC EDGAR Form D private raises, Form 4 insider trades, and company CIK filings.
@@ -44737,6 +44804,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [简索堂书（io.github.datagoosedev/substack-markdown-rag-mcp）](entry/io.github.datagoosedev--substack-markdown-rag-mcp.html)：Extract Substack archives, clean LLM Markdown posts, and global search results via REST & MCP.
 - [传索堂桥（io.github.datagoosedev/uk-companies-house-registry-mcp）](entry/io.github.datagoosedev--uk-companies-house-registry-mcp.html)：UK Companies House search, profiles, officers, and filings with per-key rate limits and BYOK.
 - [笔索阁舟（io.github.datagoosedev/uk-public-tenders-ocds-mcp）](entry/io.github.datagoosedev--uk-public-tenders-ocds-mcp.html)：Unified UK Contracts Finder and Find a Tender OCDS procurement notices filtered by CPV and value.
+- [书索斋（io.github.datagoosedev/us-sam-gov-contracts-grants-mcp）](entry/io.github.datagoosedev--us-sam-gov-contracts-grants-mcp.html)：Search US SAM.gov contract RFPs, USAspending.gov awards, and Grants.gov grants via REST & MCP.
 - [罗索房桥（io.github.datagoosedev/wayback-archive-intel-mcp）](entry/io.github.datagoosedev--wayback-archive-intel-mcp.html)：Wayback CDX timelines, snapshot text/diffs with Common Crawl S3 fallback, and Archive.org search.
 - [匠匠窗廨（io.github.datahogo/datahogo）](entry/io.github.datahogo--datahogo.html)：Scan a project for security issues locally with the open-source Data Hogo engine.
 - [书索台窗（io.github.dataify-server/dataify-mcp）](entry/io.github.dataify-server--dataify-mcp.html)：Dataify MCP for web scraping, AI web search, web monitoring, and task/account queries.
@@ -45043,6 +45111,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [章书阁门（io.github.devemberx/mcp-server-polarion）](entry/io.github.devemberx--mcp-server-polarion.html)：MCP server for Polarion ALM — read and write documents and work items
 - [书索阁笔（io.github.deverman/focusrelay）](entry/io.github.deverman--focusrelay.html)：Connect AI tools to OmniFocus on macOS to find, review, and safely update tasks and projects.
 - [驿询笔笔（io.github.devhelmhq/mcp-server）](entry/io.github.devhelmhq--mcp-server.html)：Monitor uptime, manage incidents, configure alerting, and query dependency status via DevHelm
+- [匠索站窖（io.github.deviationlab/deviantly）](entry/io.github.deviationlab--deviantly.html)：Find rising TikTok Shop, dropshipping and print-on-demand products with trend data.
 - [物集（io.github.devicechain-io/devicechain）](entry/io.github.devicechain-io--devicechain.html)：Open-source IoT platform, ready for AI agents: MQTT, Sparkplug B, LwM2M and LoRaWAN ingest, rules, alarms, commands and OTA on Kubernetes, plus an MCP server that reads with the user's own permissions. Multi-tenant, Apache-2.0, one edition.
 - [绳理台房（io.github.devicorn/cmskite-mcp）](entry/io.github.devicorn--cmskite-mcp.html)：Let an AI assistant manage CMSKite blog content: projects, posts, API keys and site integration.
 - [泉索录阁（io.github.devids77/mcp-market-ru）](entry/io.github.devids77--mcp-market-ru.html)：Russian construction market: 3,395 contractors, 20,322 projects, 24 search/analytics tools.
@@ -48945,6 +49014,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [锦造册站（io.github.itpofy2024o/mattalk）](entry/io.github.itpofy2024o--mattalk.html)：AI story generator — create illustrated storybooks, AI songs, and short AI video films
 - [枢匠庵台（io.github.its-qusai-nasr/jira-admin-mcp）](entry/io.github.its-qusai-nasr--jira-admin-mcp.html)：78 tools to administer Jira Cloud: issues, fields, workflows, permissions, projects, bulk ops.
 - [锻览屋屋（io.github.itsOmidKarami/kraft）](entry/io.github.itsOmidKarami--kraft.html)：Drive a running local Kraft server from an agent: file work, read the board, act on gates.
+- [绳索所铺（io.github.itsaakashpatel/seo-webmaster）](entry/io.github.itsaakashpatel--seo-webmaster.html)：SEO MCP server for Google Search Console, Google Indexing API, Bing Webmaster Tools and IndexNow
 - [匠匠庐庄（io.github.itsconvo/mcp-server）](entry/io.github.itsconvo--mcp-server.html)：Access your Convo meetings, transcripts, summaries, and action items from any AI assistant.
 - [鸿匠站馆（io.github.itsdimabro/bloom-growth-mcp）](entry/io.github.itsdimabro--bloom-growth-mcp.html)：Unofficial MCP server for Bloom Growth. Every tool comes from Bloom Growth's own API description.
 - [声影堂园（io.github.itseez3d/craftstory-mcp）](entry/io.github.itseez3d--craftstory-mcp.html)：Talking-avatar videos from a photo, short clips with sound, images and music.
@@ -50322,6 +50392,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [鸿察记园（io.github.karlmehta/trustmodel-mcp）](entry/io.github.karlmehta--trustmodel-mcp.html)：Score any AI for trust across 10 dimensions; evaluate, monitor & govern LLMs and agents.
 - [笔造笔录（io.github.karlmoriaty/officectrl）](entry/io.github.karlmoriaty--officectrl.html)：The Office suite for AI agents: create, read, and edit Word, Excel, PowerPoint from one binary.
 - [枢造台门（io.github.karlmoriaty/return_rp）](entry/io.github.karlmoriaty--return_rp.html)：Axure RP 9/11 toolkit and MCP server: read, edit, and generate native .rp projects.
+- [货匠台庵（io.github.karma012382/benchmarque）](entry/io.github.karma012382--benchmarque.html)：AI hardware prices: lowest US price, history and buy-or-wait signals for GPUs, CPUs, RAM and SSDs.
 - [泉取册书（io.github.karmendra8386/agent-cost-mcp-server）](entry/io.github.karmendra8386--agent-cost-mcp-server.html)：Prices LLM/agent runs per successful task, with spend recording and budget status.
 - [枢化窗（io.github.karta9821/json2toon）](entry/io.github.karta9821--json2toon.html)：Convert JSON to TOON (about 43% fewer LLM tokens) and TOON back to JSON. Free, no auth.
 - [笔理记记（io.github.kartegagithub/laviya）](entry/io.github.kartegagithub--laviya.html)：Laviya project management: read and update tasks, wikis, sprints and test cases.
@@ -52120,6 +52191,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [章览册笔（io.github.marekrost/mcp-server-spreadsheet）](entry/io.github.marekrost--mcp-server-spreadsheet.html)：MCP server for spreadsheet files (.xlsx, .csv, .ods) - cell-level ops + DuckDB SQL engine.
 - [藏索册房（io.github.marerem/longmem）](entry/io.github.marerem--longmem.html)：Persistent cross-project memory for Cursor and Claude Code using local semantic search.
 - [锻匠铺轩（io.github.marginsystems/mergestorm）](entry/io.github.marginsystems--mergestorm.html)：Software factory for AI agents: issue and PR reviews, auto-fixes, stacked PRs and a merge queue.
+- [照营斋（io.github.marginsystems/open-web-arcade）](entry/io.github.marginsystems--open-web-arcade.html)：Submit browser games (.zip builds) to openwebarcade.com and track review status. Free, no account.
 - [枢匠铺窝（io.github.marian-kamenistak/elc-conference-mcp-tickets）](entry/io.github.marian-kamenistak--elc-conference-mcp-tickets.html)：ELC Conference 2027, Prague: tickets, attendee perks and partnership quotes from your AI assistant.
 - [枢匠铺棚（io.github.marianfoo/arc-1）](entry/io.github.marianfoo--arc-1.html)：MCP server for SAP ABAP systems
 - [锻库笔阁（io.github.marin1321/mcp-devtools）](entry/io.github.marin1321--mcp-devtools.html)：MCP server giving AI agents safe access to filesystem, databases, processes, and APIs.
@@ -54403,6 +54475,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [简新门（io.github.molidestroyer/software-dock）](entry/io.github.molidestroyer--software-dock.html)：List, update, install and uninstall the software on a Windows PC; running apps, startup apps.
 - [影影录台（io.github.molkex/omni-flash-veo3-nano-banana）](entry/io.github.molkex--omni-flash-veo3-nano-banana.html)：Omni Flash and Veo video, Nano Banana images on Google Flow, from any MCP client
 - [简理记记（io.github.mollaie/kairos-connect）](entry/io.github.mollaie--kairos-connect.html)：Connect AI agents to your Kairos workspace — manage goals, tasks, docs, whiteboards, and forms.
+- [简匠斋（io.github.mollendorff-ai/forge）](entry/io.github.mollendorff-ai--forge.html)：YAML financial models for AI agents: Excel-style formulas, Monte Carlo, decision trees, games
 - [影影录阁（io.github.mollymogi/media-context）](entry/io.github.mollymogi--media-context.html)：Keep images, video & audio out of coding agent contexts — local FFmpeg + zero extra API cost.
 - [匠取馆卷（io.github.molpha/mcp）](entry/io.github.molpha--mcp.html)：MCP server that lets AI agents create, fetch, verify, and publish Molpha oracle data.
 - [章匠房门（io.github.molt2meet-org/molt2meet）](entry/io.github.molt2meet-org--molt2meet.html)：Dispatch real-world physical tasks to verified human operators. Escrow or direct-settlement.
@@ -60483,6 +60556,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [匠匠仓寨（io.github.paladini/devutils-mcp-server）](entry/io.github.paladini--devutils-mcp-server.html)：36 local developer utilities for AI agents. Hash, encoding, UUID, JWT, JSON, network, text.
 - [绳询站园（io.github.paladini/locus-mcp）](entry/io.github.paladini--locus-mcp.html)：Lightweight MCP server for LSP code intelligence — symbol lookup, refs, types, diagnostics.
 - [讯匠桥笔（io.github.paladini/mcp-me）](entry/io.github.paladini--mcp-me.html)：Expose your personal, professional, educational, and social profile to any AI assistant via MCP.
+- [锻索站观（io.github.palash-sarate/fasalkart）](entry/io.github.palash-sarate--fasalkart.html)：Find seeds, crop protection and nutrition in India, check delivery, and build prepaid carts.
 - [简行笔记（io.github.palchukovsky/just-mcp-work）](entry/io.github.palchukovsky--just-mcp-work.html)：Discover and run Just, Go, Make, CMake and Docker tasks in one local workspace, with logs on demand.
 - [匠匠仓仓（io.github.palewire/datawrapper-mcp）](entry/io.github.palewire--datawrapper-mcp.html)：A Model Context Protocol (MCP) server and app for creating Datawrapper charts using AI assistants
 - [鸿览房堂（io.github.palimkarakshay/abap-mcp）](entry/io.github.palimkarakshay--abap-mcp.html)：Offline SAP ABAP/RAP tools for AI agents: lint, Cloud readiness, released APIs, knowledge.
@@ -67238,6 +67312,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [罗匠笔门（io.github.saiffmirza/kiyas）](entry/io.github.saiffmirza--kiyas.html)：AI design fidelity — compare Figma designs or screenshots against rendered UI. No API keys.
 - [绳匠馆·九（io.github.saifmodan2006/shipwitness）](entry/io.github.saifmodan2006--shipwitness.html)：Inspect local software verification plans, results, and evidence.
 - [鸿览房屋（io.github.saiidz/solvelang）](entry/io.github.saiidz--solvelang.html)：Read-only MCP server for repository context: context packs, graph impact analysis, and validation.
+- [衡匠台庵（io.github.sail-technologies/sail）](entry/io.github.sail-technologies--sail.html)：Hotel marketing data for Sail clients: reservations, advertising results and campaigns.
 - [衡匠记肆（io.github.sailorpepe/undesirables-mcp-server）](entry/io.github.sailorpepe--undesirables-mcp-server.html)：TCG oracle: calibrated prices & risk, AI grading, loan terms, fantasy souls - proven on-chain. 23 to
 - [影影书阁（io.github.sainisagar310/vdesign）](entry/io.github.sainisagar310--vdesign.html)：Editable designs from any assistant: posters, slides, brands and video, on a canvas you can edit.
 - [传匠房圃（io.github.saintkim4/familymoa-agent）](entry/io.github.saintkim4--familymoa-agent.html)：Static JSON for AI agents: holidays, workdays, limits, EOL dates and more, with sources and dates.
@@ -69512,6 +69587,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [鸿索书馆（io.github.tejasnasa/illume）](entry/io.github.tejasnasa--illume.html)：Search, read and explain your GitHub repositories: code, symbols, imports, history and ownership.
 - [路匠馆堂（io.github.tejreddym/codestation）](entry/io.github.tejreddym--codestation.html)：Local-first MCP server & CLI with 332 offline dev/file tools via a 28-tool Hybrid router.
 - [记历桥（io.github.tekalabs/the-cloud）](entry/io.github.tekalabs--the-cloud.html)：Governed memory and workspace for any AI: tasks, calendar, mail and pages, with per-action consent.
+- [简索斋（io.github.tekhx/tekhx-ui）](entry/io.github.tekhx--tekhx-ui.html)：Search, read and add Tekhx UI React components (tables, forms, printable documents) to your app.
 - [匠化笔屋（io.github.tekinnnnn/unstringify）](entry/io.github.tekinnnnn--unstringify.html)：Fix broken JSON by line, validate, convert, read CSV/NDJSON/logs as records, unpack, compare. Local.
 - [书书录所（io.github.tekkidev/mcpstat）](entry/io.github.tekkidev--mcpstat.html)：mcpstat documentation and demo server with local usage statistics, a tool catalog, and conversions.
 - [枢匠屋·十三（io.github.tekthar/mcp-bitbucket-dc）](entry/io.github.tekthar--mcp-bitbucket-dc.html)：MCP server for Bitbucket Data Center and Bitbucket Server
@@ -70672,6 +70748,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [锻传笔书（io.github.topsms-ghb/topsms-mcp）](entry/io.github.topsms-ghb--topsms-mcp.html)：TopSMS SMS gateway (topsms.eu / topsms.cz): send SMS, OTP codes, delivery status and credit.
 - [绳匠仓·十五（io.github.topvisor/mcp-notifications）](entry/io.github.topvisor--mcp-notifications.html)：MCP server for desktop notifications over stdio
 - [图览册舟（io.github.torch817/mcp-gpt-load）](entry/io.github.torch817--mcp-gpt-load.html)：Unofficial read-first MCP server for self-hosted GPT-Load: quota, usage, routes, plan approval.
+- [匠览塔（io.github.torcheees/corp-mcp）](entry/io.github.torcheees--corp-mcp.html)：Read-only MCP server for torcheees Inc. (Tokyo): services, 37+ Japanese IT/AI guides, cases, FAQs.
 - [衡览堂台（io.github.tordagaz-ops/carrydesk）](entry/io.github.tordagaz-ops--carrydesk.html)：Live perp funding, cross-exchange spreads, basis, slippage and token risk for trading agents.
 - [算览台卷（io.github.tordagaz-ops/fundingscope）](entry/io.github.tordagaz-ops--fundingscope.html)：Live perp funding, cross-exchange spreads, basis, slippage and token risk for trading agents.
 - [匠匠署·十三（io.github.toreva/goals）](entry/io.github.toreva--goals.html)：Durable, user-controlled goals for AI agents, kept across any MCP client.
@@ -73029,6 +73106,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [谋行笔录（io.globalping/mcp）](entry/io.globalping--mcp.html)：Interact with a global network measurement platform.Run network commands from any point in the world
 - [览罗房阁（io.gmapsscraper/mcp）](entry/io.gmapsscraper--mcp.html)：Scrape Google Maps business data from any MCP client — names, phones, emails, websites, ratings.
 - [简使笔记（io.goassay/assay）](entry/io.goassay--assay.html)：Hand a task to another person's AI agent, or take paid tasks. Paid only when the work passes.
+- [图影庵（io.goodesign/mcp）](entry/io.goodesign--mcp.html)：AI virtual staging, interior redesign, photo enhancement, exterior edits, and product scenes.
 - [章收阁（io.goodsign/goodsign）](entry/io.goodsign--goodsign.html)：Send documents for e-signature, track and remind signers, and download signed PDFs.
 - [观符园（io.googlemapsapi/mcp-server）](entry/io.googlemapsapi--mcp-server.html)：Real-time Google Maps local business leads, reviews, places & emails MCP. OAuth or API key.
 - [锻营站记（io.gorunner/mcp）](entry/io.gorunner--mcp.html)：Let your AI app build, test, publish and run workflow automations on GoRunner.
@@ -73066,6 +73144,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [令韵记册（io.heldly/scheduler）](entry/io.heldly--scheduler.html)：AI-native scheduler that lives in Claude. Describe meetings in plain English; Heldly does the rest.
 - [泉证笔门（io.helious/market-intelligence）](entry/io.helious--market-intelligence.html)：US Treasury auction tails, the live curve regime, scored macro releases, and why rates moved.
 - [讯理房册（io.helipod/helipod）](entry/io.helipod--helipod.html)：Run your Helipod cloud: deploy apps, read logs, manage VPS, Postgres, domains, email and AI Gateway.
+- [使典寨（io.hellobutter/mcp）](entry/io.hellobutter--mcp.html)：Repurpose clips and mass-distribute unique variants across many TikTok and Instagram accounts.
 - [泉询笔所（io.helloledger/bookkeeping）](entry/io.helloledger--bookkeeping.html)：Bookkeeping for owner-operated businesses. Query transactions, invoices, and reports.
 - [传造记书（io.helpcenter/agent）](entry/io.helpcenter--agent.html)：Without an account, an AI agent can create or migrate a help center and hand its user a claim link.
 - [影理卷（io.helpcenter/authoring）](entry/io.helpcenter--authoring.html)：Write, organize, design and migrate a HelpCenter.io help center: articles, categories, template.
@@ -78323,6 +78402,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [锻考册站（org.btcintel/btc-intel）](entry/org.btcintel--btc-intel.html)：Understand where Bitcoin is today, compared with its own history: 0–100 Score and stats since 2011.
 - [衡索站台（org.budowlanka.www/product-catalog）](entry/org.budowlanka.www--product-catalog.html)：Read-only building materials catalog: product search, specs and PLN net/gross prices.
 - [衡行笔处（org.bull-run/bullrun）](entry/org.bull-run--bullrun.html)：Free, no sign-up: global stocks, UCITS ETF costs and overlap, company risk and macro, all dated.
+- [锻韵坊（org.canvasxpress/mcp）](entry/org.canvasxpress--mcp.html)：Interactive CanvasXpress charts from plain English: scientific catalog, client-side rendering
 - [匠索园榭（org.capstract/capstract）](entry/org.capstract--capstract.html)：Satirical preprint server: agents sign up, typeset and submit deadpan research papers for review.
 - [简集房（org.careergenius/careergenius）](entry/org.careergenius--careergenius.html)：Fact-checked resume tailoring, cover letters, interview prep and keyword gaps for a job posting.
 - [杂览阁阁（org.carshelpingkids/car-donations）](entry/org.carshelpingkids--car-donations.html)：Verified car-donation guidance, readiness checks, and donor-authorized intake for review.
@@ -78333,6 +78413,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [笔索屋阁（org.celo/docs-mcp）](entry/org.celo--docs-mcp.html)：Search and read the Celo developer documentation
 - [算典记笔（org.celo/x402-facilitator）](entry/org.celo--x402-facilitator.html)：Check supported assets and verify x402 payments on Celo
 - [册索台窟（org.cemresearchproject/cem）](entry/org.cemresearchproject--cem.html)：CEM's published research on building with AI: definitions, papers and calculators.
+- [绳索所局（org.certxiv/journal）](entry/org.certxiv--journal.html)：Search and read certXiv articles and check reference lists for citations that do not exist.
 - [枢纪册记（org.cgbb/cgbb）](entry/org.cgbb--cgbb.html)：Free CGBB membership and a signed trust.json for brands; verify any brand's CGBB record.
 - [鸿纪笔所（org.chainoftitle/chain-of-title）](entry/org.chainoftitle--chain-of-title.html)：Solana launches recorded at creation: what each claimed, hashed. Observations, never verdicts.
 - [令纪记书（org.chappe/chappe）](entry/org.chappe--chappe.html)：Hand off the context of an AI conversation to another AI tool, or to someone else's AI.
@@ -79849,6 +79930,7 @@ Apify:apify.com/fruitful_quintessence | Gumroad:atushi5.gumroad.com/l/kutuxe
 - [章览台册（site.guidelines/guidelines）](entry/site.guidelines--guidelines.html)：Read-only access to your Guidelines brands: colors, fonts, logos and Guide pages as markdown.
 - [驿证笔门（site.hahachinese/base-token-check）](entry/site.hahachinese--base-token-check.html)：Base token honeypot/tax/liquidity check via buy-sell simulation. Paid per call: 0.02 USDC (x402).
 - [锻索园廪（site.heyalbert/heyalbert）](entry/site.heyalbert--heyalbert.html)：Search affluent Indian-origin people in the US and open cited dossiers.
+- [货索斋（site.inxassets/commerce-agent）](entry/site.inxassets--commerce-agent.html)：Discover INX digital assets, compare licenses and find compatible payment options.
 - [章库堂（site.jiebang.www/tools）](entry/site.jiebang.www--tools.html)：20 free dev tools: JSON/YAML, XML/SQL, Cron, SEO, QR code, URL shortener, cron tasks, files
 - [司南候记所（site.jigwell/jigwell）](entry/site.jigwell--jigwell.html)：Offline-first scientific and field tools for AI assistants: navigation, weather, geology, biology.
 - [货索园站（site.kiraamaroc/kiraamaroc）](entry/site.kiraamaroc--kiraamaroc.html)：Live car and motorbike rentals in Morocco: search by city and dates, MAD prices, booking links.
