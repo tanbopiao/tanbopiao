@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>温故架构安全评测</title>
+<!--
+设计判断：沿用门面仓文章家族的碑刻档案编辑风。本篇为架构评测系列首篇自评，按章程对称原则与外评同结构、同口径；行文取中性、克制、事实导向。
+-->
+<style>
+:root{
+  --bg:#f3f4f0;
+  --bg-2:#e9ede6;
+  --ink:#232d27;
+  --ink-soft:#5d6b62;
+  --accent:#1e5c47;
+  --line:#d3d9d0;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Noto Sans CJK SC",sans-serif;
+  font-size:16px;
+  line-height:1.85;
+}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px;}
+.cover{padding-top:64px;}
+.cover-kicker{
+  font-size:13px;
+  letter-spacing:.35em;
+  color:var(--ink-soft);
+  margin-bottom:18px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.cover h1{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-weight:700;
+  font-size:44px;
+  line-height:1.25;
+  letter-spacing:.02em;
+}
+.cover .sub{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:19px;
+  margin-top:18px;
+  color:var(--ink-soft);
+}
+.cover .openline{
+  margin-top:14px;
+  font-size:15px;
+  color:var(--ink-soft);
+}
+section{margin-top:56px;}
+.eyebrow{
+  font-size:12.5px;
+  letter-spacing:.3em;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+}
+.eyebrow svg{flex-shrink:0;}
+section h2{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:24px;
+  line-height:1.4;
+  font-weight:700;
+  margin-bottom:18px;
+}
+section p{margin-bottom:14px;}
+section p strong{color:var(--ink);}
+.cases{margin-top:6px;}
+.case{
+  background:var(--bg-2);
+  border-radius:4px;
+  padding:16px 18px;
+  margin-bottom:14px;
+}
+.case h3{font-size:16px;font-weight:700;margin-bottom:6px;}
+.case .from{font-size:13px;color:var(--ink-soft);margin-bottom:8px;}
+.case p{margin:0;font-size:15px;}
+.compare{width:100%;border-collapse:collapse;margin:18px 0 6px;font-size:14.5px;}
+.compare th,.compare td{padding:9px 10px;text-align:left;border-top:1px solid var(--line);vertical-align:top;}
+.compare th{font-weight:700;font-size:13.5px;color:var(--ink-soft);}
+.compare td:first-child{font-weight:700;white-space:nowrap;}
+.table-scroll{overflow-x:auto;}
+.sources{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);}
+.sources h2{font-size:15px;letter-spacing:.2em;color:var(--ink-soft);margin-bottom:12px;}
+.sources ol{padding-left:20px;font-size:13.5px;color:var(--ink-soft);}
+.sources li{margin-bottom:8px;}
+.backtop{margin-top:48px;padding-bottom:56px;}
+.backtop a{font-size:14px;color:var(--accent);text-decoration:none;}
+</style>
+</head>
+<body data-visualization-style="general-editorial">
+
+<div class="wrap">
+  <div class="cover">
+    <p class="cover-kicker">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      架构评测 · 自评第一号
+    </p>
+    <h1>温故架构安全评测</h1>
+    <p class="sub">评测对象：tanbopiao/wengu（AGPL-3.0 或商业许可）· 快照时点 2026 年 12 月 5 日</p>
+    <p class="openline">按《架构评测系列章程》对称原则，本篇为评测方自有作品的首篇自评，与外评同结构、同口径。</p>
+  </div>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      一
+    </p>
+    <h2>对象与范围</h2>
+    <p>温故是评测方开发并公开发布的智能体跨会话持久记忆工具：纯标准库单文件实现，附同构 MCP 服务层，上游为 thedotmack/claude-mem（Apache-2.0），独立重写、无代码血缘。评测针对其主分支快照（v1.1.0，含记忆网关算子包），覆盖核心命令行实现（508 行）、MCP 服务层（226 行）与测试套件。</p>
+    <p>本篇为自评。评测方与被评对象为同一方，此利益关系如实声明；除此之外无其他商业关系。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      二
+    </p>
+    <h2>方法</h2>
+    <p>核查遵循《架构评测系列章程》第二条的固定口径：全量取材、人工逐行走查、危险汇聚集全量清点、按可达性分档、逐项查重、无法证实的疑点作降级处理。在静态走查之外，本次补充了两项动态核查：运行自带测试套件（28 项断言），并对记录、检索、统计、软遗忘四个命令做了功能实测。</p>
+    <p>候选核查面按风险分两档：</p>
+    <div class="table-scroll">
+    <table class="compare">
+      <tr><th>档位</th><th>核查面</th></tr>
+      <tr><td>A 档</td><td>存储路径注入面；危险汇聚集（动态执行、网络、反序列化）；数据完整性与并发写入；明文存储的边界</td></tr>
+      <tr><td>B 档</td><td>MCP 服务层协议面；测试套件有效性</td></tr>
+    </table>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      三
+    </p>
+    <h2>核查结果</h2>
+    <p>全部核查面均未发现可作外发报告的漏洞。以下四处设计经核查确认有效，记录备查：</p>
+    <div class="cases">
+      <div class="case">
+        <h3>攻击面极小</h3>
+        <p class="from">A 档 · 危险汇聚集</p>
+        <p>全量清点确认：核心实现与 MCP 服务层均无动态执行、无网络访问、无反序列化危险原语、零第三方依赖。工具的输入输出全部收口在本地文件与标准输入输出。</p>
+      </div>
+      <div class="case">
+        <h3>路径注入不可达</h3>
+        <p class="from">A 档 · 存储路径</p>
+        <p>项目名经字符白名单清洗后拼入存储路径，路径分隔符被替换，目录穿越不可达。逐点核对了含特殊字符的输入组合。</p>
+      </div>
+      <div class="case">
+        <h3>数据韧性有取舍依据</h3>
+        <p class="from">A 档 · 完整性</p>
+        <p>存储为逐行文本，读取时对损坏行跳过而非中断；软遗忘只降权不硬删，保留审计溯源。并发写入与原子性方面存在设计取舍，属单用户命令行工具的既定边界，相关观察项按披露纪律处理。</p>
+      </div>
+      <div class="case">
+        <h3>测试与实测一致</h3>
+        <p class="from">B 档 · 测试套件</p>
+        <p>自带 28 项断言全部通过，覆盖重复拒绝、演化标记、追加证据、过期与遗忘降权、旧记录兼容等关键行为；功能实测与文档声明一致。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      四
+    </p>
+    <h2>残余观察的处置</h2>
+    <p>走查过程中形成少量低危观察项，均未达到安全披露的级别。按章程第四条，这些观察项留存于内部走查记录，不在公开评测中展开。其中涉及数据写入方式的取舍已列入后续版本的改进评估。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      五
+    </p>
+    <h2>局限</h2>
+    <p>本次评测为静态走查加功能实测，未做模糊测试与并发压力测试。结论仅对 2026 年 12 月 5 日的主分支快照（v1.1.0）负责，不覆盖后续版本。自评由开发方作出，独立性弱于第三方评测——这是自评形态的固有局限，章程以「首篇自评发布前外评仅视为单方陈述」的对称条款对此对冲，本篇即为该条款所要求的作业。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      六
+    </p>
+    <h2>结论</h2>
+    <p>在上述范围内，未发现可作外发报告的安全漏洞。该工具攻击面收口良好，数据韧性设计有明确取舍依据，测试与实测一致。章程第三条所要求的自评作业自本篇起视为已交；后续自有作品按同一口径陆续补评。</p>
+  </section>
+</div>
+
+<div class="wrap">
+  <div class="sources">
+    <h2>来源与口径</h2>
+    <ol>
+      <li>评测对象：tanbopiao/wengu，主分支快照 v1.1.0（2026 年 12 月 5 日）；覆盖核心实现、MCP 服务层与测试套件。</li>
+      <li>核查记录：2026 年 12 月 5 日，全量走查、危险汇聚集清点、28 项测试运行与四命令功能实测。</li>
+      <li>本篇为自评，评测方与被评对象为同一方；《架构评测系列章程》第三条为本次评测的依据与边界。</li>
+    </ol>
+  </div>
+  <div class="backtop">
+    <a href="../index.html">← 返回总览</a>
+  </div>
+</div>
+
+</body>
+</html>

@@ -79,6 +79,7 @@
 架构评测（深扫记录的公开版，[章程](https://tanbopiao.github.io/tanbopiao/essays/review-charter.html)约束全系列）：
 
 - **《SoduWork 架构安全评测》** —— 独立架构评测第一号：全量走查、不可证即降级，方法、核查结果与局限如实记录。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/soduwork-architecture-review.html)
+- **《温故架构安全评测》** —— 自评第一号：按章程对称原则对自有作品执行同一口径，攻击面清点、路径注入核查、28 项测试与功能实测。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/wengu-architecture-review.html)
 
 总仓阵地：**鲸智璇玑总仓**（紫薇天心正源）[aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)。
 
