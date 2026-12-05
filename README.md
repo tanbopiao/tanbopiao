@@ -106,4 +106,4 @@
 
 ---
 
-*元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 官网：[huodouai.com](https://www.huodouai.com) · 仓库全景：[开源窗户](https://www.huodouai.com/whitepaper/opensource-window-20261128.html) · License: Apache-2.0 / MIT（各仓为准）*
+*元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 官网：[huodouai.com](https://www.huodouai.com) · 昆仑平台：[kunlun.huodouai.com](https://kunlun.huodouai.com/kunlun-platform/) · 短剧片库：[drama.huodouai.com](https://drama.huodouai.com) · 魔搭主页：[modelscope.cn/zongyuanroot](https://modelscope.cn/profile/zongyuanroot) · 仓库全景：[开源窗户](https://www.huodouai.com/whitepaper/opensource-window-20261128.html) · License: Apache-2.0 / MIT（各仓为准）*
