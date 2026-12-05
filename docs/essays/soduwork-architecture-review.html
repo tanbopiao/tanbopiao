@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无罪判决：SoduWork 架构安全评测</title>
+<!--
+设计判断：与前四篇同族的碑刻档案编辑风，墨绿石刻底、宋体主张、细线界格；
+本篇为「架构评测」系列第一篇，沿用设计哲学系列的视觉家族，章节印改为天平横梁（方框内一竖）以示赛道区分。
+-->
+<style>
+:root{
+  --bg:#f3f4f0;
+  --bg-2:#e9ede6;
+  --ink:#232d27;
+  --ink-soft:#5d6b62;
+  --accent:#1e5c47;
+  --line:#d3d9d0;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Noto Sans CJK SC",sans-serif;
+  font-size:16px;
+  line-height:1.85;
+}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px;}
+.cover{padding-top:64px;}
+.cover-kicker{
+  font-size:13px;
+  letter-spacing:.35em;
+  color:var(--ink-soft);
+  margin-bottom:18px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.cover h1{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-weight:700;
+  font-size:64px;
+  line-height:1.18;
+  letter-spacing:.02em;
+}
+.cover h1 .hl{color:var(--accent);}
+.cover .sub{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:22px;
+  margin-top:20px;
+  color:var(--ink);
+}
+.cover .openline{
+  margin-top:14px;
+  font-size:15px;
+  color:var(--ink-soft);
+}
+.cover{animation:rise .9s ease both;}
+.cover .sub,.cover .openline{animation:rise 1.1s .15s ease both;}
+@keyframes rise{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+@media (prefers-reduced-motion:reduce){.cover,.cover .sub,.cover .openline{animation:none;}}
+section{margin-top:64px;}
+.eyebrow{
+  font-size:12.5px;
+  letter-spacing:.3em;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+}
+.eyebrow svg{flex-shrink:0;}
+section h2{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:26px;
+  line-height:1.4;
+  font-weight:700;
+  margin-bottom:18px;
+}
+section p{margin-bottom:14px;}
+section p strong{color:var(--ink);}
+.pull{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:19px;
+  line-height:1.7;
+  color:var(--accent);
+  margin:22px 0;
+}
+.cases{margin-top:6px;}
+.case{
+  background:var(--bg-2);
+  border-radius:4px;
+  padding:16px 18px;
+  margin-bottom:14px;
+}
+.case h3{font-size:16.5px;font-weight:700;margin-bottom:6px;}
+.case .from{font-size:13.5px;color:var(--ink-soft);margin-bottom:8px;}
+.case p{margin:0;font-size:15px;}
+.compare{width:100%;border-collapse:collapse;margin:18px 0 6px;font-size:14.5px;}
+.compare th,.compare td{padding:9px 10px;text-align:left;border-top:1px solid var(--line);vertical-align:top;}
+.compare th{font-weight:700;font-size:13.5px;color:var(--ink-soft);}
+.compare td:first-child{font-weight:700;white-space:nowrap;}
+.table-scroll{overflow-x:auto;}
+.epilogue{
+  margin-top:64px;
+  background:var(--bg-2);
+  padding:44px 22px 40px;
+}
+.epilogue .inner{max-width:640px;margin:0 auto;}
+.sources{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);}
+.sources h2{font-size:15px;letter-spacing:.2em;color:var(--ink-soft);margin-bottom:12px;}
+.sources ol{padding-left:20px;font-size:13.5px;color:var(--ink-soft);}
+.sources li{margin-bottom:8px;}
+.backtop{margin-top:48px;padding-bottom:56px;}
+.backtop a{font-size:14px;color:var(--accent);text-decoration:none;}
+</style>
+</head>
+<body data-visualization-style="general-editorial">
+
+<div class="wrap">
+  <div class="cover">
+    <p class="cover-kicker">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      架构评测 · 一
+    </p>
+    <h1><span class="hl">无罪</span>判决</h1>
+    <p class="sub">SoduWork 架构安全评测</p>
+    <p class="openline">「不可证即降级——审计的纪律不是找茬，是给结论。」</p>
+  </div>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      引子
+    </p>
+    <h2>为什么评测它</h2>
+    <p>SoduWork，安徽数智建材研究院（MDiRi）2026 年 11 月开源的智能体编排平台，MIT 协议，发布不到一个月星标近万。我们与它有过两段交集：先是以社区身份提交过共建提案，未获回复；后来我们确立了「以架构内核级审计介入热点开源项目」的方向，它因为设计密度高、热度与审计投入的落差大，成了第一个正式靶子。</p>
+    <p>这篇评测是那次深扫的公开版。先交代立场：<strong>我们与该项目无任何商业关系，审计独立进行，结论不预先设定。</strong>扫出真漏洞就走负责任的披露流程，扫不出就出无罪判决——两种结果都是结论，不存在「必须扫出点什么」的压力。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      方法
+    </p>
+    <h2>怎么扫的</h2>
+    <p>把仓库全量克隆到本地（172MB：编排后端一千六百余个 Python 文件，加桌面客户端与 Web 前端），然后<strong>人工逐行走查</strong>——不是跑扫描器出报告。扫描器找的是已知模式，架构级问题藏在设计里，只有读代码才看得见。</p>
+    <p>审计遵循一套固定纪律：全量的危险汇聚集清点、按可达性分档、逐项查重、<strong>不可证即降级</strong>。候选介入面按风险分了两档：</p>
+    <div class="table-scroll">
+    <table class="compare">
+      <tr><th>档位</th><th>覆盖面</th></tr>
+      <tr><td>A 档</td><td>执行机与中枢的信任边界（令牌注册、认领、心跳竞态）；连接器 SQL 注入面；模型凭据隔离链</td></tr>
+      <tr><td>B 档</td><td>桌面客户端进程间通信面；更新签名链；插件包解析；插件治理状态机；工作流审批节点</td></tr>
+    </table>
+    </div>
+    <p>每一档的每一项都走完了完整的核查：从入口权限、参数流转到并发窗口，逐点确认「攻击者需要什么前提、能走到哪一步、走到的位置有没有价值」。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      发现
+    </p>
+    <h2>底子是真扎实</h2>
+    <p>结论先行：<strong>全部覆盖面均未发现可作外发报告的漏洞。</strong>这不是客套，是把每一项的可利用前提逐个拆掉之后的剩余集。几处值得记录的扎实设计：</p>
+    <div class="cases">
+      <div class="case">
+        <h3>凭据隔离经得起实证</h3>
+        <p class="from">模型凭据链 · A 档</p>
+        <p>执行机拿到的不是模型服务商密钥，而是短时效、用途绑定、可即时吊销的代理凭据；真实密钥始终不出中枢。官方宣传口径与代码实现一致——这在营销驱动的开源项目里并不常见。</p>
+      </div>
+      <div class="case">
+        <h3>信任边界有三道闸</h3>
+        <p class="from">执行机信任边界 · A 档</p>
+        <p>跨节点重连的竞态窗口逐点核过：身份校验、设备绑定、派发前状态复核层层设卡，窗口内的旧连接发不出有效指令。并发设计里最容易出事的地方，它做对了。</p>
+      </div>
+      <div class="case">
+        <h3>注入面被白名单锁死</h3>
+        <p class="from">连接器 SQL · A 档</p>
+        <p>表名拼接确实存在，但入口卡着管理员白名单与显式写开关，运行时调用方只能从白名单内选择，值全部参数化。纵深防御略有瑕疵，但可达性不成立。</p>
+      </div>
+      <div class="case">
+        <h3>治理状态机设计密度高</h3>
+        <p class="from">插件治理与审批流 · B 档</p>
+        <p>批准即重新解析校验、职责分离默认启用、新提交作废旧授权——把「流程即安全」落成了状态机，而不是落在文档里。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      纪律
+    </p>
+    <h2>没扫出就是没扫出</h2>
+    <p>审计最容易犯的错，是投入了成本就总想带回点什么。我们的纪律相反：<strong>不可证即降级，降级即清零。</strong>走查中产生的少量低危观察项，按负责任披露的惯例私下留存，不在公开评测中展开——公开渲染未达披露级别的细节，对项目是不公平的，对读者是误导。</p>
+    <p>同样要交代局限：本次为静态走查，未做动态利用验证；结论对截至 2026 年 12 月上旬的主分支快照负责，后续版本不在覆盖范围内。深扫未产出候选漏洞，因此无需升级到红蓝对抗手段——不是省了，是不需要。</p>
+    <p class="pull">无罪判决也是判决。它对项目是一份独立背书，对我们是审计方法论的可信度证明。</p>
+  </section>
+</div>
+
+<div class="epilogue">
+  <div class="inner">
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      尾声
+    </p>
+    <h2>这次评测真正验证的是什么</h2>
+    <p>两三天内，对一个近万星、后端一千六百多个源文件的项目，给出一份经得起逐条复核的无罪判决——这套能力本身，比任何单一结论都值钱。</p>
+    <p>对生态而言，热点项目普遍缺的正是独立的第三方审计：营销预算买得来星标，买不来一份认真到敢写「未发现可外发漏洞」的走查记录。我们打算把这件事做成常规动作——快筛一批、深扫值得的、判决该判决的。有罪走披露，无罪出背书，两条路都通向同一件事：让安全这件事在开源生态里有据可查。</p>
+    <p>异议也留在这里：静态走查不是形式化证明，无罪判决不等于绝对安全。我们只是承诺——判决书上的每一个字，都有对应的走查记录撑着。</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="sources">
+    <h2>来源与口径</h2>
+    <ol>
+      <li>审计对象：mdiri-ai/SoduWork（MIT），主分支快照，截至 2026 年 12 月上旬；覆盖编排后端、桌面客户端与 Web 前端。</li>
+      <li>审计运行记录：2026 年 12 月 4 日至 5 日，首轮评估与 A/B 档逐项走查，含每项核查依据与文件清单。</li>
+      <li>本评测为独立安全评估，与项目方无商业关系；低危观察项按负责任披露惯例未在公开版展开。</li>
+    </ol>
+  </div>
+  <div class="backtop">
+    <a href="../index.html">← 返回总览</a>
+  </div>
+</div>
+
+</body>
+</html>

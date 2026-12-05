@@ -70,11 +70,15 @@
 
 ## 文章 · Essays
 
-体系的生长哲学，两篇连读：
+体系的生长哲学，三篇连读；架构评测另开一栏：
 
 - **《都在鼓吹自我递归进化，我们为什么把裁判留在闭环外》** —— 参数涌现 vs 符号涌现：进化对象、评价信号、闭环形状、涌现层次的四维对照。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/evolution-two-routes.html)
 - **《先天结构：有限的进化为什么不会长歪》** —— 承认先天结构的存在，有限时空约束趋向对齐：符号涌现的哲学地基，附权益台账中的四次对齐实证。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/innate-structure-alignment.html)
 - **《天道契约：我们凭什么用别人的资产》** —— 作品是天道契约通过某个人的显化：采集转化的取用之道，契约与原创者绑定，四件套随资产同行。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/tiandao-contract.html)
+
+架构评测（深扫记录的公开版）：
+
+- **《无罪判决：SoduWork 架构安全评测》** —— 全量走查、不可证即降级：一份敢写「未发现可外发漏洞」的独立架构审计，方法论与局限如实交代。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/soduwork-architecture-review.html)
 
 总仓阵地：**鲸智璇玑总仓**（紫薇天心正源）[aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)。
 
