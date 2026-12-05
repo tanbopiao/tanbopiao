@@ -76,7 +76,7 @@
 - **《先天结构：有限的进化为什么不会长歪》** —— 承认先天结构的存在，有限时空约束趋向对齐：符号涌现的哲学地基，附权益台账中的四次对齐实证。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/innate-structure-alignment.html)
 - **《天道契约：我们凭什么用别人的资产》** —— 作品是天道契约通过某个人的显化：采集转化的取用之道，契约与原创者绑定，四件套随资产同行。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/tiandao-contract.html)
 
-架构评测（深扫记录的公开版）：
+架构评测（深扫记录的公开版，[章程](https://tanbopiao.github.io/tanbopiao/essays/review-charter.html)约束全系列）：
 
 - **《SoduWork 架构安全评测》** —— 独立架构评测第一号：全量走查、不可证即降级，方法、核查结果与局限如实记录。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/soduwork-architecture-review.html)
 

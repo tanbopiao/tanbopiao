@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>架构评测系列章程</title>
+<!--
+设计判断：沿用门面仓文章家族的碑刻档案编辑风。本篇为评测系列的章程页，行文取中性、克制、条款式；章节标题用陈述式。
+-->
+<style>
+:root{
+  --bg:#f3f4f0;
+  --bg-2:#e9ede6;
+  --ink:#232d27;
+  --ink-soft:#5d6b62;
+  --accent:#1e5c47;
+  --line:#d3d9d0;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Noto Sans CJK SC",sans-serif;
+  font-size:16px;
+  line-height:1.85;
+}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px;}
+.cover{padding-top:64px;}
+.cover-kicker{
+  font-size:13px;
+  letter-spacing:.35em;
+  color:var(--ink-soft);
+  margin-bottom:18px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.cover h1{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-weight:700;
+  font-size:44px;
+  line-height:1.25;
+  letter-spacing:.02em;
+}
+.cover .sub{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:19px;
+  margin-top:18px;
+  color:var(--ink-soft);
+}
+.cover .openline{
+  margin-top:14px;
+  font-size:15px;
+  color:var(--ink-soft);
+}
+section{margin-top:56px;}
+.eyebrow{
+  font-size:12.5px;
+  letter-spacing:.3em;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+}
+.eyebrow svg{flex-shrink:0;}
+section h2{
+  font-family:"Songti SC","Noto Serif CJK SC",serif;
+  font-size:24px;
+  line-height:1.4;
+  font-weight:700;
+  margin-bottom:18px;
+}
+section p{margin-bottom:14px;}
+section p strong{color:var(--ink);}
+.compare{width:100%;border-collapse:collapse;margin:18px 0 6px;font-size:14.5px;}
+.compare th,.compare td{padding:9px 10px;text-align:left;border-top:1px solid var(--line);vertical-align:top;}
+.compare th{font-weight:700;font-size:13.5px;color:var(--ink-soft);}
+.compare td:first-child{font-weight:700;white-space:nowrap;}
+.table-scroll{overflow-x:auto;}
+.sources{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);}
+.sources h2{font-size:15px;letter-spacing:.2em;color:var(--ink-soft);margin-bottom:12px;}
+.sources ol{padding-left:20px;font-size:13.5px;color:var(--ink-soft);}
+.sources li{margin-bottom:8px;}
+.backtop{margin-top:48px;padding-bottom:56px;}
+.backtop a{font-size:14px;color:var(--accent);text-decoration:none;}
+</style>
+</head>
+<body data-visualization-style="general-editorial">
+
+<div class="wrap">
+  <div class="cover">
+    <p class="cover-kicker">
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      架构评测 · 章程
+    </p>
+    <h1>架构评测系列章程</h1>
+    <p class="sub">本系列全部评测遵循的固定口径 · 2026 年 12 月 5 日立</p>
+    <p class="openline">章程约束评测方自身。修订须留痕，历史版本可查。</p>
+  </div>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      一
+    </p>
+    <h2>系列定位</h2>
+    <p>架构评测系列发布独立的安全与架构评测，对象为公开的开源项目与评测方自有作品。评测结论不预设，与被评方无商业关系。系列文章在本栏目发布，知乎、掘金等第三方平台的发布由作者另行进行。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      二
+    </p>
+    <h2>评测方法</h2>
+    <p>每篇评测采用同一套核查纪律，不因对象更换而调整：</p>
+    <div class="table-scroll">
+    <table class="compare">
+      <tr><th>环节</th><th>口径</th></tr>
+      <tr><td>取材</td><td>全量克隆源码，注明快照时点；结论只对该快照负责</td></tr>
+      <tr><td>走查</td><td>人工逐行走查为主，不以自动化扫描替代人工判断</td></tr>
+      <tr><td>清点</td><td>对危险汇聚集做全量清点，不抽样</td></tr>
+      <tr><td>分档</td><td>候选核查面按可达性分档，逐项确认利用前提与影响</td></tr>
+      <tr><td>查重</td><td>发现项与已知公开问题逐一比对，不重复报告</td></tr>
+      <tr><td>降级</td><td>无法证实的疑点作降级处理，不写入结论</td></tr>
+    </table>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      三
+    </p>
+    <h2>对称原则</h2>
+    <p><strong>同一标准适用于评测方自有作品。</strong>评测方公开的软件与文档，与外部项目适用相同的核查纪律；自评与外评采用相同的文章结构、相同的口径、相同的发布渠道，结论好坏照登。只评他人不自评，本系列不成立。</p>
+    <p>自评对象包括评测方已公开发布的全部软件作品。首篇自评发布前，本系列对外评的结论仅视为单方陈述。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      四
+    </p>
+    <h2>披露纪律</h2>
+    <p>走查中发现的缺陷按严重程度分流：达到安全披露级别的，先走协调披露，与项目方沟通并给予合理修复期，披露期内不发布细节；未达披露级别的低危观察项，留存于内部走查记录，不在公开评测中展开。公开渲染未达级别的细节，对本系列不视为勤勉。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      五
+    </p>
+    <h2>成文规范</h2>
+    <p>评测文章使用陈述式章节，依次交代对象与范围、方法、核查结果、残余观察的处置、局限、结论。行文用中性措辞，不使用夸张用语与模板化修辞；局限如实交代，不虚报覆盖范围。每篇文末附来源与口径说明。</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">
+      <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#1e5c47" stroke-width="1.6"/><line x1="7" y1="3.5" x2="7" y2="10.5" stroke="#1e5c47" stroke-width="1.6"/></svg>
+      六
+    </p>
+    <h2>修订</h2>
+    <p>本章程的修订在仓库提交历史中留痕，不覆盖已发布评测的既有结论。已发布文章如需更正事实错误，以修订说明形式附于原文之后，不删改原文。</p>
+  </section>
+</div>
+
+<div class="wrap">
+  <div class="sources">
+    <h2>来源与口径</h2>
+    <ol>
+      <li>本章程于 2026 年 12 月 5 日依据评测方既有核查纪律整理成文，约束架构评测系列全部文章。</li>
+      <li>系列首篇：《SoduWork 架构安全评测》（2026 年 12 月 5 日）。</li>
+      <li>章程修订记录见本仓库提交历史。</li>
+    </ol>
+  </div>
+  <div class="backtop">
+    <a href="../index.html">← 返回总览</a>
+  </div>
+</div>
+
+</body>
+</html>
