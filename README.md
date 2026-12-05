@@ -78,7 +78,7 @@
 
 架构评测（深扫记录的公开版）：
 
-- **《无罪判决：SoduWork 架构安全评测》** —— 全量走查、不可证即降级：一份敢写「未发现可外发漏洞」的独立架构审计，方法论与局限如实交代。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/soduwork-architecture-review.html)
+- **《SoduWork 架构安全评测》** —— 独立架构评测第一号：全量走查、不可证即降级，方法、核查结果与局限如实记录。[阅读全文](https://tanbopiao.github.io/tanbopiao/essays/soduwork-architecture-review.html)
 
 总仓阵地：**鲸智璇玑总仓**（紫薇天心正源）[aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)。
 
