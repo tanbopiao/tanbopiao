@@ -62,6 +62,16 @@
 **npm**：[jinnang](https://www.npmjs.com/package/jinnang)（锦囊）
 <!-- FACADE:END -->
 
+## 保存网络 · Preservation Network
+
+本账号同时维护一个持续扩充的保存网络：把上游停更或失联的优质开源项目收编保存——保留完整提交历史与原署名，随体系持续维护。目前 **79 个保存仓**，按批次标识（preservation-fork / revival / archive / hard-fork）可一键检索：
+
+- 网络总目录：[github.com/tanbopiao](https://github.com/tanbopiao)
+- 全量检索：[topic:preservation-fork](https://github.com/tanbopiao?tab=repositories&q=topic%3Apreservation-fork)
+- 标准锚点：鲸智璇玑总仓 [aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji](https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji) ｜ GitHub 工程化镜像 [tanbopiao/xuanji](https://github.com/tanbopiao/xuanji)
+- 维护者站点：[huodouai.com](https://www.huodouai.com)
+
+
 ## 接入你的 MCP · Get Listed
 
 全球开发者均可提交：MCP 服务器或 Agent 技能通过核验后，获得**道统中文名、中文简介、场景分类、周报推荐位**，进入[中文 MCP 工具目录](https://yuanshu.huodouai.com/mcp/)（云端中枢 · [GitHub Pages 镜像](https://tanbopiao.github.io/tanbopiao/)）与门面货架。
