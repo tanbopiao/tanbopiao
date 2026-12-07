@@ -29,6 +29,7 @@
 | **tanbopiao** | GitHub · PyPI（本页） | [github.com/tanbopiao](https://github.com/tanbopiao) |
 | **元极恒一** | 中文内容署名 · 小红书 | 文章署名「元极恒一 · ZONGYUAN-ROOT」 |
 | **zongyuangen** | GitCode 镜像仓 | [gitcode.com/zongyuangen](https://gitcode.com/zongyuangen) |
+| **zongyuanroot** | 魔搭 · ModelScope 重可视化作品展示 | [modelscope.cn/profile/zongyuanroot](https://www.modelscope.cn/profile/zongyuanroot) |
 
 <!-- FACADE:START -->
 ## 工具货架（21 件 MCP · 自动更新）
