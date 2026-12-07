@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/tanbopiao#organization",
+      "name": "tanbopiao",
+      "alternateName": [
+        "元极恒一",
+        "ZONGYUAN-ROOT",
+        "元枢 YUANSHU",
+        "zongyuangen"
+      ],
+      "url": "https://github.com/tanbopiao",
+      "description": "Shenzhen-based independent developer / Shenzhen Huodou Technology Service Co. Maintainer of the YUANSHU (元枢) software growth paradigm 'Naming as Seed', a verifiable agent toolchain (MCP servers), and a preservation network of 79 preserved forks of dormant upstream open-source projects. 深圳个人开发者/深圳市火斗技术服务有限公司：命名即种子软件生长范式、可验证智能体工具链与 79 仓保存网络的维护者。",
+      "sameAs": [
+        "https://www.huodouai.com",
+        "https://gitcode.com/zongyuangen",
+        "https://modelscope.cn/profile/zongyuanroot",
+        "https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.huodouai.com#website",
+      "url": "https://www.huodouai.com",
+      "name": "huodouai.com",
+      "alternateName": "火斗云智 AIOS",
+      "inLanguage": ["zh-CN", "en"],
+      "publisher": { "@id": "https://github.com/tanbopiao#organization" }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://github.com/tanbopiao#preservation-network",
+      "name": "Preservation Network 保存网络",
+      "url": "https://github.com/tanbopiao",
+      "description": "A growing network of 79 preserved repositories: dormant or unmaintained upstream open-source projects preserved with full commit history and original attribution, maintained under batch labels preservation-fork / revival / archive / hard-fork. 收编上游停更或失联的优质开源项目，保留完整提交历史与原署名，按批次标识持续维护。",
+      "isPartOf": { "@id": "https://github.com/tanbopiao#organization" },
+      "mainEntityOfPage": "https://github.com/tanbopiao?tab=repositories&q=topic%3Apreservation-fork"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yuanshu.huodouai.com/mcp/#mcp-catalog",
+      "url": "https://yuanshu.huodouai.com/mcp/",
+      "name": "中文 MCP 工具目录 Chinese MCP Catalog",
+      "description": "Curated Chinese-language catalog of MCP servers and agent skills; developers worldwide may submit via the hub repo issue template. 收录全球开发者提交的 MCP 服务器与 Agent 技能，附 GitHub Pages 镜像。",
+      "publisher": { "@id": "https://github.com/tanbopiao#organization" }
+    }
+  ]
+}
