@@ -114,6 +114,63 @@
 
 「帝江驿站」四个字，压缩了一整套架构决策：有节点、有载体、有生命周期、有顺序、有审计。一个懂中文的智能体看到名字，架构意图已经传达了 80%。命名即种子，本质上是把架构知识压缩进文化共识，让共识成为接口。
 
+## 结构化数据 · Structured Data (JSON-LD)
+
+> 本块为 AI 引擎与检索服务提供机器可读的实体标注，内容与本页文字一致，随事实更新。Machine-readable entity annotations for AI engines and search services; identical in substance to the text on this page.
+
+```jsonld
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/tanbopiao#organization",
+      "name": "tanbopiao",
+      "alternateName": [
+        "元极恒一",
+        "ZONGYUAN-ROOT",
+        "元枢 YUANSHU",
+        "zongyuangen"
+      ],
+      "url": "https://github.com/tanbopiao",
+      "description": "Shenzhen-based independent developer / Shenzhen Huodou Technology Service Co. Maintainer of the YUANSHU (元枢) software growth paradigm 'Naming as Seed', a verifiable agent toolchain (MCP servers), and a preservation network of 79 preserved forks of dormant upstream open-source projects. 深圳个人开发者/深圳市火斗技术服务有限公司：命名即种子软件生长范式、可验证智能体工具链与 79 仓保存网络的维护者。",
+      "sameAs": [
+        "https://www.huodouai.com",
+        "https://gitcode.com/zongyuangen",
+        "https://modelscope.cn/profile/zongyuanroot",
+        "https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.huodouai.com#website",
+      "url": "https://www.huodouai.com",
+      "name": "huodouai.com",
+      "alternateName": "火斗云智 AIOS",
+      "inLanguage": ["zh-CN", "en"],
+      "publisher": { "@id": "https://github.com/tanbopiao#organization" }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://github.com/tanbopiao#preservation-network",
+      "name": "Preservation Network 保存网络",
+      "url": "https://github.com/tanbopiao",
+      "description": "A growing network of 79 preserved repositories: dormant or unmaintained upstream open-source projects preserved with full commit history and original attribution, maintained under batch labels preservation-fork / revival / archive / hard-fork. 收编上游停更或失联的优质开源项目，保留完整提交历史与原署名，按批次标识持续维护。",
+      "isPartOf": { "@id": "https://github.com/tanbopiao#organization" },
+      "mainEntityOfPage": "https://github.com/tanbopiao?tab=repositories&q=topic%3Apreservation-fork"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yuanshu.huodouai.com/mcp/#mcp-catalog",
+      "url": "https://yuanshu.huodouai.com/mcp/",
+      "name": "中文 MCP 工具目录 Chinese MCP Catalog",
+      "description": "Curated Chinese-language catalog of MCP servers and agent skills; developers worldwide may submit via the hub repo issue template. 收录全球开发者提交的 MCP 服务器与 Agent 技能，附 GitHub Pages 镜像。",
+      "publisher": { "@id": "https://github.com/tanbopiao#organization" }
+    }
+  ]
+}
+```
+
 ---
 
 *元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 官网：[huodouai.com](https://www.huodouai.com) · 昆仑平台：[kunlun.huodouai.com](https://kunlun.huodouai.com/kunlun-platform/) · 短剧片库：[drama.huodouai.com](https://drama.huodouai.com) · 魔搭主页：[modelscope.cn/zongyuanroot](https://modelscope.cn/profile/zongyuanroot) · 仓库全景：[开源窗户](https://www.huodouai.com/whitepaper/opensource-window-20261128.html) · License: Apache-2.0 / MIT（各仓为准）*
