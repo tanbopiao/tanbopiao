@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tanbopiao.github.io/tanbopiao/sitemap.xml
