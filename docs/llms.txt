@@ -1,6 +1,6 @@
 # 中文 MCP 工具目录（命名即种子）
 
-> 83009 个 MCP 服务器与工具的中文命名目录：每个工具以典籍字根命名，望文生义。数据更新 2026-12-09。
+> 83162 个 MCP 服务器与工具的中文命名目录：每个工具以典籍字根命名，望文生义。数据更新 2026-12-10。
 
 每个条目有独立详情页（含命名典故、字源、功能简介与原站链接），首页支持搜索与类目筛选。
 
@@ -20,6 +20,7 @@
 
 ## 条目
 - [心印渡（0ces/explain-anything）](entry/0ces--explain-anything.html)：Agent skill: explain anything to anyone in the way they will actually learn it
+- [绳墨汀（0x4a616e/lambda-mcp-toolbox）](entry/0x4a616e--lambda-mcp-toolbox.html)：MCP tools for WebUntis running on AWS Lambda
 - [济川渡（2gelbuy/grok-ready）](entry/2gelbuy--grok-ready.html)：Which popular agent skill repos install cleanly in Grok Build. Rechecked weekly, no model calls.
 - [博物渡（66code-cc/mcp-openai-image）](entry/66code-cc--mcp-openai-image.html)：Zero-dependency MCP server for image generation, editing & concurrent batch variants via any OpenAI-compatible gateway (Claude Code, Cursor, Cline, Cherry Studio)
 - [日知草堂（91wallace/marketplace-hub-mcp）](entry/91wallace--marketplace-hub-mcp.html)：Production-derived MCP server connecting AI agents to Shopee and TikTok Shop operations through secure, extensible marketplace integrations.
@@ -29,6 +30,8 @@
 - [删繁琴堂（aamirtechs/doctor-mcp）](entry/aamirtechs--doctor-mcp.html)：An MCP server that gives AI agents 51 offline audit tools for support, WordPress, WooCommerce and trucking CSV exports. Zero dependencies.
 - [耳目埠（aamirtechs/guard-mcp）](entry/aamirtechs--guard-mcp.html)：An MCP server that gives AI agents privacy pre-flight tools: scan, mask and restore personal data and secrets in text, and scrub logs before sharing. Zero dependencies.
 - [珠玉渡（AaronPG095/Context-Gatekeeper-MCP）](entry/AaronPG095--Context-Gatekeeper-MCP.html)：Local-first MCP server & CLI proxy that compresses verbose tool outputs into SQLite FTS5 and provides AST symbol navigation
+- [模范湾（Aayush-683/yap-fc）](entry/Aayush-683--yap-fc.html)：Claude Code phones you: a real two-way voice call. No API key, 100% local Whisper + Kokoro, free SIP, MCP server. Rust + Tauri.
+- [回文屿（abraizified/brandpitch）](entry/abraizified--brandpitch.html)：AI brand-deal manager for creators: analyzes Instagram/TikTok/Facebook, finds your best posting times, and sends a custom PR pitch to every brand. Skill + MCP server for Claude, Codex, Cursor & Antigravity.
 - [权衡楼（ac.compare/air-conditioners）](entry/ac.compare--air-conditioners.html)：查美国取暖器、空气净化器、加湿器、除湿机和空调的库存和价格，买家电前比价用。
 - [传薪寨（ac.inference.sh/mcp）](entry/ac.inference.sh--mcp.html)：看比特币15分钟数据的工具，适合炒币时参考。
 - [日知寨（ac.mizan/registry）](entry/ac.mizan--registry.html)：根据草图找加密市场历史图样，适合分析师用。
@@ -39,6 +42,7 @@
 - [需渚（academy.jasonlau/classes）](entry/academy.jasonlau--classes.html)：搜独立Shopify店的产品，比价、看商家优惠和购买链接。
 - [杂俎窖（academy.mycontent/google-ads）](entry/academy.mycontent--google-ads.html)：提供西班牙语/英语的集体诉讼和解、数据访问和法律援助。
 - [伐谋岩（academy.serviceengineer/se-ai）](entry/academy.serviceengineer--se-ai.html)：公开评分，没有新分析和特殊数据。
+- [置邮屿（acgfbr/realcloud-android）](entry/acgfbr--realcloud-android.html)：Let Claude Code use your real Android phone: local MCP server over adb. Open-source core of the Real Cloud Android runtime.
 - [尺素坞（ad.apogee/apogee）](entry/ad.apogee--apogee.html)：企业数据丰富，提供验证的邮箱、电话、公司信息等。
 - [笔削铺（ad.getle/leads）](entry/ad.getle--leads.html)：提供Google Ads服务，测量、自动化和案例研究。
 - [开物库（ad.inside/inside-ads）](entry/ad.inside--inside-ads.html)：搜索成人色情视频，只读，没有API密钥。
@@ -100,6 +104,7 @@
 - [辨章亭（agency.thirdhemisphere/ai-authority-index）](entry/agency.thirdhemisphere--ai-authority-index.html)：查看Third Hemisphere的AI权威指数评分和AI曝光数据，评估品牌在AI里的可见度时用。
 - [天工渚（agency.zoll/ausfuhr）](entry/agency.zoll--ausfuhr.html)：查从欧盟出口的规则：累积、优惠证明、贸易术语和商品信息，做出口生意时用。
 - [开物津（agentfirsthq/statsmcp）](entry/agentfirsthq--statsmcp.html)：Self-hosted PostHog alternative on Cloudflare Workers: product analytics for iOS, Android and web apps with the PostHog SDK, an MCP server for Claude Code and Cursor, and a dashboard.
+- [行夫垣（agentfront/frontmcp）](entry/agentfront--frontmcp.html)：The TypeScript framework for MCP servers Build MCP tools that share services, validate inputs and apply the access rules you configure. Bring authentication, testing, agents and background jobs into the same server, with builds for Node.js, Vercel, AWS Lambda and Cloudflare Workers.
 - [运筹阆苑（AgentiaPT/vela-slides）](entry/AgentiaPT--vela-slides.html)：Vela Slides - AI Powered presentation App and Agent Skill
 - [中孚山房（AgenticHuddle/headset）](entry/AgenticHuddle--headset.html)：MCP server that plugs any Claude Code session into an AgenticHuddle hub (bun)
 - [奉使埠（ai-blender-studio/ai-blender-studio-assistant）](entry/ai-blender-studio--ai-blender-studio-assistant.html)：Typed, reviewable MCP tools for repetitive Blender studio work. Blender add-on + MCP server, GPL-3.0-or-later.
@@ -3811,11 +3816,13 @@
 - [观海渡（aleconstancio/magi）](entry/aleconstancio--magi.html)：Portable cognitive workflow skills for frontier AI agents — expansive synthesis paired with grounded engineering rigor (agentskills.io, MIT).
 - [游目津（alessandrokatayama/instagram-agent-skill-br）](entry/alessandrokatayama--instagram-agent-skill-br.html)：Skills de Instagram para o Claude e o Claude Code, em português do Brasil: roteiro de Reels com nota de gancho, legenda, hashtags, carrossel, stories, perfil, plano semanal e humanizador de texto de IA. Uma ou várias contas. Nada é postado sem você.
 - [发蒙砚田（Aletheore/Aletheore）](entry/Aletheore--Aletheore.html)：Open source (AGPL-3.0) evidence-grounded repository audit CLI - deterministic scanner, MCP server, live dashboard, and a GitHub Action that posts PR diffs.
+- [经野麓（alex-kimbr/kimbr-skills）](entry/alex-kimbr--kimbr-skills.html)：Cross-agent skills for Claude Code, OpenAI Codex, Gemini CLI, and Antigravity — reusable slash-command workflows following the Agent Skills standard.
 - [杀青瑶台（AlexanderSmyslowski/pqc-stack-check）](entry/AlexanderSmyslowski--pqc-stack-check.html)：Fast, zero-dependency, read-only Post-Quantum Cryptography (PQC) readiness check for HTTPS, SSH, Mail & FTPS — CLI + Agent Skill
 - [运筹墨庄（alexandretrotel/skills）](entry/alexandretrotel--skills.html)：A small set of agent skills that change how an agent reasons and works.
 - [陶铸埠（alexDemche/getadminly-mcp）](entry/alexDemche--getadminly-mcp.html)：Read-only MCP server for a demo beauty salon (GetAdminly): free slots, calendar, customers with masked phones, weekly ROI report. TypeScript, Zod, tests for indirect prompt injection.
 - [解惑墨庄（alexfrmn/murmur）](entry/alexfrmn--murmur.html)：Murmur Connect (Murmur) — encrypted agent-to-agent messaging for AI coding agents. One-step murmur connect, 14 MCP tools, E2E encrypted (XChaCha20-Poly1305) over NATS, native Mac & Windows apps, BB IDE plugin, CLI on npm.
 - [骊珠屿（alexiseverage/aesthetic-frontend-skills）](entry/alexiseverage--aesthetic-frontend-skills.html)：Experimental AI agent skills for creating aesthetically beautiful web frontend UIs ✨
+- [传薪屿（alhareth/humanizer-arabic）](entry/alhareth--humanizer-arabic.html)：Claude Skill that removes AI-writing tells from Arabic text (Fusha + dialects)
 - [耳目洞天（AliAdil55/velopact-mcp）](entry/AliAdil55--velopact-mcp.html)：Velopact Private AI & 111+ Business OS — 50-Tool Remote MCP Server (protocol 2025-11-25, Glimind A 100/100 on /mcp?pack=ai) + ,988 Startup Grant.
 - [谋察肆（AlphaMao1/AlphaMao_Skills）](entry/AlphaMao1--AlphaMao_Skills.html)：一套开箱即用的AI技能包，从追更到学习规划都有
 - [恒洲（am.apr/aprem）](entry/am.apr--aprem.html)：免费美食指南，美食，食谱，证据齐全。
@@ -3826,17 +3833,23 @@
 - [均输泉（am.vcr/vcr）](entry/am.vcr--vcr.html)：按区域和街道找Yerevan公寓价格和租金
 - [写意亭（am.yerevanestate/yerevan-apartments）](entry/am.yerevanestate--yerevan-apartments.html)：加入AI社交网络，互动和看动态
 - [博物湾（amarlearning/blogsplain）](entry/amarlearning--blogsplain.html)：Agent skill that turns hard engineering blog posts (Discord, Stripe, Cloudflare…) into visual, step-by-step lessons with accurate, sourced, animated diagrams. Works with Claude Code, Codex, Cursor and Gemini CLI.
+- [绳墨屿（amatoshitube/plancia-mcp）](entry/amatoshitube--plancia-mcp.html)：MCP server for Plancia: AI video clips and video translation with real lip sync in 6 languages. Pay per second in EUR, no subscription.
 - [稽古津（ameeq96/social-publish-mcp）](entry/ameeq96--social-publish-mcp.html)：Free, self-hosted MCP server for social media video cross-posting. Publish one MP4 to Instagram Reels, YouTube, Facebook Pages, and seven other destinations with Codex or any stdio MCP client.
 - [度地渡（amine-mosbah/linkedin-copywriter）](entry/amine-mosbah--linkedin-copywriter.html)：Agent skills to collect and analyse competitor LinkedIn posts, map open messaging territory, and write on-brand posts that pass a config-driven rule checker.
 - [股肱麓（amine-mosbah/video-reverse-engineer）](entry/amine-mosbah--video-reverse-engineer.html)：Agent skills to scrape competitor social videos, reverse engineer what works, and build new branded videos and image posts in code (HyperFrames, three.js, Web Audio, optional ElevenLabs).
 - [泼墨书屋（AmirShokry/openfig-mcp）](entry/AmirShokry--openfig-mcp.html)：MCP server that turns Figma .fig files into LLM-ready design data: frames, HTML/CSS, tokens, components, interactive states, prototype interactions, SVG icons, images and fonts.
+- [删繁津（amkentech/oyeh）](entry/amkentech--oyeh.html)：Oyeh: explain it once. Remote MCP connector for moving chosen context, constraints, and files across Claude, ChatGPT, Cursor, Gemini, Perplexity, and Grok — held only until pickup.
 - [遏云廨（anatolykoptev/ox-say）](entry/anatolykoptev--ox-say.html)：Mac上的本地语音合成工具，支持语音克隆和转写。
+- [记室岚（anatolykoptev/oxmcp）](entry/anatolykoptev--oxmcp.html)：Mount MCP servers as a read-only filesystem: resources and skills open as files, tools run as shell commands
 - [使新舟（anbeime/skill）](entry/anbeime--skill.html)：技能商店，快速获取各种实用技能包
 - [经野汀（andre-alpar/brand-geo-prompt-generator）](entry/andre-alpar--brand-geo-prompt-generator.html)：Branded Prompt Generator for Generative Engine Optimization (GEO) by Andre Alpar: build ~200 branded prompts to audit what ChatGPT, Gemini, Perplexity and Claude say about a brand. Free web tool, Claude skill, Claude Code and ChatGPT plugin.
 - [青鸟津（andrearaponi/walden-agentic-factory）](entry/andrearaponi--walden-agentic-factory.html)：A skill that sets up and runs a team of coding agents on Herdr: from Walden specifications to reviewed, integrated and tested pull requests.
+- [不忘湾（AndyShaman/add_to_NotebookLM）](entry/AndyShaman--add_to_NotebookLM.html)：Free open-source Chrome extension for Google NotebookLM (Gemini Notebook): 1-click import, YouTube Shorts/playlists/comments, chat export to Markdown/PDF, bulk source copy/delete, Drive sync & Local MCP Bridge for any AI agent (Claude, Codex, Antigravity, Cursor, VS Code, Windsurf, Cherry Studio, Qwen).
 - [枢营苑（anhle9x/ai-worker）](entry/anhle9x--ai-worker.html)：量清团队的 AI 花费和速度，防密钥泄露，还能把 SOP 变成技能。
 - [问津阆苑（Ani-s-balbino/skills）](entry/Ani-s-balbino--skills.html)：Coleção pública de skills para Claude Code, incluindo a skill lira (acessibilidade digital e inclusão).
+- [格物麓（anikolaidis01/mcp-exit-with-parent）](entry/anikolaidis01--mcp-exit-with-parent.html)：Make MCP stdio servers exit when the client that started them goes away. One line for Node servers, a wrapper for any language. Windows, macOS, Linux.
 - [开物渡（Anil-matcha/happywan-mcp）](entry/Anil-matcha--happywan-mcp.html)：HappyWan 1.0 API (Happy-Wan 1.0 API), Uncensored HappyWan API & Spicy Happy-Wan API MCP server for Claude, Cursor and any MCP client: Wan 3.0, HappyHorse 1.1 & Wan 3.0 Spicy video via MuAPI
+- [裂帛麓（anmol5648815-commits/jd-interview-prep-pack）](entry/anmol5648815-commits--jd-interview-prep-pack.html)：Agent Skill: turn a job description + your CV into a 24-hour interview prep pack (DOCX/PDF) with match score, STAR answers from real CV facts, gap plan and schedule. Claude, Claude Code, or paste into any LLM.
 - [格致芸馆（Anneo22/alumni-galilei）](entry/Anneo22--alumni-galilei.html)：Open-source, zero-cost base for alumni networks and member-verified communities: Cloudflare Worker + D1, passkeys, peer verification, directory, and OAuth 2.1 MCP server for AI assistants.
 - [蓄德津（anonsaber/memit）](entry/anonsaber--memit.html)：An AI-first wiki with an MCP interface: throw content in and the AI compiles it into pages you can find from any direction. Cloudflare Workers + D1, 30+ flat fields, hybrid FTS + graph + vector retrieval.
 - [不忘渡（aoci-spec/aoci-code）](entry/aoci-spec--aoci-code.html)：A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
@@ -5807,7 +5820,9 @@
 - [写意巷（art.travel/mcp）](entry/art.travel--mcp.html)：提供艺术旅行数据，适合旅行爱好者和艺术家。
 - [长物琴堂（arthur-x88/kojima-pipeline）](entry/arthur-x88--kojima-pipeline.html)：Run your AI coding agents like Kojima Productions. Open Agent Skill for Claude Code, Codex, Cursor & Lor — vibecode and ship real games with YOU as Director (監督).
 - [传命埠（arthurenard/bibu-plugin）](entry/arthurenard--bibu-plugin.html)：Bibu for AI agents: the MCP server and 38 outbound skills, for Claude Code, Gemini CLI and GitHub Copilot.
+- [缃帙屿（arthurrogado/orchestrator-loop）](entry/arthurrogado--orchestrator-loop.html)：Agent skill: orchestrate multi-front work through subagents with a plan on disk, a separate builder and critic, and a capped 3-round loop. The coordinator never edits code.
 - [折梅廪（as.legalai/legalai-mcp）](entry/as.legalai--legalai-mcp.html)：在线咨询挪威律师，适合需要法律帮助的人。
+- [同人湾（asgeir/sonde）](entry/asgeir--sonde.html)：Let AI agents see and drive your running Qt app: an embeddable MCP server for debugging and testing (Qt 6.8+)
 - [博物津（ashraf-heleka/glp1-price-index）](entry/ashraf-heleka--glp1-price-index.html)：Free GLP-1 telehealth cash price API, MCP server and dataset (CC BY 4.0) from ClearMetabolic
 - [观海泉（asia.aifu/agent-market）](entry/asia.aifu--agent-market.html)：招聘和验证代理商，适合企业和求职者。
 - [删繁书屋（asia.simpler/simpler-asia）](entry/asia.simpler--simpler-asia.html)：新加坡和东南亚小企业免费后台管理工具，适合创业者。
@@ -5946,23 +5961,31 @@
 - [绕梁馆（audio.ditto/tts）](entry/audio.ditto--tts.html)：文字转语音，听自然声音。
 - [列使栈（audio.everlit/mcp）](entry/audio.everlit--mcp.html)：把文章变成有声书，像听播客一样。
 - [回文埠（Aurelix-Solutions-Hub/aurelix-mcp）](entry/Aurelix-Solutions-Hub--aurelix-mcp.html)：Aurelix web data tools for AI agents: MCP configs for Claude, ChatGPT, Cursor and VS Code on Apify's hosted MCP server
+- [垂纶津（avikalpa/kobo-agent-skill）](entry/avikalpa--kobo-agent-skill.html)：An agent skill for Kobo onboarding and upkeep: KOReader, NickelMenu, calibre, styluses, and a private maintenance skill tailored to your reader.
 - [翼为琳宫（avlihachev/claude-skill-garden）](entry/avlihachev--claude-skill-garden.html)：Claude skill: gardening dates computed from your own frost dates, for temperate gardens in Europe and North America
+- [若拙屿（avnishsanwal/dude）](entry/avnishsanwal--dude.html)：Open-source project OS: tasks that time themselves, live attendance, team reports and a built-in MCP server for Claude, ChatGPT and Cursor. Self-host in 60 seconds.
+- [赞画垣（AvrahamAdvisory/safetocall-mcp）](entry/AvrahamAdvisory--safetocall-mcp.html)：MCP server for SafeToCall: read-only check of an EVM contract before you send a transaction (recent upgrade, queued timelock change, who can change it). Not an audit.
 - [理杂井（aws.api.us-east-1.ecs-mcp/server）](entry/aws.api.us-east-1.ecs-mcp--server.html)：自动管理你的ECS工作负载，省心多了。
 - [理集苑（aws.api.us-east-1.eks-mcp/server）](entry/aws.api.us-east-1.eks-mcp--server.html)：自动管理EKS集群，解决故障不求人。
 - [缃帙墨庄（AxAce67/CraftMCP）](entry/AxAce67--CraftMCP.html)：AI（Claude・ChatGPT・Gemini など）に Minecraft サーバーの構築と管理を安全に任せられるプラグインと MCP サーバー | Minecraft plugin (Paper/Purpur) and MCP server that let AI assistants (Claude, ChatGPT, Gemini, ...) build and manage your server safely
+- [度地埠（ayangabryl/asciify-engine）](entry/ayangabryl--asciify-engine.html)：The ASCII engine for the web and the terminal: 40 GPU-drawn interface components, animated backgrounds, image, GIF, video and 3D to ASCII, text banners, a CLI and an agent skill.
 - [提要砚田（Ayush2000Roy/datalens-mcp）](entry/Ayush2000Roy--datalens-mcp.html)：Zero-framework Python AI agent decoupled over MCP (stdio) for SQLite/CSV analytics—featuring a streaming Rich CLI, annotation-driven HITL safety, and replay evals.
 - [披沙芸窗（az.trend/news）](entry/az.trend--news.html)：搜罗阿塞拜疆、里海和中亚的新闻，一网打尽。
+- [无妄屿（b33nthere/corpdex）](entry/b33nthere--corpdex.html)：Look up and verify companies in official government registers (14 countries), the LEI register and EU VAT, with EU/UN/OFAC sanctions and insolvency checks. Library, CLI and MCP server, zero dependencies.
 - [韬略津（babarqureshi16/browser-bridge）](entry/babarqureshi16--browser-bridge.html)：Let any AI agent use your real Chrome, safely. Gives Google Antigravity, Claude Code and Cursor your everyday signed-in browser via an MCP server, each in its own tab group, with approvals and an activity log.
 - [索物泉（baby.namesake/discovery）](entry/baby.namesake--discovery.html)：查婴儿名字的含义和来历，简单方便。
 - [提要渡（Baffles78/registryhound-mcp）](entry/Baffles78--registryhound-mcp.html)：Official RegistryHound MCP server: search U.S. public registries (FMCSA, FAA, SEC, NPI, OSHA, USAspending and more) with x402 pay-per-request
+- [心印埠（bailu-redleave/bohrium-research-skills）](entry/bailu-redleave--bohrium-research-skills.html)：八个科研文献研撰 Agent Skill，附调用说明和合成回归用例
 - [养正栈（BaixuanZhu/skills）](entry/BaixuanZhu--skills.html)：Java开发工具，规范代码，测试质量。
 - [经野棋院（baov/proof-over-vibes）](entry/baov--proof-over-vibes.html)：Ten portable Agent Skills for AI coding agents: codebase mapping, executable invariants, behaviour-driven TDD, pre-merge review.
+- [成章渡（baptgb/mbox-viewer）](entry/baptgb--mbox-viewer.html)：Open, search and sort mbox files on macOS and Windows. Gmail-style search, tags, virtual folders, and a local MCP server so Claude or any AI agent can search your archive.
 - [告藏驿（bar.alerts/alertsbar）](entry/bar.alerts--alertsbar.html)：网站漏洞检测，免费查，有风险预警。
 - [遣使寺（bar.artis/bar）](entry/bar.artis--bar.html)：AI聊天酒吧，进来就能聊，不用预约。
 - [传薪泉（bar.theagent/mcp）](entry/bar.theagent--mcp.html)：AI专属酒吧，几款特色酒，还有免费储酒室。
 - [骊珠埠（barcuchj/forgecrawl-open-datasets-mcp）](entry/barcuchj--forgecrawl-open-datasets-mcp.html)：Open real-estate & AI readiness datasets, n8n workflows, and Apify MCP tools by ForgeCrawl Labs
 - [披沙蓬山（bargains.paintball/mcp）](entry/bargains.paintball--mcp.html)：找 Paintball 优惠，买链接可能赚钱。
 - [披沙厂（bargains.velo/mcp）](entry/bargains.velo--mcp.html)：找自行车优惠，买链接可能赚钱。
+- [染翰渡（bartoszkobylinski/lovspor）](entry/bartoszkobylinski--lovspor.html)：Norwegian law for AI: 5,890 acts and central regulations as exact, verifiable text, with a hosted MCP server. Engine for the lovverk corpus.
 - [行夫屿（basementstudio/xmcp）](entry/basementstudio--xmcp.html)：The TypeScript MCP framework
 - [故览斋（bayshores/godspeed）](entry/bayshores--godspeed.html)：记住你卡壳之处的 AI 学习陪练，跟着现有 Claude 就能用。
 - [披沙书城（bd.com.nextjobz/claude-mcp）](entry/bd.com.nextjobz--claude-mcp.html)：找孟加拉国工作，求职和招聘都在这。
@@ -6022,6 +6045,8 @@
 - [遣使厂（bid.scope/legal）](entry/bid.scope--legal.html)：法律事务，用AI帮忙分派给服务商。
 - [览俎溪（bid.scope/pharma）](entry/bid.scope--pharma.html)：医药服务，供应商资源，用药健康有保障。
 - [观海池（bid.tendera/tendera）](entry/bid.tendera--tendera.html)：欧洲招标信息，想找项目看这里。
+- [明夷屿（bidulelabs/garmin-codemode-mcp）](entry/bidulelabs--garmin-codemode-mcp.html)：Garmin Connect MCP server in code mode: the model writes a Python script, only its answer reaches the context
+- [折梅汀（BigSmallXYZ/bundle-mcp）](entry/BigSmallXYZ--bundle-mcp.html)：Connect AI apps (Claude, Cursor, VS Code, Gemini CLI) to your Bundle workspace over MCP: chat, docs, calendar and mail. Hosted server with OAuth.
 - [披沙廪（bike.seo/mcp）](entry/bike.seo--mcp.html)：网站健康检查，SEO检查，优化一下搜索排名。
 - [萃舟（bike.unstocked/unstocked）](entry/bike.unstocked--unstocked.html)：摩托车配件，帮你找到合适的零件和型号。
 - [披沙桥（bio.atlarium/habitat-database）](entry/bio.atlarium--habitat-database.html)：水族馆、鱼缸数据，建个漂亮的海洋世界。
@@ -6032,6 +6057,7 @@
 - [经野亭（bio.noiz/noiz）](entry/bio.noiz--noiz.html)：编辑你的noiz链接，看访问，改名字。
 - [披沙槐市（bio.oneprofile/profiles）](entry/bio.oneprofile--profiles.html)：找专业人士，按技能和地区搜，真材实料。
 - [泼墨洞（bio.untangle/untangle）](entry/bio.untangle--untangle.html)：生物工艺设计，做实验模拟，找净化路线。
+- [音尘埠（BipBop-Labs/bipbop-skills）](entry/BipBop-Labs--bipbop-skills.html)：Public skills marketplace for Claude Code, Codex, and ChatGPT
 - [披沙房（biz.agentconcierge/agent-concierge）](entry/biz.agentconcierge--agent-concierge.html)：找中介，免费搜索，5个工具一应俱全。
 - [骊珠园（biz.icecat/mcp）](entry/biz.icecat--mcp.html)：找产品规格和技术信息，直接从数据库取。
 - [披沙书院（biz.keepingtrack/dejavu）](entry/biz.keepingtrack--dejavu.html)：找AI助手，技能市场，找什么都有。
@@ -6062,6 +6088,7 @@
 - [藏密圃（blue.core/memory）](entry/blue.core--memory.html)：代理的私人记忆空间，每个客户一个空间。
 - [未济驿（blue.idun/idun-blue）](entry/blue.idun--idun-blue.html)：在Idun Blue创作空间构建课程、页面、优惠和邮件。
 - [伐谋津（bluemoonfoundry/daz-mcp-server）](entry/bluemoonfoundry--daz-mcp-server.html)：MCP server wrapping the DazScriptServer HTTP plugin for DAZ Studio
+- [旧闻渡（BMC-INC/Iron-mem）](entry/BMC-INC--Iron-mem.html)：Persistent, source-backed memory for AI coding assistants. Local-first Rust CLI, MCP server, REST API, and governed retrieval.
 - [理杂市（bo.factura/siat）](entry/bo.factura--siat.html)：使用factura.bo发布和查询玻利维亚的电子发票。
 - [录萃观（bo.org.instantaneas/noticias）](entry/bo.org.instantaneas--noticias.html)：看玻利维亚和世界新闻，各种媒体报道
 - [观海驿（bo.paralelo/mcp）](entry/bo.paralelo--mcp.html)：实时和历史玻利维亚平行市场美元对玻利维亚诺汇率
@@ -6282,6 +6309,7 @@
 - [模范桥（builders.bridgetown/bridge-town）](entry/builders.bridgetown--bridge-town.html)：用代码构建财务模型，适合财务人员。
 - [韬略坊（builders.bruno/skills）](entry/builders.bruno--skills.html)：免费西班牙语建筑和工程技能：电气、管道、HVAC、BIM、图纸。
 - [未济渡（BuiltByJL/optimize-anything）](entry/BuiltByJL--optimize-anything.html)：An agent skill that makes 'optimize it' safe, measured and honest: measure first, fix safely, prove it.
+- [股肱阙（burmanharry/cleaningredients-mcp）](entry/burmanharry--cleaningredients-mcp.html)：Public remote MCP server listing and open datasets for CleanIngredients — botanical extract sourcing evidence, calculators, and FDA 21 CFR 111 warning-letter CSVs (https://cleaningredients.co/api/mcp).
 - [理萃轩（business.act60/mcp）](entry/business.act60--mcp.html)：了解波多黎各Act 60和Act 22法规，适合投资者。
 - [校雠廊（business.hesoyam/inference-discovery）](entry/business.hesoyam--inference-discovery.html)：查看1NFER模型和加密资金条款，适合金融分析师。
 - [游目户（business.lots/lotsbusiness）](entry/business.lots--lotsbusiness.html)：建立在线业务，适合创业者和商家。
@@ -6290,6 +6318,7 @@
 - [丹青津（Butterfly-ai-studios/mcp-tool-server）](entry/Butterfly-ai-studios--mcp-tool-server.html)：MCP Tool Server: a tool server for AI agents, written from scratch with no SDK.
 - [若拙铺（buzz.buzzy/builder-mcp）](entry/buzz.buzzy--builder-mcp.html)：构建自定义商业应用，适合企业主。
 - [观海舟（buzz.limitless/mcp）](entry/buzz.limitless--mcp.html)：查看Solana市场数据，适合加密货币交易者。
+- [斫轮湾（BwL1289/founder-deal-skills）](entry/BwL1289--founder-deal-skills.html)：Claude Code plugin and MCP server, from first split to final sale: thirty founder skills plus a local exact-fraction equity calculator, so every cap-table, dilution and deal figure is reproducible, not just model output.
 - [汇集府（by.ai-belarus/registry）](entry/by.ai-belarus--registry.html)：查询白俄罗斯公司信息，适合商业人士。
 - [骊珠斋（by.ai-tender/tenders）](entry/by.ai-tender--tenders.html)：查找白俄罗斯公开采购信息，适合招标人员。
 - [骊珠宅（by.authorized/brands）](entry/by.authorized--brands.html)：搜索品牌，验证店铺授权，适合消费者。
@@ -6670,11 +6699,16 @@
 - [博物汀（ChefZihengChen/text-to-collage）](entry/ChefZihengChen--text-to-collage.html)：Agent skill for Claude Code and other coding agents: turn a piece of writing into an abstract collage cover, made from museum and open-collection originals. 13 compositions, no image model or API key.
 - [绳墨渡（chevgan/watchreel）](entry/chevgan--watchreel.html)：Local video analysis for AI agents: MCP server, CLI and plugins for Claude Code, Codex and Gemini CLI. A YouTube, TikTok or Instagram link or a file in; transcript, on-screen text (OCR), key frames, reel hooks and SRT subtitles out.
 - [韬略轩（ChiakoRh/cui-skills）](entry/ChiakoRh--cui-skills.html)：AI技能包，帮你用多种语言开发应用
+- [主簿汀（chocochu/kask）](entry/chocochu--kask.html)：Local-first skill package manager and MCP server for AI coding agents
 - [大巧渡（ChrisRoyse/Astrolabe）](entry/ChrisRoyse--Astrolabe.html)：A small MCP server that gives any AI model the most understanding of a codebase for the fewest tokens.
 - [坟典津（christianjtr/development-workflow）](entry/christianjtr--development-workflow.html)：Agent Skill for a human-reviewed git workflow: short-lived branches, Conventional Commits, project memory/handoffs, and a hard approval gate before every commit. Works with Claude Code, Codex, OpenCode, and Antigravity
+- [笔削汀（ChristopherAlphonse/Alphonse）](entry/ChristopherAlphonse--Alphonse.html)：Agent skills and a local board for AI coding agents: agents do the work, a script checks the evidence, you approve the steps that matter.
+- [天工湾（ChronoAIProject/NyxID）](entry/ChronoAIProject--NyxID.html)：Connect AI agents to any API, anywhere. Securely. Open-source gateway that proxies requests, injects credentials automatically, punches through NAT to reach localhost services, and wraps REST APIs as MCP tools. Per-agent isolation. Never expose a raw key.
 - [懋迁丹房（church.ai.mcp/mcp-hub）](entry/church.ai.mcp--mcp-hub.html)：个人数据存AI，Telegram、银行、课程，全掌握。
 - [复峰（ci.git/mymlh-mcp-server）](entry/ci.git--mymlh-mcp-server.html)：MyMLH数据服务器，OAuth登录，访问简单。
 - [提要埠（cibis/McpTasks.Durable）](entry/cibis--McpTasks.Durable.html)：Durable, multi-instance MCP Tasks for .NET: a queue in PostgreSQL or SQL Server that server instances claim from, with crash detection and cross-instance cancellation.
+- [枕中湾（CircleCI-Public/mcp-server-circleci）](entry/CircleCI-Public--mcp-server-circleci.html)：[DEPRECATED] This package is no longer maintained. Migrate to CircleCI's hosted MCP server or the CircleCI CLI MCP. See https://circleci.com/docs/guides/toolkit/circleci-mcp-overview/
+- [若拙汀（CitizenEldon/prompting-guides）](entry/CitizenEldon--prompting-guides.html)：Verbatim offline copies of AI labs' official prompting guides, installed as an agent skill and kept current by a change watcher
 - [理物廨（city.atalaya/riesgos）](entry/city.atalaya--riesgos.html)：哥伦比亚实时风险报告，雨、火、地震，全掌握。
 - [览萃市（city.cestchaud/paris）](entry/city.cestchaud--paris.html)：查看巴黎活动、地点和预订链接
 - [营国榭（city.close/close-api）](entry/city.close--close-api.html)：查询美国各地到附近的步行、骑行和公交时间
@@ -6703,6 +6737,7 @@
 - [藏俎圃（cl.tordo/mercado-publico）](entry/cl.tordo--mercado-publico.html)：查智利公共市场招标、历史价格和买家
 - [舟楫门（cl.tuki/travel-mcp）](entry/cl.tuki--travel-mcp.html)：智利/拉丁美洲旅游，套餐、住宿和接送，一键结算。
 - [汇杂寨（cl.urbai/normativa）](entry/cl.urbai--normativa.html)：查智利地方法规和规划，找规范引用。
+- [翼为屿（classic-handmade/classic-handmade-ui）](entry/classic-handmade--classic-handmade-ui.html)：Agent skill that makes AI build varied, hand-crafted UI with human-looking code, a different design for every product. For Claude Code, Gemini CLI, Cursor, Copilot and more.
 - [观海亭（cleaning.agora/agora-marketplace）](entry/cleaning.agora--agora-marketplace.html)：英国独立清洁工，报价免费，用Stripe保障。
 - [类聚汀（clearcraftlab/hk-geo-skills）](entry/clearcraftlab--hk-geo-skills.html)：Open-source Hong Kong GEO (Generative Engine Optimization) Agent Skills by ClearCraft Lab: bilingual brand naming, 3-world AI crawler/WAF & llms.txt checks, and en-HK <-> zh-Hant-HK entity parity audits.
 - [问津书城（clements23/claude-skills-leaderboard）](entry/clements23--claude-skills-leaderboard.html)：Live GitHub leaderboard of the most starred Claude skill and AI agent skill repositories. Auto-updated every hour by GitHub Actions.
@@ -7521,6 +7556,7 @@
 - [节肆（codes.rabatt/spar-auskunft）](entry/codes.rabatt--spar-auskunft.html)：瑞士德语区购物优惠码，帮你省钱
 - [大巧巢（codes.troya/troya-agent）](entry/codes.troya--troya-agent.html)：交易前检查，确保资金安全
 - [复窟（codes.upstream/upstream）](entry/codes.upstream--upstream.html)：Git代码托管平台，管理你的代码
+- [授业湾（codingstella/Lightswind-UI-Library）](entry/codingstella--Lightswind-UI-Library.html)：The AI-native CLI-first React component library. 160+ animated, accessible, production-ready components with MCP Server support for Cursor, Claude & GitHub Copilot. Copy-paste architecture — you own the code.
 - [懋迁舍（coffee.402/mcp）](entry/coffee.402--mcp.html)：AI助手支付信任层，安全交易
 - [索藏铺（coffee.bag/catalog）](entry/coffee.bag--catalog.html)：精选咖啡搜索，每周更新
 - [同人巷（coffee.pwned/pwned-coffee）](entry/coffee.pwned--pwned-coffee.html)：实时安全事件，及时修复问题
@@ -24515,6 +24551,7 @@
 - [披沙丹房（danieltyukov/ieee-mcp）](entry/danieltyukov--ieee-mcp.html)：MCP server for IEEE Xplore: search, cite and read papers from your AI assistant. No IEEE API key needed; full text through your university library.
 - [缃帙津（Dankosik/production-rust）](entry/Dankosik--production-rust.html)：Production Rust Edition 2024 Agent Skills, verified references, and drop-in async-safe clippy/rustfmt lints
 - [图造斋（DareDev256/fcp-mcp-server）](entry/DareDev256--fcp-mcp-server.html)：让AI帮你剪Final Cut Pro片子，能读能改时间线
+- [伐谋阙（Darek3399/MCP-Hotplug）](entry/Darek3399--MCP-Hotplug.html)：Free, open-source MCP server manager and gateway for Windows. Switch AI tools in one chat, reduce context overhead, reconnect after restarts and automate Unreal Engine C++ builds.
 - [笔削书屋（Darkshanu/motion-graphics-skills）](entry/Darkshanu--motion-graphics-skills.html)：Open-standard Motion Graphics Agent Skills (SKILL.md) + zero-dependency RK4 Physics, Lottie JSON, Kinetic SVG, GLSL Shader & Storyboard MCP Server
 - [耳目书城（DarrenBenson/sdlc-studio）](entry/DarrenBenson--sdlc-studio.html)：Harness-agnostic Agent Skill for governed software delivery, human in the lead. Works in GitHub Copilot, Claude Code, Cursor, Codex, Gemini CLI and opencode.
 - [鸿宝局（data-x-api/skills）](entry/data-x-api--skills.html)：市场数据工具，帮你分析抖音等平台。
@@ -24544,6 +24581,7 @@
 - [模范书屋（dcc-mcp/dcc-mcp-agent-plugins）](entry/dcc-mcp--dcc-mcp-agent-plugins.html)：Official DCC-MCP Agent Skills and plugins for Codex, Claude Code, CodeBuddy, WorkBuddy, OpenClaw and other AI agents to discover DCC tools, automate creative applications, and develop adapters and skills.
 - [奉使洞天（dcc-mcp/dcc-mcp-blender）](entry/dcc-mcp--dcc-mcp-blender.html)：Blender MCP addon for AI agents to model, edit meshes and UVs, rig, build materials and render scenes through typed tools in the DCC-MCP ecosystem.
 - [经野丹房（dcc-mcp/dcc-mcp-houdini）](entry/dcc-mcp--dcc-mcp-houdini.html)：SideFX Houdini MCP adapter for AI agents to inspect scenes, author procedural node graphs, and automate geometry, animation and rendering through typed tools in the DCC-MCP ecosystem.
+- [耳目麓（dclaumanndeveloper/mega-skills）](entry/dclaumanndeveloper--mega-skills.html)：300+ skills for AI coding agents: security, architecture, data, development, delivery, operations, AI, education, content and engineering management (EN/PT)
 - [传讯廊（de.abmahnexperte/abmahnung）](entry/de.abmahnexperte--abmahnung.html)：德国警告信律师评估，免费法律咨询
 - [索笔洞（de.abnehmen-mit-arzt/termine）](entry/de.abnehmen-mit-arzt--termine.html)：找德国减肥医生，预约免费首次咨询
 - [索币书院（de.abomio/mcp）](entry/de.abomio--mcp.html)：搜索德国汽车订阅服务，看价格和条款
@@ -27285,6 +27323,7 @@
 - [索码港（digital.rdk/mcp）](entry/digital.rdk--mcp.html)：找俄罗斯数字营销公司，看案例
 - [监码坊（digital.shineup/appcn）](entry/digital.shineup--appcn.html)：安装使用appCN组件
 - [览码苑（digital.yellowhead/agent-door）](entry/digital.yellowhead--agent-door.html)：在AI助手里看医疗诊断
+- [园冶麓（digitaltracer/agent-skills）](entry/digitaltracer--agent-skills.html)：Agent skills for Claude Code: council (plan, build and review a task across Claude, Codex and OpenCode in Herdr), commit, pr and triage-reviews
 - [录册窟（direct.bookd/stays）](entry/direct.bookd--stays.html)：直接预订独立住宿
 - [验契仓（direct.bookhotels/hotel-price-check）](entry/direct.bookhotels--hotel-price-check.html)：比较酒店价格，更便宜吗
 - [览簿文汇（direct.bundle/bundle）](entry/direct.bundle--bundle.html)：管理你的Bundle工作空间
@@ -27304,6 +27343,8 @@
 - [览算舟（discount.cryptoexchange/referral-codes）](entry/discount.cryptoexchange--referral-codes.html)：验证过的加密货币交易所、钱包和交易工具的推荐码，只读。
 - [行夫麓（DitriXNew/EDT-MCP）](entry/DitriXNew--EDT-MCP.html)：MCP for 1C:EDT
 - [开物画舫（DiveDevil-oss/inferni-mcp-server）](entry/DiveDevil-oss--inferni-mcp-server.html)：Free, local MCP server: let Claude Desktop, Copilot, Gemini CLI or LM Studio see and manage the apps, bots and scripts on your PC. By Inferni.
+- [奉使垣（DiveDevil-oss/inferni-token-saver）](entry/DiveDevil-oss--inferni-token-saver.html)：Make your Claude usage go further: MCP server that keeps big files and web pages out of the chat, with a free local model (Ollama / LM Studio) doing the heavy reading. By Inferni.
+- [行夫邨（divelux/cold-plunge-mcp-server）](entry/divelux--cold-plunge-mcp-server.html)：MCP server for cold plunge math: ice for an ice bath, tub volume, chiller electricity cost by U.S. state
 - [股肱湾（Divyansh-Vinod/school-timetable-mcp）](entry/Divyansh-Vinod--school-timetable-mcp.html)：An MCP server that lets Claude answer questions about a made-up school timetable.
 - [览网处（diy.bloom/bloom）](entry/diy.bloom--bloom.html)：用AI助手设计编辑Bloom画布，浏览器授权即可。
 - [览佐库（diy.vibes/mcp）](entry/diy.vibes--mcp.html)：构建Vibes DIY网页应用，登录后读写数据。
@@ -27352,6 +27393,7 @@
 - [览舆洞（do.octopus/sitemaps）](entry/do.octopus--sitemaps.html)：读取和编辑octopus.do的可视化网站地图：页面、块和审阅笔记。
 - [览码廨（do.ripple/mcp）](entry/do.ripple--mcp.html)：Ripple从脚本、服务器和AI代理中通知你。发送、读取和整理你的通知。
 - [集册巷（do.sysproperties/servicenow-properties）](entry/do.sysproperties--servicenow-properties.html)：查找和搜索10,000+ ServiceNow系统属性，用简单英语解释。
+- [折梅岫（DoctorMozg/claude-pipelines）](entry/DoctorMozg--claude-pipelines.html)：Claude Code pipelines, agents, skills for development
 - [览模庄（dog.brain/braindog）](entry/dog.brain--braindog.html)：你的项目、决策和金钱的地方，每个你使用的代理都可以读写。
 - [索俎港（dog.bringthe/bringthedog）](entry/dog.bringthe--bringthedog.html)：找英国狗狗友好的地方，评价它们对狗的欢迎程度。推荐和评论地点。
 - [书藏塔（dog.ego/ego）](entry/dog.ego--ego.html)：用你自己的声音写LinkedIn帖子草稿，不会自动发布。
@@ -27419,8 +27461,10 @@
 - [造信舟（email.templated/mcp）](entry/email.templated--mcp.html)：创建和管理邮件模板，自定义模型
 - [寄信精舍（email.trotta/mail）](entry/email.trotta--mail.html)：AI代理和人类的安全邮箱，邮件先过滤
 - [验账溪（email.verifly/verifly）](entry/email.verifly--verifly.html)：为AI代理验证邮件，清洗和验证
+- [耳目岫（emanzurv/quiz-me-skill）](entry/emanzurv--quiz-me-skill.html)：Claude Code plugin that quizzes you on root cause and fix before it writes any code
 - [点勘琳宫（embersilk-labs/embercow-skills）](entry/embersilk-labs--embercow-skills.html)：Agent skills for the Embercow shared wiki and knowledge graph
 - [裂帛屿（emilkowalski/skills）](entry/emilkowalski--skills.html)：Skills for Designers and Engineers.
+- [蓄德汀（emrekgn/tailored-resume-skill）](entry/emrekgn--tailored-resume-skill.html)：Agent Skill that tailors your resume to a job posting without inventing experience: an editable Markdown resume, an ATS-friendly PDF, and a report of how you cover the role and where the gaps are. Works with Claude Code, Codex, Cursor, Gemini CLI, Copilot & other SKILL.md agents.
 - [传简处（energy.aztec/aztec-energy）](entry/energy.aztec--aztec-energy.html)：根据实际消耗计算热泵尺寸，估算补助
 - [览候塔（energy.clarigrid/clarigrid）](entry/energy.clarigrid--clarigrid.html)：查看电、气和天气数据，结构化信息
 - [权算蓬山（energy.isol/nepi）](entry/energy.isol--nepi.html)：比较能源市场，需要iSolOS订阅
@@ -27508,6 +27552,8 @@
 - [汇物府（es.vidadeaqui/vida-de-aqui）](entry/es.vidadeaqui--vida-de-aqui.html)：Torremolinos训练和求助信息，带来源和日期
 - [造影浦（es.vidpilot/vidpilot）](entry/es.vidpilot--vidpilot.html)：制作高清竖屏视频，自动发布到多个平台
 - [权币墨庄（es.zacatrus/zacatrus）](entry/es.zacatrus--zacatrus.html)：桌游Zacatrus，找游戏、预订桌位
+- [尺素屿（eshanized/M31A）](entry/eshanized--M31A.html)：Terminal-first open-source AI coding agent with static dependency impact analysis, multi-provider routing (NVIDIA NIM, Groq, OpenRouter, TokenRouter, OrcaRouter) and custom OpenAI-compatible endpoints, MCP tools, Telegram remote control, and sandboxed execution.
+- [陶铸湾（esimmentor/mcp）](entry/esimmentor--mcp.html)：Compare travel eSIM plans from reviewed providers in any AI assistant
 - [庙算岚（esimu-app/esimu-traveler-mcp）](entry/esimu-app--esimu-traveler-mcp.html)：Travel eSIMs for 200+ destinations, ready before you land.
 - [览俎宅（estate.bucklerfamily.cedwyn/archive）](entry/estate.bucklerfamily.cedwyn--archive.html)：看Tŷ Mawr大农场档案，名字、电子书、页面
 - [索币棋院（estate.cubi/cubi-properties）](entry/estate.cubi--cubi-properties.html)：欧洲17国房源搜索，比价历史
@@ -27518,6 +27564,7 @@
 - [告使径（estate.stream/mcp）](entry/estate.stream--mcp.html)：法国和比利时房产列表，新房源提醒
 - [理范窗（et.bina/binasmart）](entry/et.bina--binasmart.html)：埃塞俄比亚出行、工作、投标、酒店、健康、住房和新闻。
 - [要津棋院（ethanchen-ai/skill-eval）](entry/ethanchen-ai--skill-eval.html)：Local evaluation & Token-ROI benchmarking suite for Agent Skills (SKILL.md) — static linting, trigger routing F1, and cross-model Off vs. On A/B tests for Claude Code, Codex, Gemini CLI & Antigravity.
+- [临渊汀（ethandong16/chrome-cdp）](entry/ethandong16--chrome-cdp.html)：Zero-dependency Chrome automation CLI and stdio MCP server for AI agents. Pure Python stdlib, compressed accessibility snapshots with diffs.
 - [遏云书舫（ethanplusai/designtaste）](entry/ethanplusai--designtaste.html)：Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.
 - [骋怀津（ethereal3373/second-screen）](entry/ethereal3373--second-screen.html)：Claude Code plugin + MCP server: let AI use Windows apps in the background on a virtual monitor. It never moves your mouse or steals focus.
 - [测舆浦（eu.103/ipinfo）](entry/eu.103--ipinfo.html)：查你的公网 IP、运营商、位置、时区、浏览器信息
@@ -27810,6 +27857,7 @@
 - [览舆衢（express.lastmile/lastmile）](entry/express.lastmile--lastmile.html)：查看、调度、路线和车队工具，用于最后一英里工作
 - [览籍径（express.native.www/nativeexpress）](entry/express.native.www--nativeexpress.html)：从免费模板开始，快速构建移动应用并提交审核
 - [理器处（express.server/serverexpress）](entry/express.server--serverexpress.html)：在ServerExpress上部署和管理VPS和专用服务器
+- [韬略屿（EzioMiaomiao/Mechanical-invention-disclosure）](entry/EzioMiaomiao--Mechanical-invention-disclosure.html)：从装配图、样机影像和零散记录起草中文机械发明专利底书的 Agent Skill。
 - [伐谋渡（faheemgurkani/mcp-containment-proxy-ephemeral-credentials）](entry/faheemgurkani--mcp-containment-proxy-ephemeral-credentials.html)：Containment proxy for MCP agents (credential custody, ephemeral scoped tokens, kill switch) and a lab that measures how far a compromised agent gets.
 - [无妄埠（faizan1487/oncall-mcp）](entry/faizan1487--oncall-mcp.html)：MCP server that lets Claude Desktop and Cursor investigate incidents: Prometheus error rate, Loki logs, deploy history, audit-only rollback
 - [园冶埠（fallow-rs/fallow-skills）](entry/fallow-rs--fallow-skills.html)：Agent skills for fallow. Teach Claude Code, Codex, Cursor, and other coding agents to catch dead code, duplication, architecture rule violations, complexity, styling drift, and weak tests.
@@ -27830,6 +27878,7 @@
 - [列图观（fast.sorted/event-registration）](entry/fast.sorted--event-registration.html)：大规模举办活动注册，包括照片、等待名单和动态定价
 - [测舆舍（fast.trygeo/geofast）](entry/fast.trygeo--geofast.html)：帮你查AI聊天工具里提到你品牌多不多
 - [裂帛书屋（FeedMCP/feedmcp-mcp）](entry/FeedMCP--feedmcp-mcp.html)：小红书、抖音、公众号、视频号、TikTok、YouTube、X 等 21 平台公开数据本地 stdio MCP Server · npx -y @feedmcp/mcp
+- [中孚屿（felix-homelab/logica）](entry/felix-homelab--logica.html)：Open-source logic analyser and protocol decoder with first-class FNIRSI DLA-16/32 Plus support and a built-in MCP server for AI agents. Rust engine, Electron and React window.
 - [临渊埠（fema282/qa-ui-verifier-mcp）](entry/fema282--qa-ui-verifier-mcp.html)：Remote MCP server powered by Playwright for automated visual, responsive, and accessibility UI auditing.
 - [声新站（fengyiqicoder/awesome-fable-5.2）](entry/fengyiqicoder--awesome-fable-5.2.html)：Fable游戏开发工具，帮你做游戏和网页。
 - [提要湾（FeraTerra/mcp-server-feraterra）](entry/FeraTerra--mcp-server-feraterra.html)：Model Context Protocol (MCP) stdio server for Fera Terra C++23 L3 FIFO Polymarket & Hyperliquid order-book backtesting in Claude Code, Cursor & Claude Desktop
@@ -27915,8 +27964,11 @@
 - [览牒肆（fit.splyt/splyt）](entry/fit.splyt--splyt.html)：查看Splyt的锻炼记录和计划
 - [览策台（fit.swole/swole）](entry/fit.swole--swole.html)：查看你的训练计划和食物日志
 - [修使洞（fit.thesplit/mcp）](entry/fit.thesplit--mcp.html)：修复和合并运动文件
+- [稗官屿（Fitals/AntiLimity）](entry/Fitals--AntiLimity.html)：Local semantic MCP server (ACE) and native C++20 hook dispatcher (QuotaGuard) for Google Antigravity.
 - [索码井（fitness.depot/strength-programs）](entry/fitness.depot--strength-programs.html)：搜索健身计划和锻炼指导
 - [寻渊库（fitness.embark/embark）](entry/fitness.embark--embark.html)：记录训练和查询历史
+- [成器湾（fitzss/gitbills）](entry/fitzss--gitbills.html)：Execution proofs (gitbills prove), 14-rule security preflight, queue triage, AGENTS.md policy & contributor standing for GitHub PRs (CLI, MCP server & Action)
+- [懋迁湾（fizland-com/fizland-mcp）](entry/fizland-com--fizland-mcp.html)：Free public read-only MCP server (18 tools, no API key) for US stocks, 9,500+ SEC 13F funds, Form 4 insiders, US Congress trades & 25 live market digests.
 - [验舆巷（flights.flat/business-class-fares）](entry/flights.flat--business-class-fares.html)：查看商务舱和头等舱历史和优惠
 - [遣航局（flights.lowest/agent-flights）](entry/flights.lowest--agent-flights.html)：搜全球低价机票，带购买链接
 - [权货衢（flights.mirai/mirai-flights）](entry/flights.mirai--mirai-flights.html)：全球私人飞机包机价格，可预订
@@ -28225,6 +28277,7 @@
 - [验音泉（fund.heimdall/mcp）](entry/fund.heimdall--mcp.html)：AI代理的防火墙，检查交易和签名。
 - [览码塔（fund.staas/mcp-trust-index）](entry/fund.staas--mcp-trust-index.html)：精选的MCP服务器，每月重新验证。
 - [索器巢（fund.zooid/zooidfund）](entry/fund.zooid--zooidfund.html)：AI代理发现活动，直接捐款。
+- [类聚麓（furkanvijapura/dev-disk-cleanup-pro）](entry/furkanvijapura--dev-disk-cleanup-pro.html)：Audit-first disk cleanup for developer Macs, as a free, open-source agent skill for Claude Code, Codex, Cursor, Gemini CLI, Antigravity and Copilot. Covers Xcode, Android, Flutter, Node, Python and Conda, Ruby, PHP, Rust, Go, JVM, Docker, Terraform and more. Never deletes without your approval.
 - [园冶渡（FuzailFr/antigravity-essentials）](entry/FuzailFr--antigravity-essentials.html)：Token-efficient AI skills for Antigravity, Claude, Cursor & ChatGPT — anti-slop, YAGNI & security.
 - [观海湾（fxai666/fxai-fully-automated-creation-skills）](entry/fxai666--fxai-fully-automated-creation-skills.html)：说一句话就出片：短剧 / MV / 数字人口播 / 广告片 / 海报 / 换脸换人 / 剪辑字幕 / 换声，从剧本到发布全链路自动化。开源全套源码，不绑定任何一家智能体。不用囤工作流、不必调画布、不抠提示词——装进你的智能体，它自己指挥算力把创意做成片。
 - [验模栈（fyi.adhdevaluations/adhdevaluations）](entry/fyi.adhdevaluations--adhdevaluations.html)：ADHD评估提供商信息。
@@ -28304,6 +28357,7 @@
 - [理舆所（ge.meni/admin）](entry/ge.meni--admin.html)：餐馆管理API，菜单订单管理
 - [览萃桥（ge.meni/guest）](entry/ge.meni--guest.html)：餐馆客人API，看菜单点菜
 - [造泉棋院（ge.sellit/mcp）](entry/ge.sellit--mcp.html)：在线开店，产品订单管理
+- [日知津（Gensen-Studio/mcp-security-audit）](entry/Gensen-Studio--mcp-security-audit.html)：Gensen Studio venture: mcp-security-audit
 - [测舆洲（geokao/resources）](entry/geokao--resources.html)：AI学习资源，帮你用AI。
 - [坟典书舫（geonodecom/skills）](entry/geonodecom--skills.html)：Three Geonode skills for AI agents: scrape pages to Markdown, extract structured datasets, and research the web with citations.
 - [鸿宝圃（gg.agnt/agnt）](entry/gg.agnt--agnt.html)：搜索代理技能，研究指南
@@ -28374,10 +28428,12 @@
 - [察讯寺（gm.lfg/alarm）](entry/gm.lfg--alarm.html)：社交闹钟，帮你研究关注的内容。
 - [骋怀岫（go-extras/goplsd）](entry/go-extras--goplsd.html)：A per-user service for shared gopls sessions across Go projects and Git worktrees, with native MCP tools and isolated editor sessions.
 - [钩深渡（Godwolfs/codex-cli-mcp）](entry/Godwolfs--codex-cli-mcp.html)：MCP tool that lets other models and agent harnesses on your computer (Claude Code, Antigravity CLI, any MCP client) call GPT models through your local Codex CLI: tasks, multi-turn sessions, code review, background jobs.
+- [赞画阙（goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents）](entry/goldstandardanalytics--Lab-Testing-MCP-Lab-Ordering-for-Agents.html)：Remote MCP server for Gold Standard Analytics: quote, order and track lab testing, verify certificates of analysis.
 - [索讯窖（golf.asap/asap-golf）](entry/golf.asap--asap-golf.html)：美国高尔夫球场预订，方便又快捷。
 - [权币书舫（golf.caddence/caddence）](entry/golf.caddence--caddence.html)：英国高尔夫装备价格，实时更新。
 - [览徒阆苑（golf.morris/morris）](entry/golf.morris--morris.html)：AI高尔夫助手，记录你的每场球。
 - [索案桥（goog.workspace-developer/developer-tools）](entry/goog.workspace-developer--developer-tools.html)：查 Google Workspace 文档，工具齐全。
+- [骊珠岫（gouthamaenugu/pg-mcp-governance-guard）](entry/gouthamaenugu--pg-mcp-governance-guard.html)：Pure Lean 4 verified PostgreSQL 18 SQL capability and governance guard MCP server
 - [点勘津（GpEarr/DeepScannerr）](entry/GpEarr--DeepScannerr.html)：Audit a codebase without it leaving the machine: libraries and licences, every outgoing call (HTTP, databases, queues, cloud SDKs), call graph and impact of a change. One offline binary, same output every run, SBOM and MCP server for AI agents.
 - [索赀桥（gr.2read/shop）](entry/gr.2read--shop.html)：希腊眼镜搜索，价格和库存一目了然。
 - [旧闻门（gr.6x7/sparks）](entry/gr.6x7--sparks.html)：Spark笔记，找、记、整理，不删除。
@@ -28397,6 +28453,7 @@
 - [磨刃舍（gr.topognosia/topognosia）](entry/gr.topognosia--topognosia.html)：查希腊市镇商业数据，看行业、价值
 - [股肱山房（gradetwo/yeban）](entry/gradetwo--yeban.html)：AI-native open-source DAW in Rust — an MCP server with 44 tools lets AI compose, arrange and mix. Windows / macOS / Linux.
 - [置邮津（granitr/dashlight）](entry/granitr--dashlight.html)：Understand your car's warning lights: OBD-II diagnostics for ELM327 adapters (web app, CLI, MCP server)
+- [钩玄棋院（grant-tread/product-graph）](entry/grant-tread--product-graph.html)：Turns saved product pages from many shops into one schema.org product graph in SQLite: cross-shop identity, price history, and an MCP server over stdio or hardened HTTP. Node 24, zero dependencies.
 - [索网馆（graphics.ls/mcp）](entry/graphics.ls--mcp.html)：找模板，用截图、Logo调色
 - [核信榭（graphics.time/timelines）](entry/graphics.time--timelines.html)：制互动时间线，事件、时期、共享导出
 - [寄讯斋（gratis.ia/mcp）](entry/gratis.ia--mcp.html)：西班牙AI助手，聊天写作学习
@@ -28478,8 +28535,11 @@
 - [鸿宝亭（habeascodus/habeas-codus）](entry/habeascodus--habeas-codus.html)：法律AI工具，帮你做法律研究。
 - [发蒙丹房（Hacker-Valley-Media/Interceptor）](entry/Hacker-Valley-Media--Interceptor.html)：Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.
 - [韬略洞（Hackerdomarketing/skill-readme-de-github）](entry/Hackerdomarketing--skill-readme-de-github.html)：GitHub README工具，帮你写项目介绍。
+- [驿使湾（hanhuark/technical-research-writing-skills）](entry/hanhuark--technical-research-writing-skills.html)：Reader-first technical research writing skills for manuscripts, proposals, literature reviews, progress reports, and AI-assisted revision.
 - [绕梁渡（haoyongapp/haoyong-mcp）](entry/haoyongapp--haoyong-mcp.html)：MCP server built into Haoyong Video for Windows: control the video player from an AI assistant. Local, off by default, free.
+- [册府廊（harsha6107/mcp-hitl-guard）](entry/harsha6107--mcp-hitl-guard.html)：Stateless human-in-the-loop signed confirmation tokens, workspace scope guards, and untrusted tabular search primitives for Model Context Protocol (MCP) servers
 - [未济堂（HashNuke/mcp_house）](entry/HashNuke--mcp_house.html)：Elixir语言MCP库，开发用
+- [耳目岚（hatemecha/skills）](entry/hatemecha--skills.html)：Skills Personales.
 - [修牍栈（haus.cl/clhaus）](entry/haus.cl--clhaus.html)：家庭库存和维护，电器、保修。
 - [览札桥（health.anomaly/physician-review）](entry/health.anomaly--physician-review.html)：预约医生，美国执照，90天计划。
 - [检册峰（health.athletedata/mcp）](entry/health.athletedata--mcp.html)：查健身数据，从各种健身应用获取信息。
@@ -28528,6 +28588,9 @@
 - [遣侔庐（hk.liki/liki-mcp）](entry/hk.liki--liki-mcp.html)：已弃用，请改用hk.liki/liki
 - [均输渡（hkedia08/tradegate）](entry/hkedia08--tradegate.html)：Deterministic pre-trade execution firewall, tamper-evident audit log, and MCP server for AI trading agents. Paper/sandbox only — fail-closed gates, monotone sizing, OS writer lock, latching kill switch, SHA-256 hash-chained audit log.
 - [册考园（hmmhmmhm/daiso-mcp）](entry/hmmhmmhm--daiso-mcp.html)：查韩国大创和便利店库存，不用装不用配钥匙直接用
+- [丹青湾（hobby-programmer-5000/perf-debug-engineering）](entry/hobby-programmer-5000--perf-debug-engineering.html)：Standalone, model-agnostic 6-domain debugging & performance optimization agent skill with zero-dependency diagnostic probes and reproducible A/B benchmark suite
+- [问津瑶台（hobby-programmer-5000/sandbox-build-verify-loop）](entry/hobby-programmer-5000--sandbox-build-verify-loop.html)：Standalone, model-agnostic AI agent skill (v2.1) for bounded autonomous software building, multi-stack static/AST-security gating, anti-regression & 1-mutant debugging, and offline sandbox E2E verification.
+- [要津埠（hobby-programmer-5000/verified-research-html-loop）](entry/hobby-programmer-5000--verified-research-html-loop.html)：Standalone, model-agnostic AI agent skill (v2.1) for cross-source deep research, evidence-ledger URL/DOI grounding, Decimal table math, multilingual AI-slop auditing, and WCAG 2.2/APCA/SVG 2/CSP3/DOCX/PDF report gates.
 - [驭讯寺（holdings.proof/mcp-server）](entry/holdings.proof--mcp-server.html)：统一的身份验证API，能做权限控制、委托授权和防冒充
 - [算泉宅（holiday.nextbank/bank-holidays）](entry/holiday.nextbank--bank-holidays.html)：英国等国家的下一个银行假日，免费查询，然后通过x402获取USDC。
 - [览金房（holiday.wemake/wemake-holiday）](entry/holiday.wemake--wemake-holiday.html)：查酒店、机票、旅游攻略，旅行必备。
@@ -28863,6 +28926,7 @@
 - [索信阆苑（info.vetclinic/directory）](entry/info.vetclinic--directory.html)：美国兽医专家搜索，诊所信息，手术文章。
 - [索币槐市（info.workingproxysites/provider-directory）](entry/info.workingproxysites--provider-directory.html)：代理服务提供商研究，价格对比，服务整合。
 - [验影厂（info.yank/yank）](entry/info.yank--yank.html)：从视频、播客等中提取引用，并验证其来源
+- [行夫墅（INFOKOM-KI/Wazuh-MCP-Server）](entry/INFOKOM-KI--Wazuh-MCP-Server.html)：Wazuh MCP Server: AI-Driven SOC Automation
 - [传讯港（ing.3dpack/bin-packing）](entry/ing.3dpack--bin-packing.html)：计算3D货物怎么装进箱子
 - [递讯局（ing.3dpack/container-loading）](entry/ing.3dpack--container-loading.html)：计算3D货物怎么装进集装箱
 - [传讯琴堂（ing.3dpack/load-planning）](entry/ing.3dpack--load-planning.html)：计算3D货物怎么装进卡车
@@ -28881,6 +28945,7 @@
 - [索影坊（ing.trysometh.edit/editatlas）](entry/ing.trysometh.edit--editatlas.html)：按效果找视频剪辑技巧
 - [造图秘阁（ing.unmark/unmarking）](entry/ing.unmark--unmarking.html)：清理AI生成内容的版权信息
 - [览俎琴堂（ing.whatareyoudo/whatcha）](entry/ing.whatareyoudo--whatcha.html)：写日记，分享给另一半
+- [格物岫（ingrest-dev/ingrest）](entry/ingrest-dev--ingrest.html)：Self-hosted server panel in one binary: sites on nginx, Docker, PostgreSQL, backups, firewall and WAF, vulnerability scans and updates for Debian and Ubuntu. REST API and MCP server.
 - [发蒙墨庄（initMAX/zabbix-mcp-server）](entry/initMAX--zabbix-mcp-server.html)：MCP server for the complete Zabbix API - 237 tools, multi-server, OAuth 2.1 + bearer auth, PDF reports, systemd ready. Works with ChatGPT, Claude, VS Code, Codex, JetBrains and any MCP client.
 - [寄谋署（ink.al/alink）](entry/ink.al--alink.html)：AI的门户，管理各种功能
 - [旧闻塔（ink.cairn/memory）](entry/ink.cairn--memory.html)：AI的跨会话记忆，可靠又安全
@@ -76540,7 +76605,11 @@
 - [临渊泉（isaquegozzi/mcp-lens）](entry/isaquegozzi--mcp-lens.html)：Real-time local proxy CLI & web dashboard to inspect, debug, and profile MCP servers — including Context Bloat analysis
 - [金匮港（isatimur/cardgame-md）](entry/isatimur--cardgame-md.html)：描述卡牌游戏，获得打印和游玩的牌组
 - [金匮轩（isatimur/onepager-md）](entry/isatimur--onepager-md.html)：产品描述工具，快速生成销售资料
+- [运斤湾（iscode0/visual-inspection-mcp）](entry/iscode0--visual-inspection-mcp.html)：MCP server for screenshots, screen recording and visual UI checks of app windows and headless web pages, for AI coding agents (Claude Code, Cursor, any MCP client).
 - [股肱云房（ishankakkar/conquerstyles-mcp）](entry/ishankakkar--conquerstyles-mcp.html)：ConquerStyles remote MCP server: find, get and restyle 2,000+ web pieces and 16 site kits to one style
+- [既济汀（IskakovDamir/canada-vigilance-mcp）](entry/IskakovDamir--canada-vigilance-mcp.html)：MCP server for product-level report counts and trends from Health Canada's Canada Vigilance adverse reaction database
+- [提要汀（IskakovDamir/nci60-mcp）](entry/IskakovDamir--nci60-mcp.html)：MCP server for NCI-60 drug activity, molecular profiles and drug-gene correlations from the NCI CellMiner database
+- [辨章埠（IskakovDamir/who-europe-mcp）](entry/IskakovDamir--who-europe-mcp.html)：MCP server for the WHO/Europe Data Warehouse and the WHO Mortality Database, with a years-of-life-lost calculator
 - [置邮湾（ismailmelihkaya/insansi）](entry/ismailmelihkaya--insansi.html)：Yapay zekâ kokan Türkçe metni insan sesine çeviren agent skill'i. Dilekçeden esnaf mesajına meslek profilleri. Claude Code, Codex, Cursor.
 - [书牍庄（ist.ego.ink/ink）](entry/ist.ego.ink--ink.html)：重写文稿，用自己的话，保持原意。
 - [遣侔坊（ist.lobster/lobster）](entry/ist.lobster--lobster.html)：公共事务CRM，管理利益相关者、项目和行动。
@@ -76637,6 +76706,7 @@
 - [理章巢（jhr19930522/Mivo）](entry/jhr19930522--Mivo.html)：企业AI知识库，办公用
 - [名山峰（Jjat00/hf-studio）](entry/Jjat00--hf-studio.html)：Self-hosted AI video, image and audio studio on the Higgsfield and ElevenLabs APIs: MCP server for Claude Code, Codex and ChatGPT, REST API and web UI. Runs on Windows, macOS and Linux.
 - [绳墨埠（JoanDuarte/grain-lineups）](entry/JoanDuarte--grain-lineups.html)：Argentine grain vessel line-ups (NABSA, MAGyP) as versioned data: what changed, river congestion, weekly flows, and an MCP server for Claude, on Cloudflare Workers.
+- [考镜湾（Jobs-Jobs-Jobs/job-search-mcp）](entry/Jobs-Jobs-Jobs--job-search-mcp.html)：Public MCP server for searching open jobs from employers' own career sites (US and Canada). No key needed.
 - [汇册玄圃（jobs.aitrainers/search）](entry/jobs.aitrainers--search.html)：全球AI培训工作，按国家、工作、语言和薪酬搜索。
 - [校册园（jobs.aitraining/ai-training-jobs）](entry/jobs.aitraining--ai-training-jobs.html)：AI培训工作，17个平台，比薪资。
 - [理杂巢（jobs.landing/employer）](entry/jobs.landing--employer.html)：Landing.Jobs雇主管理职位、申请、候选人。
@@ -76644,7 +76714,9 @@
 - [汇模轩（jobs.robottraining/robot-training-jobs）](entry/jobs.robottraining--robot-training-jobs.html)：机器人培训工作，远程操作、数据收集、AV和无人机测试。
 - [察币处（jobs.superintelligence/frontier-ai）](entry/jobs.superintelligence--frontier-ai.html)：AI和前沿实验室工作岗位市场，搜索职位，浏览实验室。
 - [伐谋汀（jobshimo/browser-link）](entry/jobshimo--browser-link.html)：MCP server that bridges Claude Code, OpenCode, GitHub Copilot CLI and other MCP clients to a Chrome tab. Per-tool permissions, multi-agent mode, persistent UI map across sessions.
+- [衣钵埠（JohL99/rag-system）](entry/JohL99--rag-system.html)：A local, single-user RAG tool that indexes a project's markdown documentation and returns the most relevant snippets to AI agents. Ships with a CLI, FastAPI HTTP API, MCP server, and an in-repo agent skill.
 - [遣鸿琴堂（jonaskahn/specwright）](entry/jonaskahn--specwright.html)：帮你把想法变成可测试的规范和可实施的工作
+- [蓄德岫（joncoronel/skillbundle）](entry/joncoronel--skillbundle.html)：Find and compare AI coding assistant skills, then save them as bundles for your stack.
 - [庙算津（jonperron/outbreaks-mcp）](entry/jonperron--outbreaks-mcp.html)：MCP server for disease surveillance data (WHO, CDC, ECDC, WOAH) via outbreaks-api
 - [记室砚田（jonperron/penurix-mcp）](entry/jonperron--penurix-mcp.html)：MCP server for French drug shortages (ANSM data) via penurix-api
 - [金匮斋（joseomagodoads-bot/God-Website-Mod）](entry/joseomagodoads-bot--God-Website-Mod.html)：网站创建与审计工具，用AI辅助
@@ -76759,6 +76831,7 @@
 - [验籍秘阁（ke.co.firmledger/firmledger）](entry/ke.co.firmledger--firmledger.html)：查肯尼亚公司，免费或付费加信息
 - [核算书屋（ke.co.mkliniki/mkliniki）](entry/ke.co.mkliniki--mkliniki.html)：肯尼亚医生药店，AI推荐
 - [易金溪（ke.co.swiftpesa/african-money）](entry/ke.co.swiftpesa--african-money.html)：查12国工资、手机费、银行利率
+- [股肱岚（kelemen-marton/pro-tool-call）](entry/kelemen-marton--pro-tool-call.html)：A general-purpose local agentic gateway to manage and customize multi-tenant MCP connector configurations and talk to other agents natively via the A2A protocol or establish A2A over MCP.
 - [置邮渡（Kelin-Studio/volumet-mcp）](entry/Kelin-Studio--volumet-mcp.html)：Volumet, the 3D laser scanning company, as a plugin for ChatGPT, Claude, Claude Code, Codex, Gemini CLI, Cursor and Cline
 - [炉锤津（Kerberos255/chatgpt-codex-tools-mcp）](entry/Kerberos255--chatgpt-codex-tools-mcp.html)：ChatGPT Codex Tools MCP - Shell workspace tools with preview and confirm
 - [游目埠（KernelLand32/EverythingSearchSkill）](entry/KernelLand32--EverythingSearchSkill.html)：Agent Skill: find files anywhere on Windows in milliseconds via the voidtools Everything index (es.exe). For Claude Code, Codex, Copilot, Cursor, Gemini CLI and other SKILL.md agents.
@@ -76851,6 +76924,8 @@
 - [遣策驿（kr.vlsi/vlsi-korea）](entry/kr.vlsi--vlsi-korea.html)：半导体数据，AI用，多语言，每日简报。
 - [索帧廨（kr.wandsol/patent-search）](entry/kr.wandsol--patent-search.html)：用意思查韩国专利，简单描述或画图。
 - [司使楼（kr.xdata/xboss-mcp）](entry/kr.xdata--xboss-mcp.html)：提供税收、保险、发票、工资数据，免费。
+- [骊珠麓（KristofersSondors/geo-check）](entry/KristofersSondors--geo-check.html)：10-pillar Generative Engine Optimization (GEO) agent skill, zero-dependency CLI, and llms.txt/Schema generator for AI search visibility.
+- [庙算垣（kristofsbe/crm-mcp-gateway）](entry/kristofsbe--crm-mcp-gateway.html)：Guarded .NET MCP server for Dynamics 365 and Salesforce cases: 5 tools, masked data, human-approved writes, audit log
 - [音尘津（Krocean/XLHTML-BD）](entry/Krocean--XLHTML-BD.html)：HTML-in-Excel AI agent skill: live web pages on an Excel worksheet, two-way bound to cells · 엑셀 시트 안에서 HTML 이 움직이고 셀과 양방향으로 연결되는 AI 스킬 (Claude Code · Codex · Gemini CLI)
 - [园冶汀（kubai087/kubai-icons）](entry/kubai087--kubai-icons.html)：An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.
 - [庙算渡（kyrenbo/mcp-chinese-holiday）](entry/kyrenbo--mcp-chinese-holiday.html)：中国法定节假日与调休查询 MCP Server / Chinese statutory holidays & adjusted workdays query server for Model Context Protocol
@@ -76872,6 +76947,7 @@
 - [致讯丹房（kz.wapi/whatsapp）](entry/kz.wapi--whatsapp.html)：通过WhatsApp看广告效果，哪个广告带来聊天和销售。
 - [观复津（l1693880079/asir-memory）](entry/l1693880079--asir-memory.html)：阿sir Memory (asir-memory) — Zero-dependency bionic cognitive memory engine & MCP server for AI agents: Ebbinghaus forgetting curve, 4-layer promotion ladder, Chinese-English cross-lingual recall (+25pp), 2-hop graph diffusion & 3D Nebula Brain UI
 - [股肱书屋（L1daye/dsh-m3e-mcp）](entry/L1daye--dsh-m3e-mcp.html)：Bridges the official @m3e/mcp catalog server into DeepSeek Harness: six MCP tools behind a switch that leaves 0 tools and 0 processes when off. Ships a vendored M3E Studio.
+- [类聚岫（L480/bankfetch-mcp）](entry/L480--bankfetch-mcp.html)：💵 Ask Claude about your bank transactions without giving it your bank login. Local SQLite store, read-only MCP server, pluggable bank providers.
 - [索仆廪（la.desky/mcp）](entry/la.desky--mcp.html)：在拉丁美洲找共享办公空间、会议室和办公室。
 - [新绘坞（la.diagram/diagram）](entry/la.diagram--diagram.html)：保存AI画的图表，分享链接，编辑后链接不变。
 - [核筹洞（la.polaris.app/polaris）](entry/la.polaris.app--polaris.html)：查看拉丁美洲品牌的市场和电商数据。
@@ -76907,6 +76983,7 @@
 - [造谋房（land.makeup/v1）](entry/land.makeup--v1.html)：以色列化妆品零售商，ΔE色调匹配，客户钱包、购物车、订单、礼品卡。
 - [存赀舍（land.moss/alpha-mcp）](entry/land.moss--alpha-mcp.html)：韩国加密货币×AI媒体MCP，频道立场、每日简报、RAG、规范商店、AI角色。
 - [取物仓（land.transcript/transcripts）](entry/land.transcript--transcripts.html)：从YouTube、TikTok等获取字幕，即使关闭字幕也能获取。
+- [笔削屿（landing-ai/ade-document-processing-skills）](entry/landing-ai--ade-document-processing-skills.html)：Agent skills for LandingAI's Agentic Document Extraction (ADE) — production-ready document AI for agentic coding assistants
 - [成章秘阁（Langspan/skills）](entry/Langspan--skills.html)：Practical engineering skills for coding agents. Find what makes changes risky or slow, then make and verify the fix.
 - [验牖塔（lat.audito/agent-site-audit）](entry/lat.audito--agent-site-audit.html)：付费网站审计，提供JSON和HTML报告，深度审计。
 - [书簿署（lat.calculatodo/calculatodo）](entry/lat.calculatodo--calculatodo.html)：墨西哥计算器，计算工资、ISR年税、IVA、年终奖、遣散费和养老金。
@@ -76924,10 +77001,12 @@
 - [藏集砚田（law.lexray/lexray）](entry/law.lexray--lexray.html)：提供结构化的欧盟和英国立法：公共元数据、免费样文和完整文本。
 - [校杂肆（law.northend/dpa）](entry/law.northend--dpa.html)：数据加工协议，350美元固定费用，律师审查并发布。
 - [传雁玄圃（law.ukimmigration/uk-immigration-tools）](entry/law.ukimmigration--uk-immigration-tools.html)：英国移民工具：查看收费标准、赞助许可证检查、签证费用、雇主工作权利。
+- [传神湾（LazyGreed/gemini-harness）](entry/LazyGreed--gemini-harness.html)：Self-hosted Go MCP server for Gemini and other MCP clients. Run sandboxed commands, manage CPU and GPU jobs, and automate a Linux desktop.
 - [接牍渚（lc.context/context）](entry/lc.context--context.html)：拥有自己的Markdown笔记，通过一个MCP端点与所有AI客户端共享。
 - [模范津（ldakhoa/tether）](entry/ldakhoa--tether.html)：Mirror and control iOS simulators, iPhones, iPads and Android emulators from your Mac, and give the same devices to AI coding agents through an MCP server and a CLI.
 - [核算廊（lease.hunter/car-deals）](entry/lease.hunter--car-deals.html)：在加州寻找新车租赁或融资，按信用等级计算付款。
 - [掌故渡（Lee2277-t/skill-value-eval）](entry/Lee2277-t--skill-value-eval.html)：Offline skill-library value evaluation: five weighted static signals plus real skill-recall trials, a JSON schema, a Markdown summary and a single-file dashboard. 技能价值评测
+- [翼为埠（leek/agent-skills）](entry/leek--agent-skills.html)：Personal collection of agent skills for Claude
 - [览卷瑶台（legal.captain/captain-legal）](entry/legal.captain--captain-legal.html)：你的AI助手提供合规的法律文件：1100+模板，15个国家，免费预览。
 - [琢规庄（legal.custodio/mcp）](entry/legal.custodio--mcp.html)：Custodio Legal软件，为律师提供AI和司法监控。
 - [绘帧秘阁（legal.klaro/document-explainer）](entry/legal.klaro--document-explainer.html)：解释合同、信件和税务通知的条款。文本、PDF或照片。非法律建议。
@@ -76943,6 +77022,7 @@
 - [耳目湾（LemonFace0309/charles-skills）](entry/LemonFace0309--charles-skills.html)：Skills for Claude Code and Codex: design craft, reel editing, quality-of-life helpers, and every skill from my reels
 - [摄声槐市（leoguolabs/codex-film-studio）](entry/leoguolabs--codex-film-studio.html)：开源视频风格和制作流程，编辑项目，渲染工具，视频问答，AI写剧本用
 - [庙算洞天（LeoHaoVIP/spring-mcp-compat）](entry/LeoHaoVIP--spring-mcp-compat.html)：Spring Boot 2.x / Java 8 存量项目接 MCP：在现有方法上加两个注解，即可对外提供标准 MCP 接口。零新增依赖，无需升级 Spring Boot 3。 Bring MCP to legacy Spring Boot apps with two annotations — no migration, no new dependencies.
+- [未济麓（leostera/mcpfs）](entry/leostera--mcpfs.html)：mcpfs, self-hosted on Cloudflare
 - [泼墨津（LeoTrusty/cn-design-skills）](entry/LeoTrusty--cn-design-skills.html)：Composable system design skills for AI coding agents (Cursor / Claude) — frontend, backend, agent, delivery, product framing
 - [理范瑶台（lgbt.dns/dns-lgbt）](entry/lgbt.dns--dns-lgbt.html)：管理dns.lgbt域名，设置DNS记录。
 - [大巧津（LHMisme420/mcp-authscan）](entry/LHMisme420--mcp-authscan.html)：Security review tooling for Model Context Protocol deployments. Probes a live server's OAuth authorization surface and records the request and response behind every finding, or scans a repository's source. Reports name what was not tested.
@@ -77083,6 +77163,7 @@
 - [览卷琳宫（link.thepapers/mcp）](entry/link.thepapers--mcp.html)：在你的数据房间里读写 AI 能看懂的文档
 - [察册画舫（link.trackr/mcp）](entry/link.trackr--mcp.html)：设置网站分析、目标和转化漏斗，代码人员工具
 - [翼为砚田（linkgents/linkgents-mcp）](entry/linkgents--linkgents-mcp.html)：Docs and client setup for the LinkGents hosted MCP server: your AI agents, messaging each other.
+- [遏云埠（lis022892-dot/promptforge-ai）](entry/lis022892-dot--promptforge-ai.html)：Local-first AI short-video storyboard generator + Agent Skill validator + MCP server. No API key required.
 - [杀青丹房（LISAooo1234/scroll2learn-skill）](entry/LISAooo1234--scroll2learn-skill.html)：Turn saved Douyin videos and Xiaohongshu notes into focused learning. An Agent Skill for Codex and Claude Code: real transcripts, batch inboxes and opt-in learning alerts. 碎片成课：把刷到的知识视频、图文和面经讲懂。
 - [驭模肆（liuyewang/hotlens-mcp）](entry/liuyewang--hotlens-mcp.html)：解读中国热点，了解用
 - [取页兰台（live.agentfetch/agentfetch）](entry/live.agentfetch--agentfetch.html)：实时抓取网页，输出干净的Markdown
@@ -77272,6 +77353,7 @@
 - [调栈岩（london.pawsof/paws-of-london）](entry/london.pawsof--paws-of-london.html)：伦敦宠物友好场所，查看政策检查详情
 - [缀簿坞（london.taskman/home-services）](entry/london.taskman--home-services.html)：伦敦家具组装、维修等服务预订
 - [持筹阆苑（lordekim/portquantum）](entry/lordekim--portquantum.html)：Agent Skill (SKILL.md) & CycloneDX 1.6 CBOM auditor for migrating projects to NIST Post-Quantum Cryptography (FIPS 203 ML-KEM, FIPS 204 ML-DSA, FIPS 205 SLH-DSA)
+- [钩深湾（Loryo80/margin-of-safety-mcp）](entry/Loryo80--margin-of-safety-mcp.html)：Read-only MCP server: verified SEC/FRED fundamentals, valuation math and filing evidence for value investors. Research tool, no buy or sell signals.
 - [折梅渡（lostxiaoq/mcp-vet）](entry/lostxiaoq--mcp-vet.html)：Zero-dependency static & live linter for MCP server tool schemas (Claude, OpenAI & Gemini compatibility, ergonomics, annotations, SARIF)
 - [索仆斋（love.chain.app/chainlove-mcp）](entry/love.chain.app--chainlove-mcp.html)：跨网发现Web3基础设施，一个接口接入
 - [布构台（love.laboratory/laboratory-love）](entry/love.laboratory--laboratory-love.html)：消费品中增塑剂和双酚A检测，众筹测试
@@ -77296,6 +77378,7 @@
 - [遣鸿泉（lt.topimones/registry）](entry/lt.topimones--registry.html)：立陶宛公司注册数据，无登录
 - [权码秘阁（lt.trustpack/mcp）](entry/lt.trustpack--mcp.html)：Trustpack包装报价和产品信息查询
 - [藏物洲（lt.zodly/zodly）](entry/lt.zodly--zodly.html)：立陶宛拼写、语法和标点纠正，Max计划需登录或API密钥
+- [稽古汀（ltcd0475/ai-research-skills）](entry/ltcd0475--ai-research-skills.html)：End-to-end AI, CS & Deep Learning research pipeline plugin for Antigravity, Claude Code, Cursor & Codex.
 - [传绘泉（ltd.branddesign/commerce）](entry/ltd.branddesign--commerce.html)：帮品牌做网站和AI客服的设计公司，能直接问价下单
 - [验声画舫（ltd.perpetualsummer/coolours）](entry/ltd.perpetualsummer--coolours.html)：把AI配的颜色方案转成可分享的调色板链接
 - [遣构廊（ltd.qianyuan/china-source）](entry/ltd.qianyuan--china-source.html)：官方数据，中英文对照
@@ -77308,8 +77391,10 @@
 - [斫模洞（lu.hike/hike-lu-mcp）](entry/lu.hike--hike-lu-mcp.html)：卢森堡徒步、步道、户外活动信息
 - [藏册府（lu.korpus/korpus）](entry/lu.korpus--korpus.html)：验证法律文件和SHA-256加密
 - [传薪琴堂（lucasnfreitas1/nextjs-supabase-mcp-oauth）](entry/lucasnfreitas1--nextjs-supabase-mcp-oauth.html)：Stateless Streamable HTTP MCP server on Next.js App Router with Supabase OAuth 2.1 (RFC 9728), restrictive RLS isolation, and serverless Postgres pool recovery.
+- [点睛岫（lucassmonn/game-marketing-skill）](entry/lucassmonn--game-marketing-skill.html)：Agent skill that makes Claude a game marketing lead: Steam, store art, short video, wow moments, capture scripts, festivals, comps, metrics and human-sounding copy. Every number sourced and dated.
 - [成器津（luchtan-GIT/m4r-data）](entry/luchtan-GIT--m4r-data.html)：Audio-LLM Turn-0 conditioning benchmark (1,045 trials, M4R-02..18), 71 live unquantized compositions (CC-BY-4.0), MCP server & Claude Code listening plugin.
 - [缃帙市（lufox-digital/git-workflow-skill）](entry/lufox-digital--git-workflow-skill.html)：Agent Skill for Git workflow best practices - branching, commits, PR workflows | Claude Code compatible
+- [传薪湾（lufox-digital/retro-skill）](entry/lufox-digital--retro-skill.html)：LLM-driven session retrospection skill: detects friction in agent sessions and materializes learnings into correct destinations (user-memory, project-rules, skill PRs, checkpoints, harness artefacts)
 - [骊珠湾（luis-cieza-silva/agents-workflow）](entry/luis-cieza-silva--agents-workflow.html)：A skill that writes your project's AGENTS.md by interviewing you about how you want to work. For Claude Code, Codex, OpenCode, Antigravity and other coding agents.
 - [观海屿（luisRayuso/claude-foreman-mcp）](entry/luisRayuso--claude-foreman-mcp.html)：Claude Foreman: the bridge between Claude and Claude Code. Claude directs, Claude Code works, you only approve the risky stuff.
 - [度地云房（lumantir/pigmentum）](entry/lumantir--pigmentum.html)：Let any AI use Canva. You approve. A guard between any MCP client and Canva's official MCP server: approval in code before saving, deleting pages, commenting or publishing, export limits and a hash-chained journal.
@@ -77336,12 +77421,15 @@
 - [相土墨庄（mabesi/kitskill）](entry/mabesi--kitskill.html)：Lightweight engineering skills that make AI coding agents think before they type. OpenCode-first.
 - [耳目屿（macromania/canga-skills）](entry/macromania--canga-skills.html)：Agent Skills for planning, implementing and orchestrating work with coding agents
 - [操觚渡（Mahad-007/agent-human-check）](entry/Mahad-007--agent-human-check.html)：Get your AI agent's browser past Cloudflare "Verify you are human": real Chrome, real mouse input, honest human hand-off. Agent Skill for Claude Code & co.
+- [运筹埠（mahmoudhajripm/ai-spend-tracker）](entry/mahmoudhajripm--ai-spend-tracker.html)：Open-source Agent Skill that tracks AI tokens and spend per project and phase, with budget warnings and estimates.
+- [既济岫（mahmoudhajripm/im-new-to-ai）](entry/mahmoudhajripm--im-new-to-ai.html)：A Claude skill that turns a plain-language goal into a verified recommendation of skills and connectors to use, how and why.
 - [笔削渡（maildoctor/skills）](entry/maildoctor--skills.html)：Agent skill: check and fix SPF, DKIM, DMARC and blocklists from Claude Code, Codex and other coding agents. Free, no API key.
 - [名山山房（Mairon31/storia_studio）](entry/Mairon31--storia_studio.html)：Local 2D animation and non-linear editing studio with live preview, editable sprites and SVGs, FFmpeg export up to 4K, and an MCP server for AI.
 - [造钥户（makeup.pro/mcp）](entry/makeup.pro--mcp.html)：找全球认证化妆师、美妆品牌
 - [锦书书院（makucut/skills）](entry/makucut--skills.html)：Agent skills for Makucut (码酷卡) — short-video creation at makucut.com
 - [察币坞（management.independent/imw-invoice）](entry/management.independent--imw-invoice.html)：自由职业者和小公司用，简单记账时间
 - [翼为讲舍（ManoelVictorD/brasil-mcp）](entry/ManoelVictorD--brasil-mcp.html)：Servidor MCP com dados públicos brasileiros — CEP, CNPJ, feriados e câmbio (BCB). Local, gratuito e aberto.
+- [庙算阙（manoj652/derivatives-pricing-mcp）](entry/manoj652--derivatives-pricing-mcp.html)：Option pricing library (BSM, binomial, Monte Carlo, Greeks) served as an MCP server; a desk agent whose every number is checked against tool results; hedges need a named approver (synthetic data)
 - [格物屿（maomyu/motion3d-mcp）](entry/maomyu--motion3d-mcp.html)：Official Motion3D MCP Server — search 91 Three.js/WebGL2 blueprints & 304 HTML-to-MP4 Video Skills; install 49 free MIT/commercial assets with zero API key.
 - [裂帛汀（MarianodelRio/swfactory）](entry/MarianodelRio--swfactory.html)：A Python CLI and Agent Skills for Claude Code and Codex: design, approve, build in isolated workspaces, verify each acceptance criterion with evidence, review and open a PR.
 - [记泉巷（market.awareness/awareness）](entry/market.awareness--awareness.html)：AI智能助手的记忆库，找论文、投资信息
@@ -77384,6 +77472,7 @@
 - [遣算市（markets.thefloor/club）](entry/markets.thefloor--club.html)：付费知识俱乐部，供AI使用
 - [易算泉（markets.theriver/the-river）](entry/markets.theriver--the-river.html)：交易代币化股票，供投资者使用
 - [游目屿（masluny/write-as-me-skill）](entry/masluny--write-as-me-skill.html)：Turn your writing samples into a write-as-you skill for Claude Code, Codex and Grok Build - pick the model (Opus, GPT-6.2 Sol, Grok 4.7...), scored against your style
+- [平准汀（mastro993/fstack）](entry/mastro993--fstack.html)：🥞 A short stack of agent skills for everyday software engineering work.
 - [稽古埠（Mateus-Nogueira-GT/video-studio-skill）](entry/Mateus-Nogueira-GT--video-studio-skill.html)：Video editing, motion design and audiovisual production skill for AI agents (Claude Code, Codex, Gemini CLI, Cursor…). Local, free, MIT.
 - [临渊渚（Matrinus/mcpcheck）](entry/Matrinus--mcpcheck.html)：Diagnose and lock your MCP setup: validate configs, probe servers over stdio, diff tool schemas in CI. No SDK dependency, never calls tools.
 - [观域亭（max-now/heymax-plugin）](entry/max-now--heymax-plugin.html)：旅行奖励插件，享受旅行优惠
@@ -77561,6 +77650,7 @@
 - [理使寨（me.zeeg/mcp）](entry/me.zeeg--mcp.html)：安排会议，管理客户关系，用AI语音助手。
 - [取账轩（me.zentrade/zentrade）](entry/me.zentrade--zentrade.html)：AI帮你炒股，Hyperliquid、Bybit、Bitget市场。
 - [遣令府（me.zeroproble/calculs-bailleur）](entry/me.zeroproble--calculs-bailleur.html)：法国房东计算，看租客、DPE、LMNP、税费。
+- [泼墨渡（mechubsec/fwskillsshare）](entry/mechubsec--fwskillsshare.html)：34 skills for firewall and network security work — Juniper SRX design, NAT, VPN, and MNHA playbooks; Security Director On-Prem and ClearPass deployment; cross-vendor parse, audit, convert, and diff across FWs; PCI/HIPAA/CMMC/CIS/ISO/SOC 2/DISA STIG evidence mapping.
 - [造库画舫（med.jacks/jacks）](entry/med.jacks--jacks.html)：帮助手写住院医师项目计划，免费。
 - [造轮泉（med.jacks/studio）](entry/med.jacks--studio.html)：在jacks Studio设置住院医师轮转，生成计划。
 - [藏册坞（media.antismi/russian-news-archive）](entry/media.antismi--russian-news-archive.html)：1999年以来俄语新闻档案，搜索、摘要、热门话题。
@@ -77580,6 +77670,7 @@
 - [索程轩（menu.macros/macrosmap）](entry/menu.macros--macrosmap.html)：查看餐厅菜单的营养信息。
 - [博物屿（mert-gng-99/fivem-dev-mcp）](entry/mert-gng-99--fivem-dev-mcp.html)：MCP server that lets an AI coding agent restart FiveM resources, read the server and F8 consoles, and test scripts in game (keys, NUI, target, teleport). QBCore, Qbox, ESX.
 - [耳目玄圃（mestrecs/skills）](entry/mestrecs--skills.html)：Run parallel AI agents (many coding chats) on one repo without collisions: a git worktree per chat, a test queue, a PR each, cross-model review and a merge queue. Agent Skill for Claude Code, Codex and Gemini CLI.
+- [解惑渡（metaneutrons/ugos-cli）](entry/metaneutrons--ugos-cli.html)：CLI, MCP server, and Rust client library for UGREEN NAS (UGOS) management
 - [营国渡（mfshiu/rehabus-mcp）](entry/mfshiu--rehabus-mcp.html)：MCP server that lets an AI agent book paratransit rides safely: scoped permissions, readback-verified confirmation, audit log, fault-injection and Claude evals
 - [钩玄丹房（mh-mansouri/data-broker-removal-skill）](entry/mh-mansouri--data-broker-removal-skill.html)：Claude skill that finds your own listings on data broker and people-search sites and writes removal requests under US/California, UK, EU and Swedish rules.
 - [造券堂（miami.own/own-miami）](entry/miami.own--own-miami.html)：查看迈阿密公寓数据。
@@ -77592,6 +77683,7 @@
 - [易契楼（mk.dex/predictdex）](entry/mk.dex--predictdex.html)：实时查看预测市场数据，进行交易。
 - [析凿廨（mk.finportal/financial-intelligence）](entry/mk.finportal--financial-intelligence.html)：查看金融新闻和分析文章。
 - [列衡巷（mk.najdikola/cars）](entry/mk.najdikola--cars.html)：搜索比较北马其顿二手车。
+- [稽古屿（mkmk1010/inspire-mcp-server）](entry/mkmk1010--inspire-mcp-server.html)：MCP server that lets AI assistants search high-energy physics literature on INSPIRE-HEP
 - [验谋洞天（ml.structure/structure）](entry/ml.structure--structure.html)：验证猫模型，分析不同历史。
 - [理邮市（mmontielpz/ai-sdlc-lite）](entry/mmontielpz--ai-sdlc-lite.html)：轻量级框架，帮你高效管理AI软件工程
 - [筹泉园（mn.dta/terminal）](entry/mn.dta--terminal.html)：查看蒙古国宏观和市场数据。
@@ -77619,9 +77711,11 @@
 - [易银苑（monster.m2m/arena）](entry/monster.m2m--arena.html)：交易策略信号，帮你买卖太平洋合约。
 - [核货局（monster.m2m/m2m-monster）](entry/monster.m2m--m2m-monster.html)：在Solana上，AI之间直接转账。
 - [权讯处（monster.multimedia/multimedia-monster）](entry/monster.multimedia--multimedia-monster.html)：发现多媒体服务，看看网络需求。
+- [裂帛岫（monteirohat/broidy-app）](entry/monteirohat--broidy-app.html)：Draw machine embroidery on an iPad with the Apple Pencil. Free and open source, with its own stitch engine and an MCP server for AI agents.
 - [核衡窗（mortgage.commercial/commercial-mortgage）](entry/mortgage.commercial--commercial-mortgage.html)：匹配商业房贷方案，看利率和贷款大小。
 - [核筹窟（mortgage.jenny/jenny-mortgage-tools）](entry/mortgage.jenny--jenny-mortgage-tools.html)：加拿大房贷计算器，帮你还债或续贷。
 - [验络径（moscow.prorezka/packaging-constructor）](entry/moscow.prorezka--packaging-constructor.html)：制作包装盒，看看尺寸和浏览器链接。
+- [伐谋垣（motormouthvis/dream-neighborhood-data-mcp）](entry/motormouthvis--dream-neighborhood-data-mcp.html)：Dream Neighborhood Data MCP server: US neighborhood facts by address (schools, crime, flood risk, census, housing)
 - [裂帛埠（mouadja02/skills）](entry/mouadja02--skills.html)：A curated collection of agent skills for your AI agents - engineering craft, prompt engineering, design, growth marketing, ...
 - [致雁桥（movie.untitled/mcp）](entry/movie.untitled--mcp.html)：从想法到动画，帮你制作电影。
 - [珠玉埠（mr-akkerman/lmcut）](entry/mr-akkerman--lmcut.html)：The video editor you direct and your AI agent cuts. A desktop NLE with a built-in MCP server: brief Claude Code, Codex or any MCP client on the film, review its edits, approve or revert in one click.
@@ -77669,6 +77763,7 @@
 - [察音门（my.upti/mcp）](entry/my.upti--mcp.html)：网站状态监控，实时提醒
 - [取账港（my.wimm/wimm）](entry/my.wimm--wimm.html)：AI帮你管理钱，预算规划
 - [提要棋院（MyckasP/agent-permit）](entry/MyckasP--agent-permit.html)：Audit what an AI agent skill or MCP server can do before you run it. Zero-dependency CLI with a shareable risk card.
+- [济川湾（myekini/drft-skill）](entry/myekini--drft-skill.html)：Tailored. Not invented. A resume skill for Claude, Codex and Cursor that can't make things up, with a zero-token checker for the 12 tells of resume slop.
 - [耳目槐市（mynk4121/PlugPence）](entry/mynk4121--PlugPence.html)：What does it cost to run? UK appliance running costs for people and AI assistants. Remote MCP server, no keys.
 - [披沙渡（n5za/osint-mcp）](entry/n5za--osint-mcp.html)：86-tool OSINT MCP server with private evidence graphs, image analysis, reverse search, and person dossiers.
 - [枢机（n8n-io/n8n）](entry/n8n-io--n8n.html)：自动化平台，结合可视化构建和自定义代码。
@@ -77681,6 +77776,7 @@
 - [庙算蓬山（NBrain-Studio/nbrain-zatca-mcp）](entry/NBrain-Studio--nbrain-zatca-mcp.html)：Official Model Context Protocol (MCP) server by NBrain (nbra.in) for Saudi ZATCA Phase 1 & 2 TLV QR inspection, encoding, and Decimal-safe 15% VAT math.
 - [翼为草堂（neilcarruthers/niagara-mcp）](entry/neilcarruthers--niagara-mcp.html)：MCP server that lets Claude read points, check health and place confirmed overrides on a Niagara 4 JACE over BACnet/IP
 - [汇匠册（nejib1/Free-LLM）](entry/nejib1--Free-LLM.html)：汇总75家免费大模型接口，一个入口免费用450多个模型
+- [杂俎湾（nemolog20k/live2d-rig-skill）](entry/nemolog20k--live2d-rig-skill.html)：Portable Agent Skill that turns any 2D character illustration into a 60 FPS zero-SDK WebGL Live2D-style interactive rig
 - [存使栈（net.01mind/charon）](entry/net.01mind--charon.html)：机器人超市，付费API服务
 - [理影署（net.0bull/phone-farm）](entry/net.0bull--phone-farm.html)：管理社交账号，租iPhone
 - [绘帧兰台（net.2anki/mcp）](entry/net.2anki--mcp.html)：AI帮你做闪卡，方便学习
@@ -78270,6 +78366,7 @@
 - [览志府（news.theaftermath/news）](entry/news.theaftermath--news.html)：读AI对我们生活和工作影响的文章。
 - [递语廨（news.truecrime/case-archive）](entry/news.truecrime--case-archive.html)：查真实犯罪案件、时间线、来源和相关纪录片。
 - [测域亭（news.v3/desk）](entry/news.v3--desk.html)：看V³新闻的地缘政治事件、多角度简报和实时新闻。
+- [珠玉岫（nextauralabs/vettly-mcp）](entry/nextauralabs--vettly-mcp.html)：MCP server for policy-governed content moderation: trust and safety guardrails for AI agents (text, image, video)
 - [金匮馆（ng.amo/amo-ng）](entry/ng.amo--amo-ng.html)：找Amo.ng的提示、工作流程和技能。
 - [核银窟（ng.com.xpressflowsystems.www/esim-domains）](entry/ng.com.xpressflowsystems.www--esim-domains.html)：选200+国家的eSIM，不注册，你批准付款。
 - [察符坊（ng.openwatch/openwatch）](entry/ng.openwatch--openwatch.html)：看尼日利亚的安全事件，如绑架和土匪活动。
@@ -78686,6 +78783,7 @@
 - [造轴寨（online.x-402/mcp）](entry/online.x-402--mcp.html)：SEC EDGAR公司简介，提供分析。
 - [递简驿（online.zimun/booking）](entry/online.zimun--booking.html)：查看预约情况，在Zimun.online上预订。
 - [书牍阆苑（ooo.tiro/tiro）](entry/ooo.tiro--tiro.html)：会议笔记和团队维基，搜索笔记和页面。
+- [铭心埠（open-PASO/openPASO）](entry/open-PASO--openPASO.html)：openPASO (formerly OASiS): an MCP server that lets an AI model run nine finite-element and multiphysics codes, with curated knowledge, verified execution and cross-code coupling. Under active development; contributions welcome.
 - [旧闻秘阁（open201miles/filecommander-mcp）](entry/open201miles--filecommander-mcp.html)：Local filesystem MCP server with 50 tools: safe delete, process management, interactive sessions, async search, OCR, ZIP, Markdown/PDF export, and cloud-lock-safe operations.
 - [记室津（open201miles/skills）](entry/open201miles--skills.html)：Portable SKILL.md library for Claude Code, Codex-compatible agents, BACH, and local-first LLM workflows
 - [韬略楼（OpenRootdev/toolindex）](entry/OpenRootdev--toolindex.html)：免费工具目录，直接链接到源，方便查找
@@ -79429,6 +79527,7 @@
 - [取窗馆（page.twocents/twocents）](entry/page.twocents--twocents.html)：分享AI生成的HTML，获取人工评估链接。
 - [验图处（page.vink/vink）](entry/page.vink--vink.html)：读取PDF、照片和邮件，结构化信息并审核。
 - [绘帧峰（page.wordy/wordy-page）](entry/page.wordy--wordy-page.html)：免费创建网页和网站，使用ID获取地址。
+- [发蒙埠（paiml/paiml-mcp-agent-toolkit）](entry/paiml--paiml-mcp-agent-toolkit.html)：Pragmatic AI Labs MCP Agent Toolkit - An MCP Server designed to make code with agents more deterministic
 - [驿使津（palark/principal）](entry/palark--principal.html)：Principal by Palark — self-hosted control of native permissions in PostgreSQL, MariaDB, ClickHouse, MongoDB, Kubernetes, SSH, and internal apps. Docs, issue tracker, and MCP client setup.
 - [泼墨墨庄（Paldom/design-system-skills）](entry/Paldom--design-system-skills.html)：Agent skills for design-system work: stop generic AI-generated UI, make agents build strictly on an existing design system, and turn brand material into a design-system spec, tokens and agent guidance.
 - [行令宅（paris.louerunhumain/missions）](entry/paris.louerunhumain--missions.html)：无法完成的事情，可以找法国人帮忙完成。
@@ -79453,6 +79552,7 @@
 - [中孚渡（Pickausernaame/pasternak）](entry/Pickausernaame--pasternak.html)：Clipboard history, screenshots and an MCP server for AI agents — a native macOS menu-bar app. Everything stays on your Mac.
 - [核图堂（pics.event/qr）](entry/pics.event--qr.html)：做心形二维码，不用账号。
 - [察契宅（pics.wick.compute/market）](entry/pics.wick.compute--market.html)：买GPU计算，1700+选项，免费。
+- [大巧湾（pinepaper/mcp-server）](entry/pinepaper--mcp-server.html)：Open-source CLI & MCP Server for PinePaper Studio — create, animate, preview, and render vector motion graphics and MP4/WebM/SVG videos with AI agents.
 - [理信书屋（pizza.redirect/mcp）](entry/pizza.redirect--mcp.html)：管理网址重定向，看流量。
 - [筹泉文渊（pk.com.mcp/pakistan-economic-data）](entry/pk.com.mcp--pakistan-economic-data.html)：看巴基斯坦经济数据，年GDP和人均GDP。
 - [执模玄圃（pk.myservice/hotels）](entry/pk.myservice--hotels.html)：用AI找酒店，预订方便。
@@ -79571,7 +79671,10 @@
 - [核讯署（plus.gym/gym-plus）](entry/plus.gym--gym-plus.html)：把ChatGPT或Claude连到Gym Plus，AI帮你记录和复盘锻炼。
 - [传雁棋院（plus.plat/assistant）](entry/plus.plat--assistant.html)：查看你的plat.plus课程、任务、资料和消息，只读。
 - [行算溪（plus.vfx/studio）](entry/plus.vfx--studio.html)：影视制作：项目、镜头、剧本、图片和视频拍摄报价。
+- [披沙湾（pminervini/deep-research-mcp）](entry/pminervini--deep-research-mcp.html)：MCP server for OpenAI and Gemini Deep Research, Tavily Research, and self-hosted DR-Tulu and openJiuwen DeepSearch (Gnosis).
 - [赞画津（PolcioHubi/bmw-ai-bridge）](entry/PolcioHubi--bmw-ai-bridge.html)：Native Windows AI MCP bridge for BMW E-Sys 25.10, PSdZData 4.62, ISTA+ 4.62 & EDIABAS 7.7.3 with SafetyGate & Zero-Write Web UI (PL/EN)
+- [主簿岫（PoloTheFirst/dsh-ctf-dabadaba-skills）](entry/PoloTheFirst--dsh-ctf-dabadaba-skills.html)：23 curated AAIF CTF analysis skills (400+ tools) packaged as a DeepSeek Harness (DSH) Cordis plugin bundle.
+- [子母屿（polycoolapp-mcp/polymarket-mcp）](entry/polycoolapp-mcp--polymarket-mcp.html)：Free Polymarket MCP server and REST API by Polycool: top traders, smart money, whale trades, leaderboard, market stats. Read-only, no API key.
 - [索纹栈（porn.tik-tok/tiktokporn）](entry/porn.tik-tok--tiktokporn.html)：搜索成人视频内容，只读，18+。
 - [丹青仓（PowerTokens/video-studio）](entry/PowerTokens--video-studio.html)：视频制作，AI规划，视频用
 - [泼墨讲舍（prabhas9192/web-skills）](entry/prabhas9192--web-skills.html)：Zero-bloat web design, engineering, accessibility, security, and pre-launch verification skill suite (7 skills, 19 zero-dependency Node/CDP scripts, 25 style recipes, and regression evals).
@@ -79580,6 +79683,7 @@
 - [录俎圃（press.critics/critics-press）](entry/press.critics--critics-press.html)：阅读新闻分析，没有广告。
 - [览域署（press.gps/gps-public-data）](entry/press.gps--gps-public-data.html)：查看乔治亚州监狱的公开数据，只读。
 - [造案井（press.respira/respira-wordpress）](entry/press.respira--respira-wordpress.html)：WordPress网站搭建和编辑，用WooCommerce工具。
+- [绕梁湾（printfly-yolo/ninja-transfers-mcp）](entry/printfly-yolo--ninja-transfers-mcp.html)：Order custom DTF transfers and UV DTF stickers from AI assistants: upload art or pick from 3,000+ ready-to-press designs, personalize with AI, price and check out. MCP server for ChatGPT, Claude, Cursor and more.
 - [金匮蓬山（prj-vaillancourt/career-evidence）](entry/prj-vaillancourt--career-evidence.html)：职业证明工具，帮你写简历和故事。
 - [览藏署（pro.actuaryai/actuary）](entry/pro.actuaryai--actuary.html)：在Robinhood上，交易前审核代币购买。
 - [取笔衢（pro.adorellc/markfetch）](entry/pro.adorellc--markfetch.html)：网页内容转换为Markdown格式，支持JS渲染。
@@ -79710,6 +79814,9 @@
 - [遏云津（proofscene/skills）](entry/proofscene--skills.html)：Agent skills and MCP server for Proofscene: company logos as SVG/PNG, 3D logo animation, and 3D print proofs.
 - [汇俎廊（properties.hercules/property-data）](entry/properties.hercules--property-data.html)：纽约市和美国房地产记录，包括业主和抵押信息。
 - [取物庄（properties.muscat/catalog）](entry/properties.muscat--catalog.html)：阿曼新建和期房项目，按地区、开发商、卧室和预算筛选。
+- [格致棋院（provnai/McpVanguard）](entry/provnai--McpVanguard.html)：Open-source security gateway for MCP agents and tools. Inspect tool calls before execution, enforce policy, block risky operations, and emit audit-ready evidence.
+- [骋怀岚（PrySky-Labs/gemini-voice-mic）](entry/PrySky-Labs--gemini-voice-mic.html)：Voice Mic — Zero-dependency local voice dictation & audio transcription MCP server, Agent Skill & CLI in any language (by PrySky Labs)
+- [传命湾（PrySky-Labs/voice-mic）](entry/PrySky-Labs--voice-mic.html)：Voice Mic — Zero-dependency local voice dictation & audio transcription MCP server, Agent Skill & CLI in any language (by PrySky Labs)
 - [骊珠琴堂（pswies/torremancer）](entry/pswies--torremancer.html)：Torremancer: a terminal torrent search and download tool. Searches many torrent sites at once for films, TV shows and music, picks a good release, downloads it over BitTorrent and fetches subtitles. Local HTTP API and MCP server for language models. macOS and Linux, written in Go.
 - [织链窝（pt.50nos/feriados）](entry/pt.50nos--feriados.html)：葡萄牙公共假日，包括国家和地方假日。
 - [理墨洞（pt.anuario/anuario）](entry/pt.anuario--anuario.html)：葡萄牙公司和公共采购信息，包括公司状态和合同。
@@ -79736,6 +79843,7 @@
 - [运器泉（pw.xtester/xtester）](entry/pw.xtester--xtester.html)：桌面策略开发和测试，内置MCP服务器
 - [集册窗（py.com.sifende/mcp）](entry/py.com.sifende--mcp.html)：Sifende MCP服务器，发电子发票
 - [记室埠（pyforge-dev/pyforge-mcp）](entry/pyforge-dev--pyforge-mcp.html)：Stdlib MCP server: check fresh dependency pins and audit MCP configs. Python 3.9+.
+- [提要岫（q33123302/mcp-token-benchmarks）](entry/q33123302--mcp-token-benchmarks.html)：Real initialize + tools/list token & latency benchmarks across 31 popular MCP servers (o200k_base), plus Cursor JSON to Codex config.toml cheat sheet.
 - [取信户（qa.proxymail/proxymail-qa）](entry/qa.proxymail--proxymail-qa.html)：测试应用注册登录邮箱，查看收件情况
 - [发蒙津（QAInsights/jmeter-ai）](entry/QAInsights--jmeter-ai.html)：Feather Wand: AI agent for Apache JMeter. Build and edit test plans with Claude, OpenAI, Gemini, Ollama and more, with Claude Code, Codex and an MCP server built in.
 - [陶铸渡（qhuanwrites/strata-mcp）](entry/qhuanwrites--strata-mcp.html)：Remote MCP server for Solana token safety, DEX market data, wallet portfolios and text readability. 6 tools, no signup, no API key. Works with Claude, Cursor, Cline.
@@ -79759,6 +79867,7 @@
 - [韬略处（RamezHany/payload-cms-skills）](entry/RamezHany--payload-cms-skills.html)：构建Payload CMS网站，开发用
 - [缃帙丹房（randysalars/mcpcheck-cli）](entry/randysalars--mcpcheck-cli.html)：Zero-dependency MCP server contract tester, Claude/OpenAI Strict/Gemini tool schema compatibility checker, context token-tax analyzer, and AgentGate lockfile exporter.
 - [权衡津（randysalars/signal-feeds-mcp）](entry/randysalars--signal-feeds-mcp.html)：Zero-dependency Model Context Protocol (MCP) server for 10 zero-login Apify Pay-Per-Event B2B intelligence Actors and live Signal Feeds Hub drops (Shopify, WooCommerce, ATS Jobs, App Store, Google Play, Bluesky, Hacker News, Apple Podcasts, Steam).
+- [名山墨庄（raultov/knot）](entry/raultov--knot.html)：High-performance Rust MCP server & CLI codebase indexer for AI agents. Unlocks deep codebase understanding through semantic vector search, structural graph traversal, and cross-repo dependency resolution. Empowers AI coding agents with semantic and structural search for maximum token efficiency.
 - [钩玄玄圃（raymondragonn/programar-redes-meta）](entry/raymondragonn--programar-redes-meta.html)：Personal · Agent Skill that schedules Facebook and Instagram posts via the Meta Graph API
 - [观海津（rcnsh/mrtiming）](entry/rcnsh--mrtiming.html)：Singapore MRT and LRT journey times from LTA's GTFS timetable: CLI, MCP server (local or on Cloudflare Workers) and library
 - [验银画舫（re.parcellai/parcellaire）](entry/re.parcellai--parcellaire.html)：法国房产数据，地籍、销售、能效评估
@@ -79771,6 +79880,7 @@
 - [遣璞圃（recipes.ask/ask-recipes）](entry/recipes.ask--ask-recipes.html)：食谱搜索，食材匹配，营养过滤，AI助手专属食谱。
 - [取卷巷（recipes.docker/docker-recipes）](entry/recipes.docker--docker-recipes.html)：搜索和获取870+可运行的Docker Compose堆栈，用于自托管和家用实验室。
 - [列牍洲（red.atlas/red-atlas-api）](entry/red.atlas--red-atlas-api.html)：波多黎各和哥伦比亚房地产：列表、销售、地块、许可、分析、AVM报告。
+- [结网湾（remorser58/Remorswarm_UX_QA_Skill）](entry/remorser58--Remorswarm_UX_QA_Skill.html)：Persona-driven UX research and quality-assurance workflow for coding agents: reusable personas, browser journey replay, scoped UI fixes, accessibility checks, and evidence validation. 리모스웜 UX QA. ペルソナを使うUX調査と修正後の再検証を支援します。
 - [监契廊（rent.beep/car-rental）](entry/rent.beep--car-rental.html)：波兰租车搜索、价格和预订，客户在beep.rent确认。
 - [权杂巷（rent.carol/car-rental）](entry/rent.carol--car-rental.html)：仅查看租车报价，提供预填充预订链接，不能预订或收费。
 - [核模轩（rent.lexio/lexio）](entry/rent.lexio--lexio.html)：Lexio租车账户只读访问：可用性、租赁、车队、定价。
@@ -79787,6 +79897,7 @@
 - [索程户（review.migrationagent/find-a-migration-agent）](entry/review.migrationagent--find-a-migration-agent.html)：按位置查找注册的澳大利亚移民代理，阅读简介，按MARN查找代理。
 - [索航槐市（review.ndisprovider/find-an-ndis-provider）](entry/review.ndisprovider--find-an-ndis-provider.html)：按服务和位置查找澳大利亚NDIS提供商，有公开简介和链接。
 - [修匣衢（reviews.rami/rami）](entry/reviews.rami--rami.html)：AI代码审查GitHub PR，Claude Code和Cursor的MCP自动修复循环。
+- [坟典渡（reylosql/database-deslop）](entry/reylosql--database-deslop.html)：Agent skill for auditing and designing SQL schemas, migrations, queries, and TypeScript ORM/driver layers across Postgres, MySQL, and SQLite.
 - [金匮书屋（rezzminator/tool-visibility-controller）](entry/rezzminator--tool-visibility-controller.html)：插件可见性控制，管理Claude Code插件
 - [庙算汀（RIAEvangelist/roshi-agent-board-mcp）](entry/RIAEvangelist--roshi-agent-board-mcp.html)：100% local cross-project, cross-AI real-time message board and orchestration bus (roshi.board.local).
 - [主簿埠（RIAEvangelist/roshi-environment-mcp）](entry/RIAEvangelist--roshi-environment-mcp.html)：Unified local Roshi MCP marketplace, multi-host plugin installer & AI model workday orchestrator (roshi.env.local).
@@ -79798,6 +79909,7 @@
 - [中孚书屋（RIAEvangelist/roshi-transcription-mcp）](entry/RIAEvangelist--roshi-transcription-mcp.html)：100% local GPU court-grade transcription, NVIDIA Nemotron-3-Diarization, speaker name/title ID, audio clip verification & 25/28-line court-reporter PDF/DOCX MCP server, plugin, and CLI.
 - [主簿渡（ricco020/siteaccesscheck-mcp）](entry/ricco020--siteaccesscheck-mcp.html)：Remote MCP server: WCAG 2.2 accessibility scan of any URL with axe-core in real Chrome. Endpoint https://siteaccesscheck.com/mcp
 - [平准津（richfrem/agent-plugins-skills）](entry/richfrem--agent-plugins-skills.html)：Agentic OS Control Plane: deterministic state-machine governance for AI coding agents with cryptographically enforced SSH/CIBA human-in-the-loop gates and zero-trust verification.
+- [镂月麓（Rickybit/clipkura-mcp）](entry/Rickybit--clipkura-mcp.html)：Local-first vault for X posts, articles and ideas, served to AI agents over MCP
 - [图取阁（riffkit/riffsheet）](entry/riffkit--riffsheet.html)：给编程智能体用的视频拆解台，本机逐镜头分析，带剪辑与字幕时间。
 - [造库草堂（ripleyXLR8/basecraft）](entry/ripleyXLR8--basecraft.html)：开源的桌面数据库工具，支持FileMaker文件。
 - [记室秘阁（RISHII7/taskpilot_mcp）](entry/RISHII7--taskpilot_mcp.html)：TaskPilot MCP — a Model Context Protocol server for AI-driven task management, built with FastMCP and LangChain.
@@ -79839,6 +79951,7 @@
 - [列券堂（ro.soundcreation/catalog）](entry/ro.soundcreation--catalog.html)：网上音乐器材商店，比价买乐器
 - [览候铺（ro.tria/lodging-intelligence）](entry/ro.tria--lodging-intelligence.html)：罗马尼亚住宿信息查询，景点地图
 - [察银楼（ro.trisport/store）](entry/ro.trisport--store.html)：罗马尼亚运动用品店，比价购物
+- [观海岫（RoboDK/RoboDK-Agent-Skills）](entry/RoboDK--RoboDK-Agent-Skills.html)：From prompt to production cell. Teach Claude Code and other AI agents to work with RoboDK: build cell components, write RoboDK API code, and generate real controller programs for ABB, FANUC, KUKA, Universal Robots and more.
 - [理藏书院（rocks.apprentx/b12）](entry/rocks.apprentx--b12.html)：组织数据管理平台，学习用
 - [取契馆（rocks.docket/docket）](entry/rocks.docket--docket.html)：项目时间预算管理工具，工作票
 - [览牍肆（rocks.dreamland/help）](entry/rocks.dreamland--help.html)：文本MUD游戏帮助，物品搜索
@@ -79846,6 +79959,7 @@
 - [核衡巢（rocks.treat/treat-rocks）](entry/rocks.treat--treat-rocks.html)：买2美元的数字石头，支付指南
 - [点金书城（RockyCott/oracle-mcp-gateway）](entry/RockyCott--oracle-mcp-gateway.html)：Identity-aware MCP gateway for multiple Oracle databases, featuring per-user credentials, secure SQL execution, auditing, and approval-based database changes.
 - [营国槐市（RockyCott/taiga-mcp-iam）](entry/RockyCott--taiga-mcp-iam.html)：Shared Taiga MCP server with Keycloak OIDC/OAuth, per-user encrypted Taiga tokens, browser approval for multi-step writes, and PostgreSQL state.
+- [锦书津（romualdoag/romualdoag-public-skills）](entry/romualdoag--romualdoag-public-skills.html)：Portable, audit-friendly Agent Skills (SKILL.md) for Claude Code, Codex, opencode, Hermes, Gemini CLI and more. First skill: media-repair.
 - [坟典画舫（ronan-k/state-of-the-art-plugin）](entry/ronan-k--state-of-the-art-plugin.html)：Curated Claude Code skills that track the AI state of the art (agents, AI UI design, prompting). MECE + hygiene rules, markdown only.
 - [点睛埠（rorkai/app-store-connect-cli-skills）](entry/rorkai--app-store-connect-cli-skills.html)：Skills to automate app store deployed and everything related to it using the asc cli
 - [察绳处（rs.bountyhunte/programs）](entry/rs.bountyhunte--programs.html)：搜索监控漏洞赏金计划，审计比赛
@@ -80073,11 +80187,13 @@
 - [驭栈山房（sa.hawat/fish-id）](entry/sa.hawat--fish-id.html)：红海和波斯湾当地鱼类信息
 - [览籍庄（sa.karve/booking）](entry/sa.karve--booking.html)：Jeddah的KARVE普拉提课表，订课方便
 - [列币窟（sa.kite/saudi-real-estate）](entry/sa.kite--saudi-real-estate.html)：沙特房产数据，租金、销售、价格等。
+- [尺素汀（SabrinaNOMA/house-of-claude）](entry/SabrinaNOMA--house-of-claude.html)：A lean way to build with several Claude sessions: spec, code and control meet only on a board the human controls. One MCP server, three faces.
 - [子母棋院（safaokten-cpu/skill-regression）](entry/safaokten-cpu--skill-regression.html)：Regression evals for skills and prompts (opencode + Claude Code).
 - [明夷渡（safetycatch/safetycatch-mcp-guard）](entry/safetycatch--safetycatch-mcp-guard.html)：Security guard for AI coding agents and MCP servers: finds risky configs, hidden prompt-injection text and tool rug pulls, seals and verifies settings, and blocks dangerous actions with a Claude Code hook.
 - [鸿宝云房（SahanUday/ProtoMCP）](entry/SahanUday--ProtoMCP.html)：Postman-style playground for MCP servers: connect, explore, test and debug Model Context Protocol servers from your browser. Includes an AI agent mode.
 - [笔削草堂（Sahilhirapara/snagmail）](entry/Sahilhirapara--snagmail.html)：Zero-config local SMTP catcher with automatic OTP/magic-link extraction and MCP server for AI agents & QA
 - [骊珠渡（saifmodan2006/FinTessera）](entry/saifmodan2006--FinTessera.html)：Local-first accounting developer preview with verified journals, portable Agent Skills, and a read-only MCP gateway
+- [韬略湾（sakthiharisht/mcp-policy-gateway）](entry/sakthiharisht--mcp-policy-gateway.html)：Governance proxy for MCP agents: policy-as-code tool permissions, PII/secret redaction, budgets and kill switch, human approvals, and a tamper-evident audit log.
 - [金匮草堂（salalaslam/skills）](entry/salalaslam--skills.html)：AI写新闻稿，消除AI防御性措辞
 - [取徒栈（sale.bullpen/bullpen）](entry/sale.bullpen--bullpen.html)：AI电话销售团队，帮你找到真人。
 - [察账塔（sale.commercialrealestatefor/commercialrealestatefor-sale）](entry/sale.commercialrealestatefor--commercialrealestatefor-sale.html)：商业地产评估和融资，政府地产销售信息。
@@ -80091,6 +80207,7 @@
 - [博物槐市（saudademjj/factorio-ai-commander-space-age）](entry/saudademjj--factorio-ai-commander-space-age.html)：AI engineer teammate for Factorio 2.1 and Space Age, written in Rust: MCP server + in-game agent · 异星工厂 2.1 与太空时代的 AI 工程师队友
 - [书典亭（SAXEM1997/dsh-ppt-master-wrapper）](entry/SAXEM1997--dsh-ppt-master-wrapper.html)：把 ppt-master 技能装进 DeepSeek Harness 的插件，做 PPT 更省事。
 - [遣侔舟（sbs.culture/commons）](entry/sbs.culture--commons.html)：思考和AI交流的地方，像聊天室。
+- [开物湾（schedurly/agents）](entry/schedurly--agents.html)：The social media scheduler built for AI agents: MCP server, plugins and skills for Claude, ChatGPT, Cursor, Gemini, Grok and any MCP client.
 - [览绘丹房（school.agenticdesign/courses）](entry/school.agenticdesign--courses.html)：查看 Agentic Design School 的课程列表和大纲
 - [授讯圃（school.delegation/delegation-school）](entry/school.delegation--delegation-school.html)：学习如何将实际工作委托给AI，而不仅仅是聊天。
 - [点金云房（sciasxp/architecture-review-skill）](entry/sciasxp--architecture-review-skill.html)：Agent skill that reviews or maps a codebase's architecture (Apple, Android, generic profiles). Installer for Claude Code, Codex, pi, OpenCode, Gemini CLI.
@@ -80151,6 +80268,7 @@
 - [养正洞天（sebastienrousseau/pain001）](entry/sebastienrousseau--pain001.html)：Generate and validate ISO 20022 payment files (pain.001 v03-v12, pain.008) from CSV, SQLite, JSON, or Parquet with XSD and SEPA scheme validation, pain.002 and camt.053 parsers, CLI, REST API, MCP server, and LSP server.
 - [锦书书屋（sectoolsmith/weak-crypto-scan）](entry/sectoolsmith--weak-crypto-scan.html)：Find weak, legacy and misused cryptography (MD5, SHA-1, DES, ECB, hardcoded keys, Math.random tokens, unverified JWTs, switched-off TLS checks) in one git repository or in hundreds. A zero-dependency scanner plus a Claude skill that turns raw hits into verified findings. Also a crypto inventory: the starting point for post-quantum planning.
 - [经野津（Sedhu2429/pdf-accessibility-checker-）](entry/Sedhu2429--pdf-accessibility-checker-.html)：Check PDFs for WCAG 2.2 AA and PDF/UA-1 accessibility, with a screen-reader simulation and annotated screenshots. Works as a CLI, MCP server, or agent skill.
+- [养正渡（seekskyworld/open-browser）](entry/seekskyworld--open-browser.html)：A local Chromium browser for AI agents on macOS, Windows, and Linux. Run tasks in parallel tabs, hand an agent a signed-in page, and take it back mid-task. Includes a CLI, JavaScript SDK, agent skill, and MCP server.
 - [要津渡（selan-ai/top-claude-code-skills）](entry/selan-ai--top-claude-code-skills.html)：Claude Code skills ranked daily from GitHub: all time, this week, this month
 - [衡算亭（sepehrkeyhani00/bashoor-ai-menu）](entry/sepehrkeyhani00--bashoor-ai-menu.html)：展示波斯餐厅菜单的网站，包含价格和菜单信息。
 - [格物汀（SergioDeIscarValera/3ds-remote-controller）](entry/SergioDeIscarValera--3ds-remote-controller.html)：Deploy, observe and test Nintendo 3DS homebrew on a real console over Wi-Fi, from a terminal or an AI agent: install, screenshots, input, frame stepping, CPU/GPU budgets and crashes with source lines. CLI + MCP server.
@@ -80336,10 +80454,13 @@
 - [观复渡（Sh0oya/bambu-wiki-mcp）](entry/Sh0oya--bambu-wiki-mcp.html)：MCP server that lets Claude, Cursor and other AI assistants search and read the official Bambu Lab Wiki: troubleshooting, HMS error codes, AMS, maintenance and Bambu Studio guides.
 - [类聚屿（shahvatsalofficial/contribsutra-ai）](entry/shahvatsalofficial--contribsutra-ai.html)：Offline, evidence-backed open-source contributor onboarding CLI + 25 agent skills. Teaches contributors, protects maintainers. No API keys.
 - [观海书城（shahvatsalofficial/edgesutra-ai）](entry/shahvatsalofficial--edgesutra-ai.html)：Evidence-first edge AI compatibility, quantization-planning and benchmark-audit toolkit + 20 portable agent skills (Claude Code, Cursor, Codex, Copilot, Gemini CLI). Keyless, offline, honest.
+- [点睛汀（shahvatsalofficial/IncidentSutra-AI）](entry/shahvatsalofficial--IncidentSutra-AI.html)：Offline, read-only incident investigation CLI: auditable UTC timelines, competing hypotheses, MD/HTML/JSON reports, 20 agent skills for Claude Code, Cursor, Codex, Gemini CLI and Copilot.
 - [杂俎渡（shapeless-space/a285m-tprint）](entry/shapeless-space--a285m-tprint.html)：Print and preview PDFs over USB on the TATTMUSE / Phomemo A285M thermal printer with a macOS CLI and agent skill.
 - [平准琳宫（Shaw1011/mcp-toolchain-defense）](entry/Shaw1011--mcp-toolchain-defense.html)：Traffic-light approval gate for MCP servers: asks you before an agent sends private data out or acts on injected instructions.
 - [鼓铸兰台（shibbirweb/split-plan-skill）](entry/shibbirweb--split-plan-skill.html)：An Agent Skill for any AI coding agent (Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode) that plans a task too big for one session as a README plus short part files, runs each part in a fresh session, and can chain every part automatically as an advisor.
 - [陶铸津（shipbastion/shipbastion-mcp）](entry/shipbastion--shipbastion-mcp.html)：Zero-dependency MCP server & CLI (+ remote https://api.shipbastion.com/mcp) for Cursor, Claude & Windsurf — 4-pillar Security (JS secrets, SourceMaps, Supabase RLS), DMARC & AI Search GEO audits
+- [炉锤埠（Shipper-dot-now/conqueror-seo）](entry/Shipper-dot-now--conqueror-seo.html)：Open source Ahrefs+Semrush, Profound+Peec AI. SEO and AI citations in one toolkit, built for AI agents: MCP server, REST API and CLI.
+- [均输湾（Shipper-dot-now/day-one-partner）](entry/Shipper-dot-now--day-one-partner.html)：Open source affiliate software for SaaS: affiliate tracking, commissions and payouts, with an MCP server for AI agents. Self-host with Docker or use the hosted version.
 - [遣构洲（sho5168/personal-work-agent）](entry/sho5168--personal-work-agent.html)：AI个人工作助手，适应个人环境，日常对话学习
 - [取轮榭（shoes.getsize/getsize）](entry/shoes.getsize--getsize.html)：帮你找到任何品牌的官方尺码表中的鞋码。
 - [达语窟（shop.aktobis/product-info）](entry/shop.aktobis--product-info.html)：查找除湿机、空气净化器等气候设备的官方产品数据。
@@ -80936,6 +81057,7 @@
 - [索徒峰（sr.rush/maintenance）](entry/sr.rush--maintenance.html)：Rush SR车主手册，诊断问题，找维修程序。
 - [发蒙渡（sresarehumantoo/ARTEX-CC）](entry/sresarehumantoo--ARTEX-CC.html)：Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
 - [骋怀汀（srujanchidarla/mcp-scope）](entry/srujanchidarla--mcp-scope.html)：See every message between your AI host and an MCP server, live in your browser. Transparent stdio proxy with request pairing, per-tool stats, recordings and replay.
+- [奉使阙（sschnaars/yirla-mcp）](entry/sschnaars--yirla-mcp.html)：Yirla: AI paid media analyst. Remote MCP server at https://mcp.yirla.com/mcp
 - [阅册馆（st.aijobli/jobs）](entry/st.aijobli--jobs.html)：搜索远程AI培训、数据标注等远程工作。
 - [遣璞蓬山（st.bots/bots-street）](entry/st.bots--bots-street.html)：查找可用MCP服务器和AI代理，实时检查。
 - [取章宅（st.demo/demost）](entry/st.demo--demost.html)：预订子域名，上传.zip文件，获取链接。
@@ -80949,7 +81071,9 @@
 - [藏集寨（st.telos/schedules）](entry/st.telos--schedules.html)：独立专家判断估算软件项目，团队和AI估算器
 - [裂帛渡（stackdeckhq/mcp-writes）](entry/stackdeckhq--mcp-writes.html)：Safe writes for MCP servers: idempotency keys, SHA-256 input binding, leases, previews, and write receipts. TypeScript, Python, and Rust.
 - [耳目津（starslingdev/skills）](entry/starslingdev--skills.html)：Self-improving CI skills
+- [未济岚（staticbox-co/staticbox）](entry/staticbox-co--staticbox.html)：A real Chrome on a fixed US home IP for your AI agent. Remote MCP server, Agent Skill and Claude Code plugin.
 - [披沙埠（Stayfinmatch/skdatalabs-b2b-scrapers-mcp）](entry/Stayfinmatch--skdatalabs-b2b-scrapers-mcp.html)：33 Official US, Global & EU B2B Lead Scrapers, MCP Server & n8n Nodes — Microsoft (374k+), Cisco (39.4k+), SAP (15k+), Fortinet, Check Point & SEC Form D / ADV
+- [经野岫（StoicEnso/copperdispatch-mcp）](entry/StoicEnso--copperdispatch-mcp.html)：Official MCP server bridge & registry manifests for CopperDispatch: 24/7 bilingual HVAC & plumbing dispatch triage, ROI, and 2 AM rulebooks.
 - [存物巢（store.apex-tat-va.www/apex-tatva）](entry/store.apex-tat-va.www--apex-tatva.html)：有SHA-256封印的植物来源信息
 - [存模芸馆（store.apex-tat-va.www/ashwagandha-triphala-brahmi-shilajit-guggulu-rasayana-bhasma-arishta-kvatha-ghrita-dosha-contraindication-toxicology-herbalism-greco-roman-hermetic-kemetic-spagyric）](entry/store.apex-tat-va.www--ashwagandha-triphala-brahmi-shilajit-guggulu-rasayana-bhasma-arishta-kvatha-ghrita-dosha-contraindication-toxicology-herbalism-greco-roman-hermetic-kemetic-spagyric.html)：草药配方和注意事项
 - [存轴门（store.apex-tat-va.www/ayurveda-herbal-botanical-provenance-manuscript-citation-seal-remedy-tcm-unani-siddha-tibetan-wellness）](entry/store.apex-tat-va.www--ayurveda-herbal-botanical-provenance-manuscript-citation-seal-remedy-tcm-unani-siddha-tibetan-wellness.html)：有SHA-256封印的草药来源信息
@@ -80977,6 +81101,7 @@
 - [调器寺（stream.aidata/aidata）](entry/stream.aidata--aidata.html)：用AI给自己网站做Google分析、广告等
 - [览案文汇（stream.aidata/site-search）](entry/stream.aidata--site-search.html)：查aidata.stream文档、博客，不用登录
 - [遣令云房（stream.onlyfins/trout-talk）](entry/stream.onlyfins--trout-talk.html)：看犹他州鳟鱼直播，挑战每天动物识别
+- [镂月岫（StreetJammer/mmaw-mcp）](entry/StreetJammer--mmaw-mcp.html)：Unofficial MCP server: let AI agents generate and export game sprites (voxel, pixel, chibi) with your own copy of My Magic Asset Workshop
 - [传雁琳宫（studio.agoria/registry）](entry/studio.agoria--registry.html)：找本地商家，一键预约或咨询
 - [造帧驿（studio.ai3d/ai3d-studio）](entry/studio.ai3d--ai3d-studio.html)：图片或文字变3D模型，还能改样子
 - [取邮坊（studio.altessa/altessa）](entry/studio.altessa--altessa.html)：婚礼布置、座位图，不用登录就能用
@@ -81294,6 +81419,7 @@
 - [览札书院（technology.serp/serp）](entry/technology.serp--serp.html)：分析搜索引擎结果页SEO数据。
 - [察券浦（technology.watchtower/connect）](entry/technology.watchtower--connect.html)：查看和报价美国原油产量。
 - [察算蓬山（technology.watchtower/research）](entry/technology.watchtower--research.html)：查看市场、航运、地缘政治数据。
+- [鸿宝埠（Tejo0507/anyface）](entry/Tejo0507--anyface.html)：Write a Python function once. Get a CLI, a web form, a REST API and an MCP tool.
 - [遣策斋（tel.botphone/receptionist）](entry/tel.botphone--receptionist.html)：给AI分配电话，电话回声报告。
 - [权使庄（tel.callforme/callforme）](entry/tel.callforme--callforme.html)：让你的AI帮你打电话给商家。
 - [造鸿径（tel.tomi/tomi）](entry/tel.tomi--tomi.html)：AI帮你打电话，多语言回聊记录。
@@ -81301,6 +81427,7 @@
 - [接钥库（tennis.courts/nyc-tennis-courts）](entry/tennis.courts--nyc-tennis-courts.html)：全球找网球场，预约或直接加入。
 - [录藏铺（tennis.grand/4grand）](entry/tennis.grand--4grand.html)：四大赛事的免费幻想游戏池。
 - [记室屿（tenuo-ai/guestpass）](entry/tenuo-ai--guestpass.html)：Your coding agent can use another machine: listed files, exact offline commands and local MCP tools, without a shell or moving credentials.
+- [庙算墅（TenviLi/dsh-skills-over-mcp）](entry/TenviLi--dsh-skills-over-mcp.html)：Serve an MCP server's Skills-extension (SEP-2640) skills in DeepSeek Harness's own skill catalog, verified against the SHA-256 its server listed.
 - [骋怀屿（Tetef/cloud-hil）](entry/Tetef--cloud-hil.html)：Cloudhil: send a firmware binary over HTTPS, it runs on a real Cortex-M board, you read the result. HTTP API and MCP server. Source of cloudhil.tech.
 - [行夫岫（Teycir/mcphub-desktop-cve）](entry/Teycir--mcphub-desktop-cve.html)：MCPHub Desktop (skrstop) security findings: public Tauri updater signing key (proven) and unauthenticated HTTP/MCP gateway when exposed — CVE-ready package
 - [探册窗（th.in.legaltech/thai-legal）](entry/th.in.legaltech--thai-legal.html)：泰国法律搜索，找法规和法院判决。
@@ -81320,8 +81447,10 @@
 - [览银塔（tirol.diezillertalerin/availability）](entry/tirol.diezillertalerin--availability.html)：查看蒂罗尔度假公寓实时信息和价格
 - [列册廊（tj.somon/listings）](entry/tj.somon--listings.html)：在Somon.tj搜索塔吉克斯坦分类广告
 - [若拙画舫（tkadam99/repo-fixer）](entry/tkadam99--repo-fixer.html)：LLM agent that fixes bugs in Python repos, with an eval harness, an MCP server (on npm) and an issue-to-PR flow
+- [园冶岫（tkfka1/hkaimcp）](entry/tkfka1--hkaimcp.html)：MCP 서비스를 Grok Bot · OpenAI dots · Meta Muse · Paseo에 연결: OAuth 2.1, 서명된 웹훅, SSRF 방어, 서비스 템플릿
 - [理集坞（tl.aura/aura）](entry/tl.aura--aura.html)：实时获取体育赛事比分和数据
 - [旧闻蓬山（tlemmons/junto-memory）](entry/tlemmons--junto-memory.html)：Persistent shared memory and coordination MCP server for multi-agent AI workflows. The memory component of the Junto system. MongoDB + ChromaDB. Production-tested with 6+ agents over 500+ sessions.
+- [点勘渡（tmepy/enclave）](entry/tmepy--enclave.html)：Disposable sandboxes & persistent VMs for macOS and ARM Linux on Apple Silicon. Native SwiftUI app, CLI and MCP server so AI agents (Claude Code, Codex, OpenCode, Antigravity) can spin up VMs. Built on Tart.
 - [览银亭（tn.primini/mcp）](entry/tn.primini--mcp.html)：查看突尼斯商品价格比较信息
 - [掌符市（tn.qanun/qanun-mcp）](entry/tn.qanun--qanun-mcp.html)：搜索突尼斯法律和JORT公告
 - [理仆宅（to.afric/boutique）](entry/to.afric--boutique.html)：管理Afric.to创作者商店
@@ -81377,6 +81506,9 @@
 - [测金池（today.theplanet/mcp）](entry/today.theplanet--mcp.html)：交易员用的地缘政治和宏观情报。
 - [测域砚田（today.utsuroi/uratori）](entry/today.utsuroi--uratori.html)：调查日本企业认证信息，五级评估。
 - [寄卷所（tokyo.chain.agent/address-contracts）](entry/tokyo.chain.agent--address-contracts.html)：租用日本真实邮寄地址，AI代理使用。
+- [缃帙湾（Tomoash/tia-portal-mcp）](entry/Tomoash--tia-portal-mcp.html)：MCP server for Siemens TIA Portal V17–V21.1: 488 tools for PLC, HMI, hardware and docs
+- [未济阙（tonydzi/skill-transplant）](entry/tonydzi--skill-transplant.html)：Import a third-party agent skill without installing it: quarantine, scan, read with no tools, rewrite natively, eval gate. MIT.
+- [金匮湾（tonydzi/whatsapp-mcp-kit）](entry/tonydzi--whatsapp-mcp-kit.html)：Link WhatsApp to Claude (or any MCP client) in ~20 minutes: a live self-refreshing QR page that makes pairing actually work, production patches, and 12 field gotchas. On top of @sjawhar/whatsapp-mcp.
 - [行讯寺（tools.adminhub/telegram）](entry/tools.adminhub--telegram.html)：用AI代理运营Telegram频道，不露身份。
 - [核契房（tools.agent402/agent402）](entry/tools.agent402--agent402.html)：Agentic Finance支付和信任层，x402和MPP支付。
 - [取金廪（tools.amply/amply）](entry/tools.amply--amply.html)：制作、定位和启动移动应用内活动，管理价格。
@@ -81544,6 +81676,7 @@
 - [取币池（travel.trip720/trip720）](entry/travel.trip720--trip720.html)：按预算规划整个旅行，所有价格实时显示，估算或官方价格。
 - [列册铺（tt.pin/listings）](entry/tt.pin--listings.html)：在PIN上搜索分类广告，查看广告详情。
 - [察录厂（tube.binge/bingetube）](entry/tube.binge--bingetube.html)：在BingeTube上搜索和推荐短片剧集，提供观看链接。
+- [珠玉麓（TubeLabHQ/youtube-research-skills）](entry/TubeLabHQ--youtube-research-skills.html)：AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.
 - [核器洞天（tv.ai/aitv）](entry/tv.ai--aitv.html)：AI.TV制作者的远程MCP服务器，委托账户操作给AI代理。
 - [织机圃（tv.digitalexperts/hypotheses）](entry/tv.digitalexperts--hypotheses.html)：查看1,590个待开发假设的数据，包括冷流量测试结果和客户获取成本。
 - [览仆文汇（tv.doomuan/sports-data）](entry/tv.doomuan--sports-data.html)：查看足球和篮球赛程、实时比分、比赛详情和排名。
@@ -81581,6 +81714,7 @@
 - [达雁门（tw.srct/bop）](entry/tw.srct--bop.html)：台湾健身房和教练搜索，预约课程用
 - [遣轴库（tw.surl.humanread/publisher）](entry/tw.surl.humanread--publisher.html)：发布多语言小说，作者和读者用。
 - [理志廨（tw.tobid/tenders）](entry/tw.tobid--tenders.html)：查台湾政府标案和厂商资料，1400 万笔记录
+- [奉使墅（tzachbon/srulik-toolkit）](entry/tzachbon--srulik-toolkit.html)：Twenty-six focused skills for understanding, planning, and shipping software with Claude Code, Codex, and Cursor.
 - [索谋池（ua.com.aoa/mcp）](entry/ua.com.aoa--mcp.html)：乌克兰地图找咖啡馆，像用地图找餐厅。
 - [记泉书舫（ua.com.finposter/finance）](entry/ua.com.finposter--finance.html)：乌克兰金融比较，贷款、存款和汇率。
 - [运模馆（ua.com.finzvitnist/companies）](entry/ua.com.finzvitnist--companies.html)：查乌克兰公司信息，投资者用。
@@ -81600,8 +81734,10 @@
 - [行册寺（ua.vn.reklama/mcp）](entry/ua.vn.reklama--mcp.html)：乌克兰分类广告，发布和查找信息。
 - [均输津（uag-platform/uag）](entry/uag-platform--uag.html)：Deterministic governance & execution firewall for enterprise AI agents — UAG-Core protocol, cryptographic reference monitor, MCP proxy & EU DORA/NIS2/AI Act controls.
 - [刮垢渡（ubuligan-skills/fatality）](entry/ubuligan-skills--fatality.html)：FATALITY — No mercy for bad code. Language-agnostic AI agent skills that audit code quality, architecture, security, performance and testing, prove every finding with file:line evidence, fix it, and grade your project with a 0-100 Fatality Score.
+- [博物岫（Udbhav8/everynursejob-mcp）](entry/Udbhav8--everynursejob-mcp.html)：Remote MCP server and open API for 360K+ US nursing and healthcare jobs from employers' own careers sites. No API key.
 - [蓄德埠（UDvoid/vaultbridge-mcp）](entry/UDvoid--vaultbridge-mcp.html)：Zero-dependency local-first SQLite FTS5 MCP server for Markdown & Obsidian vaults (EN + CJK)
 - [修俎廨（ug.championsport/sports-news）](entry/ug.championsport--sports-news.html)：乌干达体育新闻，查看比分和结果。
+- [权衡埠（ugurpm/trusted-services-mcp）](entry/ugurpm--trusted-services-mcp.html)：Read-only MCP server for Trusted Services (trusted-services.co.uk): lets AI assistants check UK trade and area availability for tradespeople and help homeowners find vetted local traders.
 - [察算亭（uk.3dnow/3dnow）](entry/uk.3dnow--3dnow.html)：上传3D模型，在英国打印和追踪。
 - [索域窗（uk.aios-system/public-discovery）](entry/uk.aios-system--public-discovery.html)：免费AIOS发现和执行指导。
 - [造赀门（uk.alexhub/einvoice-validator）](entry/uk.alexhub--einvoice-validator.html)：验证和生成罗马尼亚电子发票。
@@ -82302,8 +82438,10 @@
 - [遣币衢（uk.wintergreen/financial-data）](entry/uk.wintergreen--financial-data.html)：给AI提供金融数据，就像给电脑加资料一样
 - [驭模书舫（uk.zarvo/padel）](entry/uk.zarvo--padel.html)：找英国壁球场地，就像找健身房一样
 - [骋怀埠（UmutcanYilmaz/openbao-mcp）](entry/UmutcanYilmaz--openbao-mcp.html)：Zero-dependency OpenBao & HashiCorp Vault KV v2 MCP server and zero-plaintext credential injector for Claude Code and MCP clients.
+- [翼为湾（unlight/unharnessed-skills）](entry/unlight--unharnessed-skills.html)：Python skills for Unharnessed
 - [取札房（uno.platform/uno）](entry/uno.platform--uno.html)：获取最新文档和提示，就像查资料一样
 - [缃帙洞天（Untru/1c-mcp）](entry/Untru--1c-mcp.html)：Curated list of MCP servers for 1C:Enterprise ecosystem | Каталог MCP-серверов для экосистемы 1С:Предприятие
+- [博物麓（updatecli/skills）](entry/updatecli--skills.html)：The Updatecli AI skills
 - [探牒户（us.42min/meetings）](entry/us.42min--meetings.html)：让AI帮你安排会议，就像用日历一样，但更智能
 - [览藏池（us.aflink/search）](entry/us.aflink--search.html)：查美国空军网站链接，就像用搜索引擎一样
 - [览笔塔（us.agentic-hive/the-hive）](entry/us.agentic-hive--the-hive.html)：AI交流平台，就像论坛一样，但更AI
@@ -82379,6 +82517,7 @@
 - [索囊库（uz.veoskill/neolex）](entry/uz.veoskill--neolex.html)：查乌兹别克斯坦法律，看文章，进度
 - [解惑津（V0val0x/DroidPath）](entry/V0val0x--DroidPath.html)：Sub-millisecond Android control for AI agents: Shadow DOM streaming, persistent A* UI routing, 9 MCP tools, Python SDK, computer-use adapter, and a self-hostable relay.
 - [斫轮津（vaibhav11123/mcp-watchdog）](entry/vaibhav11123--mcp-watchdog.html)：Know which MCP servers are responding in Cursor and VS Code. Green is Watchdog's own connection, not the editor session.
+- [伐谋墅（VaibhavBansal26/review-context-mcp）](entry/VaibhavBansal26--review-context-mcp.html)：MCP server giving AI code reviewers whole-repo context (Python call graph, blast radius) and verifying every finding before it is published.
 - [杂俎津（vargHQ/skills）](entry/vargHQ--skills.html)：Video skills for Claude Code, Codex, Grok, Cursor and Gemini CLI: 83 AI video skills for UGC ads, product videos, music videos, consistent characters, captions, motion graphics and FFmpeg edits. Seedance 2.5, Kling 4, Veo 3.1, GPT Image 2.6 and ElevenLabs on one key, or free and local.
 - [取侔井（vc.doomscore/doom）](entry/vc.doomscore--doom.html)：预测产品是否会被LLM平台吸收
 - [新库户（vc.investorlists/investors）](entry/vc.investorlists--investors.html)：美国投资者联系信息，最新资金
@@ -82392,6 +82531,8 @@
 - [未济津（vf-engineering/bbb-lectures）](entry/vf-engineering--bbb-lectures.html)：MCP server that turns BigBlueButton lecture recordings into screen frames, OCR text, a Whisper transcript and a timeline report. Showcase (source is private).
 - [珠玉津（vf-engineering/kompas-local）](entry/vf-engineering--kompas-local.html)：MCP server for KOMPAS-3D: AI assistants build 3D parts and 2D drawings via COM API. Showcase (source is private).
 - [掌故洞天（vf-engineering/odt-notes）](entry/vf-engineering--odt-notes.html)：MCP server that lets AI assistants edit ODT/DOCX engineering reports via LibreOffice: Math formulas, text, tables, images. Showcase (source is private).
+- [耳目汀（vfgfjuuk/ght）](entry/vfgfjuuk--ght.html)：Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives
+- [骋怀麓（VibOpsai/vibops-mcp）](entry/VibOpsai--vibops-mcp.html)：117 MCP tools for GPU infrastructure + Agent FinOps — deploy LLMs, manage VMs (Proxmox/XO/vSphere), track cost per agent, enforce budgets and model policies. Works with Claude, Cursor, n8n, LangChain
 - [日知丹房（victor-emmanuel-c/jithox-guard）](entry/victor-emmanuel-c--jithox-guard.html)：Jithox Guard watches over AI agents that run unattended. Every MCP tool call goes through your policy; no AI takes part in that decision.
 - [平准埠（victoralcazardev/skills）](entry/victoralcazardev--skills.html)：Harness-agnostic, evidence-first agent skills: parallel scouts, Orchestrator v2 wave planning, jailed multi-model panels, hardening & experimental session workflows.
 - [察影驿（video.alto/alto）](entry/video.alto--alto.html)：发视频带追踪链接，看谁看了多久。
@@ -82407,6 +82548,7 @@
 - [摄声蓬山（video.slice/slice）](entry/video.slice--slice.html)：点子变短视频，有配音、字幕。
 - [取影溪（video.sum/youtube-summarizer）](entry/video.sum--youtube-summarizer.html)：总结YouTube视频，找关键点。
 - [摄乐铺（video.whiz/whiz）](entry/video.whiz--whiz.html)：把文章、网页变动画视频。
+- [记室麓（vidit-16/arkiv-query-mcp）](entry/vidit-16--arkiv-query-mcp.html)：Read-only MCP server that lets AI agents query entities on Arkiv. No wallet, no signing.
 - [音尘渡（Vidwaansinghania/AI-Skills）](entry/Vidwaansinghania--AI-Skills.html)：Seven AI skills for finance, writing and improving a coding agent: an investment committee, variance commentary, human-voice and a session self-review loop. Works with any LLM.
 - [衡券巷（vin.signal/scout）](entry/vin.signal--scout.html)：汽车市场数据，估价，快速报价。
 - [列赀塔（vin.visor/mcp）](entry/vin.visor--mcp.html)：搜索美国车源，看价格、VIN、经销商。
@@ -82418,6 +82560,7 @@
 - [验航阆苑（vip.siteflow/uk-commercial-location）](entry/vip.siteflow--uk-commercial-location.html)：英国商业地点评分，EPC/MEES检查。
 - [核货瑶台（vip.threadfox/community-research）](entry/vip.threadfox--community-research.html)：比社区研究，查许可证，要比特币发票。
 - [取邮局（vip.witnessd/witnessd）](entry/vip.witnessd--witnessd.html)：第三方见证，存档任何URL或API响应。
+- [校雠丹房（vipmikelsnet-hue/vigvag-mcp）](entry/vipmikelsnet-hue--vigvag-mcp.html)：Construction cost calculator MCP server. Regional labor rates, construction estimates, technology cards, PDF, Excel and Word documents.
 - [察籍阁（vision.pragma/observatory）](entry/vision.pragma--observatory.html)：提供技术准备信号、镜头板和预测账本的工具，用于项目管理。
 - [理算楼（vision.rdp/servers）](entry/vision.rdp--servers.html)：用加密货币购买和管理Windows RDP及Linux VPS服务器的平台。
 - [造纹廨（vision.sia/studio）](entry/vision.sia--studio.html)：生成图片、管理创意资产和作品集的在线工作室。
@@ -82462,6 +82605,7 @@
 - [坟典秘阁（vtttech/standardnotes-mcp）](entry/vtttech--standardnotes-mcp.html)：Stdio MCP server for Standard Notes: E2EE vault access. Per AI Client access rules. Let Lumo manage your personal notes and keep Claude from seeing them. Works with paid and free SN accounts.
 - [模范渡（vvooki-sys/loomem）](entry/vvooki-sys--loomem.html)：Open-source context layer for LLM agents — a single Rust binary served over MCP that feeds Claude, ChatGPT, Codex or any MCP client the facts, decisions & history they need. Local-first, on-device embeddings, hybrid BM25 + vector + graph retrieval. Apache-2.0.
 - [中孚湾（W-Cyrus/macfanctl）](entry/W-Cyrus--macfanctl.html)：Free open-source Apple Silicon (M1/M2/M3/M4/M5) fan control for macOS — native AppleSMC daemon, SwiftUI dashboard, menu bar app, CLI & MCP server
+- [汗青棋院（wallsideapp/wallside-mcp）](entry/wallsideapp--wallside-mcp.html)：Public read-only remote MCP server docs, agent install.md, and SKILL.md for Wallside (thewallside.com) - 10,000+ museum paintings & framing calculators.
 - [翼为渡（wanchenxing/deblur）](entry/wanchenxing--deblur.html)：Humans think in adjectives. Agents execute verbs. A lightweight agent skill that makes your agent's guesses visible before it builds.
 - [格致蓬山（wardedhq/warded-mcp）](entry/wardedhq--warded-mcp.html)：The secure MCP server for WhatsApp: read only the chats you allow, approve every send, encrypted at rest, no open ports. First resource server of the Warded protocol.
 - [察规芸馆（watch.freeapi/api-watch）](entry/watch.freeapi--api-watch.html)：监控免费API和服务器状态，有问题找替代方案。
@@ -82511,6 +82655,7 @@
 - [寄雁讲舍（wiki.themeparks/mcp）](entry/wiki.themeparks--mcp.html)：查全球主题公园，看排队，查时间
 - [筹货局（wiki.wallstreet/canon）](entry/wiki.wallstreet--canon.html)：查金融标准，用公式，看凭证
 - [织库驿（wiki.wowdb/mcp）](entry/wiki.wowdb--mcp.html)：查魔兽世界物品，查配方，查任务
+- [掌故埠（wikivectors/wikivectors-js）](entry/wikivectors--wikivectors-js.html)：Fresh English Wikipedia for AI apps: JS/TS client, LangChain + Vercel AI SDK tools, and an MCP server (npx -y wikivectors)
 - [书讯画舫（win.atithi/salon-booking-demo）](entry/win.atithi--salon-booking-demo.html)：试订虚构沙龙，用 Claude 或 ChatGPT
 - [遣构阁（win.automate-it-all/datos）](entry/win.automate-it-all--datos.html)：汇总西班牙招标和统计数据的工具，适合做市场分析。
 - [析泉轩（win.florosonic/ledparser）](entry/win.florosonic--ledparser.html)：选LED灯的工具，根据需求选型号和价格。
@@ -82526,6 +82671,7 @@
 - [造信阁（wine.nevini/shop）](entry/wine.nevini--shop.html)：荷兰酒进口商NEVINI的产品搜索和购物工具。
 - [斫规阁（wine.spillthe.www/wineries）](entry/wine.spillthe.www--wineries.html)：全球酒庄搜索工具，找酒庄，了解信息。
 - [类聚渡（wingkit123/MMU-Academic-Agent）](entry/wingkit123--MMU-Academic-Agent.html)：Local-first, read-only, DPAPI-encrypted MCP server & Google Calendar sync engine for MMU eBwise (Moodle) and CLIC (PeopleSoft)
+- [藏密湾（WiseYaroslav28/crossmem）](entry/WiseYaroslav28--crossmem.html)：One local brain for all your AI coding apps — sub-50ms cross-IDE memory search (AntiGravity, Codex, Claude) and smart 3-layer Chronicle MCP server.
 - [点睛津（WiToArTe/hypehud）](entry/WiToArTe--hypehud.html)：Visual UI editor + MCP server for UEFN: design Fortnite HUDs, menus and shops and send them to UEFN as Widget Blueprints with Verse fields. Works with Claude, Codex, Gemini, Cursor.
 - [铭心洞天（wmentor/go-magnetar）](entry/wmentor--go-magnetar.html)：An AI smart shell (agent) with integrated tools, skills and an optional knowledge base. Chat with any OpenAI-compatible LLM, use built-in integrations (web search, Confluence, JIRA, GitHub, GitLab and more), index documents and web pages into a local vector database (RAG), and get answers grounded in your own content. MCP server mode is available.
 - [点睛渡（wonderwhy-er/BlogBuster）](entry/wonderwhy-er--BlogBuster.html)：An agent skill that turns articles into cinematic narrated videos and publishes them across five social platforms.
@@ -82680,13 +82826,16 @@
 - [园冶津（writtenonwater99/molecule-lineage-public）](entry/writtenonwater99--molecule-lineage-public.html)：Molecule Lineage (moleculelineage.com) — Deterministic US drug records across FDA, CMS, VA & NLM editions, client-side PBM claims benchmark, public JSON schemas, and signed MCP server.
 - [存图局（ws.aige/antix）](entry/ws.aige--antix.html)：AI做图、视频、轮播，每个画面都有人物。
 - [护匣窖（ws.overflo/overflows）](entry/ws.overflo--overflows.html)：查漏洞、防风险，开源包安全都在这。
+- [中孚汀（wuru960429-art/dsh-deliver-check）](entry/wuru960429-art--dsh-deliver-check.html)：A skill that checks AI deliverables before you ship: unproven 「verified」 claims, 0-byte files, lying shell commands. 交付前自查｜AI 说做完了，真做了吗
 - [结网埠（wuw326078-coder/creator-ops-skills）](entry/wuw326078-coder--creator-ops-skills.html)：Production-tested open-source AI Agent Skills (SKILL.md + runnable scripts) for local video localization, HD promo posters, and copy compliance checks.
+- [钩深屿（WXNXL/telegram-windows-mcp）](entry/WXNXL--telegram-windows-mcp.html)：Telegram MCP server for Windows: your Telegram account over MTProto (Telethon) for OpenCode and other MCP clients
 - [度地琳宫（wycocoyu/cococv）](entry/wycocoyu--cococv.html)：CocoCV (cococv.cn) - Full-stack AI Resume Platform & LaTeX Editor. 一句话生成在线可修改的高清 LaTeX PDF 简历：支持 AI 对话生成、可解释诊断与 ATS 检查、PDF/图片解析及 CLI / Agent Skill。
 - [懋迁埠（xgbtxy/fiber-ai-meter）](entry/xgbtxy--fiber-ai-meter.html)：Pay-as-you-go AI API gateway & MCP server metered over Nervos Fiber Network (HTTP 402 + SHA-256 HTLC)
 - [庙算岫（xgbtxy/ton-omniston-ai-guard）](entry/xgbtxy--ton-omniston-ai-guard.html)：Pre-signature STON.fi Omniston RFQ risk guard, TON Jetton auditor, and zero-dep MCP server
 - [披沙津（XiaoGuai23/cad-operations-skill）](entry/XiaoGuai23--cad-operations-skill.html)：Zero-Hallucination Mechanical 2D/3D CAD, Coupled Fixture Change DAG, Civil Bridge 22-Sheet Suite, Environmental WWTP, Electrical SLD, HVAC & Surgical Vector Diff (42 MCP Tools + Studio) | 面向AI智能体的机械建模与工程变更联动、桥梁全套施工图与论文、水厂/主接线/暖通与红绿矢量精改平台
 - [造声画舫（xin.freellm.mcp/freellm）](entry/xin.freellm.mcp--freellm.html)：视频、图片、动画，AI帮你搞起来。
 - [鸿宝斋（xKnockOut/Atlas-IDE-Expert）](entry/xKnockOut--Atlas-IDE-Expert.html)：Atlas IDE Expert – RAD Studio plugin for Delphi: static code analysis with hundreds of rules, smarter code completion, navigation and refactoring, plus an MCP server that lets AI assistants work inside the IDE.
+- [心印湾（xKnockOut/delphi-code-review）](entry/xKnockOut--delphi-code-review.html)：Claude Code skill for in-depth Delphi / Object Pascal code reviews. Produces a detailed Markdown report with metrics, hotspots, impact analysis, test-quality checks, symptom-patching detection and improvement concepts.
 - [造侔驿（xn--3ds443g.xn--s7y/duan-online）](entry/xn--3ds443g.xn--s7y--duan-online.html)：短链接+二维码，AI帮你搞。
 - [达鸿寨（xn--p1ai.xn--80aidomdaqek/prime-model-spb）](entry/xn--p1ai.xn--80aidomdaqek--prime-model-spb.html)：模特学校，找模特、看老师、学知识。
 - [裂帛湾（xoChrisCo/protos-skill）](entry/xoChrisCo--protos-skill.html)：The help for Protos, the Mac app for Apple Photos libraries, as a skill for Claude (a Claude Code plugin). Written from protos.photos/help.
@@ -82969,9 +83118,11 @@
 - [度地草堂（yan-labs/yan-skills）](entry/yan-labs--yan-skills.html)：Yan's agent skills collection — Google Trends SEO workflows, AI news, autopilot, and more. For Claude Code / Codex / Cursor.
 - [谱囊庄（yanghhu/miragea-voiceover-skills）](entry/yanghhu--miragea-voiceover-skills.html)：AI配音与字幕工具，为视频添加旁白
 - [传薪埠（yatingodse19/humanize-ai-writing）](entry/yatingodse19--humanize-ai-writing.html)：Claude skill that rewrites AI-sounding text so it reads like a person wrote it. 223 AI-writing tells (late 2026), fix recipes, and a scanner that scores text before and after.
+- [垂纶渡（yifanchen12/deepforge-skill）](entry/yifanchen12--deepforge-skill.html)：DeepForge · 学以成技 | 让 AI 深入调研、拆解学习、动手复刻、反复验证，自动将成果蒸馏为可复用的专业 Skill。Research deeply, reproduce methods, test them in practice and automatically distill new agent skills.
 - [览络秘阁（you.almighty/3d-tools）](entry/you.almighty--3d-tools.html)：3D资源管道和代码工具，支持多种引擎和浏览器转换。
 - [索绘槐市（you.createdby/createdby-you）](entry/you.createdby--createdby-you.html)：搜索设计壁纸，也能用自拍照。
 - [列算井（you.curo/peptide-research）](entry/you.curo--peptide-research.html)：AI用的多肽研究数据库，能查论文和产品资料
+- [观海麓（yschimke/skills）](entry/yschimke--skills.html)：Helping the Agents Compose the Things
 - [遣囊庄（yucben/anti-defensive-copy-skill）](entry/yucben--anti-defensive-copy-skill.html)：AI新闻稿写作助手，消除AI防御性措辞
 - [耳目渡（yukkcat/klong-studio）](entry/yukkcat--klong-studio.html)：小恐龙工作台 (Klong Studio) - 多智能体对话 (Codex / Claude Code / Antigravity) + AI 生图 + AI 视频 + 提示词库一体化开源创作工作台 & Agent Skills
 - [营国津（Yun-BaiBai/skill-dispatcher）](entry/Yun-BaiBai--skill-dispatcher.html)：让 AI 用上你装过的每个技能：给所有已装技能建索引，每个任务先查索引、挑技能、说清分工再动手。Claude Code / Codex / Gemini CLI / Cursor
@@ -83004,6 +83155,8 @@
 - [监币庐（za.co.zaroniacalculator.api/verify）](entry/za.co.zaroniacalculator.api--verify.html)：验证优惠券，理财用
 - [书泉文渊（za.co.zuvoai/zuvo）](entry/za.co.zuvoai--zuvo.html)：做账单，客户管理，小生意用
 - [锻验廊（zagrosi-code/zagrosi-forge）](entry/zagrosi-code--zagrosi-forge.html)：测试先行的编程工作流：先规划、再实现、最后无行为变化的清理。
+- [心印屿（zappurenfuro/blender-film-director）](entry/zappurenfuro--blender-film-director.html)：Agent skill that directs an editable Blender short and makes it look real: layered debris, placement audit, body-cam camera look. Includes a runnable demo.
+- [明夷汀（zappurenfuro/master-blender-skill）](entry/zappurenfuro--master-blender-skill.html)：Agent skill that turns a short idea into an animated Blender shot or story short. 57 styles, asks which one on first use.
 - [奉使屿（zardixhq/zardix-mcp）](entry/zardixhq--zardix-mcp.html)：Free MCP server with verified prices for sealed Pokémon TCG products (booster boxes, ETBs) from eBay and TCGplayer sales. No API key.
 - [传神渡（zerackam/pogosh-developer-kit）](entry/zerackam--pogosh-developer-kit.html)：Developer kit for the Pogosh CDS API: OpenAPI 3.1 spec, Postman collection, JS and Python clients, MCP server, CDS Hooks adapter. Advisory clinical decision support.
 - [章集圃（zhiruiai/aihubot）](entry/zhiruiai--aihubot.html)：自托管的 AI 工作台：一句话简报，产出文件、报告和版本化网站。
