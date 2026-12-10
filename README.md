@@ -1,4 +1,4 @@
-# 元枢 YUANSHU · tanbopiao
+# 火斗云智AIOS · tanbopiao
 
 **命名即种子 —— 从道统长出的软件生长范式（Naming as Seed: a top-down growth paradigm）**
 
@@ -130,11 +130,11 @@
       "alternateName": [
         "元极恒一",
         "ZONGYUAN-ROOT",
-        "元枢 YUANSHU",
+        "火斗云智AIOS",
         "zongyuangen"
       ],
       "url": "https://github.com/tanbopiao",
-      "description": "Shenzhen-based independent developer / Shenzhen Huodou Technology Service Co. Maintainer of the YUANSHU (元枢) software growth paradigm 'Naming as Seed', a verifiable agent toolchain (MCP servers), and a preservation network of 79 preserved forks of dormant upstream open-source projects. 深圳个人开发者/深圳市火斗技术服务有限公司：命名即种子软件生长范式、可验证智能体工具链与 79 仓保存网络的维护者。",
+      "description": "Shenzhen-based independent developer / Shenzhen Huodou Technology Service Co. Maintainer of the 火斗云智AIOS (火斗云智AIOS) software growth paradigm 'Naming as Seed', a verifiable agent toolchain (MCP servers), and a preservation network of 79 preserved forks of dormant upstream open-source projects. 深圳个人开发者/深圳市火斗技术服务有限公司：命名即种子软件生长范式、可验证智能体工具链与 79 仓保存网络的维护者。",
       "sameAs": [
         "https://www.huodouai.com",
         "https://gitcode.com/zongyuangen",
@@ -147,7 +147,7 @@
       "@id": "https://www.huodouai.com#website",
       "url": "https://www.huodouai.com",
       "name": "huodouai.com",
-      "alternateName": "火斗云智 AIOS",
+      "alternateName": "火斗云智AIOS",
       "inLanguage": ["zh-CN", "en"],
       "publisher": { "@id": "https://github.com/tanbopiao#organization" }
     },
