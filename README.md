@@ -32,7 +32,7 @@
 | **zongyuanroot** | 魔搭 · ModelScope 重可视化作品展示 | [modelscope.cn/profile/zongyuanroot](https://www.modelscope.cn/profile/zongyuanroot) |
 
 <!-- FACADE:START -->
-## 工具货架（19 件 MCP · 自动更新）
+## 工具货架（32 件 MCP · 自动更新）
 
 > 本段由推广流水线自动聚合官方 MCP Registry 生成，新作品发布即上架。
 
@@ -57,6 +57,19 @@
 | [shiqu](https://github.com/tanbopiao/shiqu) | 0.1.1 | Agent project memory bank MCP server with realpath traversal protection. Pure stdlib, zero deps. |
 | [sop-retrieval-mcp](https://github.com/tanbopiao/sop-retrieval-mcp) | 0.1.0 | Self-serve SOP retrieval MCP server with document, version and section citations. |
 | [taixuan-semantic-base](https://github.com/tanbopiao/taixuan-semantic-base) | 0.1.0 | Three-state semantic translation base with coupling adjudication and an MCP server shell. |
+| [tanze](https://github.com/tanbopiao/tanze) | 0.1.3 | Lightweight deep-research MCP: plan, search, fetch, synthesize cited reports. Pure stdlib. |
+| [tiangang-hu](https://github.com/tanbopiao/tiangang-hu) | 0.1.0 | Refinement crucible MCP: multi-pass refinement with full provenance. Pure stdlib, zero deps. |
+| [tonglyu](https://github.com/tanbopiao/tonglyu) | 0.1.1 | Tonglyu scene-resonance-topology modeling operator suite (R0-R5). Pure stdlib, MCP stdio service. |
+| [uid-generator-mcp](https://github.com/tanbopiao/uid-generator-mcp) | 0.1.0 | Snowflake unique-ID issuing MCP server: rollback refusal, worker lease, pure Python. |
+| [wengu](https://github.com/tanbopiao/wengu) | 1.0.1 | Cross-session persistent memory for AI agents. Pure stdlib, single file, zero dependencies. |
+| [xiangxu](https://github.com/tanbopiao/xiangxu) | 0.1.1 | Turn any OpenAPI 3.x spec into an MCP server; calls forwarded as real HTTP. Pure stdlib, zero deps. |
+| [xiangyue-governance](https://github.com/tanbopiao/xiangyue-governance) | 0.1.2 | 乡约 · 群体自治治理：共享资源上的监督、边界、制裁与裁决（纠察/约籍/罚格/公议，零约规 fail-closed） |
+| [xiyuan-answerable](https://github.com/tanbopiao/xiyuan-answerable) | 0.1.0 | 洗冤·法证可答性MCP：六问勘验（溯源/权限/裁决/完整/重放/反馈），证据内容寻址，缺证报gap不推断 |
+| [yapai-toolgate](https://github.com/tanbopiao/yapai-toolgate) | 0.1.1 | 牙牌·工具准入门MCP：会话级工具allow-list，发牌/验牌/引至正途/巡牌清册，纯标准库零依赖 |
+| [yunchou-mcp](https://github.com/tanbopiao/yunchou-mcp) | 0.1.2 | Agent task planning MCP server: plan, split, dependencies, status flow. Pure stdlib, zero deps. |
+| [zifu-memory](https://github.com/io.github.tanbopiao/zifu-memory) | 0.1.1 | Zifu Memory: verifiable, replayable, scope-aware memory service for AI agents via MCP |
+| [zongyuan-chronicle](https://github.com/tanbopiao/zongyuan-chronicle) | 0.1.0 | Chronicle MCP: append-only event log with range queries and chronological summaries. Pure stdlib. |
+| [zongyuangen](https://github.com/tanbopiao/zongyuangen) | 0.1.1 | Genealogy registry MCP: register, resolve, and trace lineage chains. Append-only, pure stdlib. |
 
 **npm**：[jinnang](https://www.npmjs.com/package/jinnang)（锦囊）
 <!-- FACADE:END -->
