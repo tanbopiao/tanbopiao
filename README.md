@@ -18,6 +18,8 @@
 | [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine) | 明镜 · 可验证评测：确定性判分＋哈希链审计，交过程不交分数 |
 | [wengu](https://github.com/tanbopiao/wengu) | 温故 · 跨会话持久记忆，单文件零依赖，装上就能用 |
 
+找工作 / 合作？我的[个人简历](https://www.huodouai.com/resume/resume-tanbopiao.html)在这里：含 [PDF 投递版](https://www.huodouai.com/resume/resume-tanbopiao-20261213.pdf)、[机读版 JSON](https://www.huodouai.com/resume/resume-tanbopiao-20261213.json) 与 [Markdown 版](https://www.huodouai.com/resume/resume-tanbopiao.md)。
+
 偏好轻量工具的，从[只读诊断包系列](https://github.com/tanbopiao?tab=repositories&q=diagnostic)开始：answer-trust / cost-runaway / latency-stability / prompt-injection 四件套，零安装、纯体检。
 
 ## 身份对照 Identity Map
