@@ -194,3 +194,9 @@
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+---
+
+## Agent 一键接入
+
+本仓为个人主页与作品门面导航仓：各作品的接入步骤见各自仓库的 `docs/agent-setup.md`，技能卡见各自仓库的 `SKILL.md`，声称与对账见 `docs/EVIDENCE.md`。
